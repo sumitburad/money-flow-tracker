@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-11-28T19:00:28.679793+05:30
+# Global Money-Flow Brief | 2026-11-29T02:47:05.330874+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
-## Executive summary (AI-written, rule-checked)
-Capital flows improve over shorter windows as money moves into selective sectors, small caps, and fixed income despite persistent monthly pressure across risk assets and metals.
+## Executive summary (rule-based, no AI used)
+Money flow across the tracked markets is outflow-led over the month, mixed over the week and mixed on the latest day; the picture is improving.
 
-Across the month, capital displays outflow leadership across Country and regional markets, Size and style, Metals, and Crypto. However, short-term trends show improvement, with weekly inflows directing into Equity sectors and themes, Size and style, Bonds and credit, and Real estate (REITs). Money moved into US small-cap stocks, US value stocks, and long Treasury proxies, while exiting metals like Gold and Silver. The rotation view indicates a risk-off environment over the month, shifting to a mixed tone across the week.
+Over the week, money appears to be moving into Equity sectors and themes, Size and style, Bonds and credit and Real estate (REITs) and out of Metals. Over the month, money appears to be moving into Equity sectors and themes and out of Country and regional markets, Size and style, Metals and Crypto. Among sectors and themes this week, inflow is visible in AI and big-data theme, Nifty IT ETF (ITBEES), Nifty IT, US financials, US industrials and US consumer staples and outflow in Semiconductors, PSU Bank ETF (PSUBNKBEES) and Nifty Infrastructure ETF (INFRABEES). Flow is improving in Country and regional markets and Metals and weakening in Equity sectors and themes. The risk-tone checklist reads risk-off over the month and mixed over the last week, so the short-term mood is improving.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: risk-off over the last month and mixed over the last week (the short-term picture is improving).
@@ -33,9 +33,9 @@ Risk tone, from a checklist of market groups: risk-off over the last month and m
 - **Treasurer:** Separate liquidity changes from asset-specific flows; review stale-series alerts.
 
 ## Watch next
-- US jobs report: 2026-12-04 (in 6 days). Date from FRED's release calendar.
-- Fed interest-rate decision (FOMC): 2026-12-09 (in 11 days). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
-- US consumer price inflation (CPI): 2026-12-10 (in 12 days). Date from FRED's release calendar.
-- US producer prices (PPI): 2026-12-15 (in 17 days). Date from FRED's release calendar.
+- US jobs report: 2026-12-04 (in 5 days). Date from FRED's release calendar.
+- Fed interest-rate decision (FOMC): 2026-12-09 (in 10 days). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
+- US consumer price inflation (CPI): 2026-12-10 (in 11 days). Date from FRED's release calendar.
+- US producer prices (PPI): 2026-12-15 (in 16 days). Date from FRED's release calendar.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-11-28T19:00:28.679793+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-11-29T02:47:05.330874+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
