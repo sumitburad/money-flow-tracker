@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-11-29T02:47:05.330874+05:30
+# Global Money-Flow Brief | 2026-11-29T03:58:50.384862+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
-## Executive summary (rule-based, no AI used)
-Money flow across the tracked markets is outflow-led over the month, mixed over the week and mixed on the latest day; the picture is improving.
+## Executive summary (AI-written, rule-checked)
+Cross-asset money flows show an improving overall trend as weekly participation in equity sectors, credit, and real estate offsets broader monthly outflows across regional markets, crypto, and metals.
 
-Over the week, money appears to be moving into Equity sectors and themes, Size and style, Bonds and credit and Real estate (REITs) and out of Metals. Over the month, money appears to be moving into Equity sectors and themes and out of Country and regional markets, Size and style, Metals and Crypto. Among sectors and themes this week, inflow is visible in AI and big-data theme, Nifty IT ETF (ITBEES), Nifty IT, US financials, US industrials and US consumer staples and outflow in Semiconductors, PSU Bank ETF (PSUBNKBEES) and Nifty Infrastructure ETF (INFRABEES). Flow is improving in Country and regional markets and Metals and weakening in Equity sectors and themes. The risk-tone checklist reads risk-off over the month and mixed over the last week, so the short-term mood is improving.
+The monthly risk tone is risk-off, but short-term momentum reflects a mixed risk tone with an improving trajectory. Across the monthly window, participation weakened across country and regional markets, size and style, crypto, and metals, while equity sectors and themes gained ground. On a weekly basis, flows improved into size and style, real estate, and bonds and credit alongside equity sectors. However, metals faced weekly selling pressure, and crypto recorded daily outflows.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: risk-off over the last month and mixed over the last week (the short-term picture is improving).
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: risk-off over the last month and m
 - US consumer price inflation (CPI): 2026-12-10 (in 11 days). Date from FRED's release calendar.
 - US producer prices (PPI): 2026-12-15 (in 16 days). Date from FRED's release calendar.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-11-29T02:47:05.330874+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-11-29T03:58:50.384862+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
