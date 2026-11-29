@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-11-29T19:13:10.136044+05:30
+# Global Money-Flow Brief | 2026-11-30T02:57:20.824117+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Capital flows show a gradual shift toward improving overall activity, with broad monthly outflows giving way to weekly momentum in real estate, bonds, and selected domestic equity sectors.
+Short-term cross-asset market participation shows signs of improvement despite persistent monthly outflows across global equities, digital assets, and commodities, with weekly capital targeting selected equity sectors, credit, and real estate.
 
-Across the monthly window, broad asset flows lean toward outflows, but short-term weekly readings point to an improving trend. Equity sectors and themes show notable weekly interest, alongside size and style factors, bonds and credit, and real estate. Metals experience persistent outflows across both weekly and monthly timeframes, while crypto asset flows show signs of stabilizing. For risk tone, the overall orientation is risk-off on a monthly view, shifting to a mixed tone over the week.
+Across the month, money flows indicated an outflow-led trend with a risk-off risk tone, as funds moved out of Country and regional markets, Metals, and Crypto. However, shorter-term momentum is improving, shifting the weekly risk tone to mixed. Weekly inflows favored Equity sectors and themes, Size and style, Bonds and credit, and Real estate (REITs). Specifically, US financials, US industrials, and the AI and big-data theme gained flow, while Semiconductors and Japan equities saw weekly outflows. Daily participation was inflow-led in Metals.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: risk-off over the last month and mixed over the last week (the short-term picture is improving).
@@ -33,9 +33,9 @@ Risk tone, from a checklist of market groups: risk-off over the last month and m
 - **Treasurer:** Separate liquidity changes from asset-specific flows; review stale-series alerts.
 
 ## Watch next
-- US jobs report: 2026-12-04 (in 5 days). Date from FRED's release calendar.
-- Fed interest-rate decision (FOMC): 2026-12-09 (in 10 days). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
-- US consumer price inflation (CPI): 2026-12-10 (in 11 days). Date from FRED's release calendar.
-- US producer prices (PPI): 2026-12-15 (in 16 days). Date from FRED's release calendar.
+- US jobs report: 2026-12-04 (in 4 days). Date from FRED's release calendar.
+- Fed interest-rate decision (FOMC): 2026-12-09 (in 9 days). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
+- US consumer price inflation (CPI): 2026-12-10 (in 10 days). Date from FRED's release calendar.
+- US producer prices (PPI): 2026-12-15 (in 15 days). Date from FRED's release calendar.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-11-29T19:13:10.136044+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-11-30T02:57:20.824117+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._

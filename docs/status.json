@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2026-11-29T19:13:10.136044+05:30",
-  "run_slot": "backup",
-  "completed_at_utc": "2026-11-29T13:48:26.659773+00:00",
+  "as_of_ist": "2026-11-30T02:57:20.824117+05:30",
+  "run_slot": "primary",
+  "completed_at_utc": "2026-11-29T21:32:15.759117+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
   "status": "degraded",
@@ -200,7 +200,7 @@
     "status": "ok",
     "fred": {
       "status": "ok",
-      "rows_seen": 932,
+      "rows_seen": 930,
       "unmatched_releases": []
     },
     "events": 7,
@@ -214,7 +214,7 @@
     "articles_seen": 400,
     "from_listed_publishers": 400,
     "kept": 36,
-    "company_stories": 14,
+    "company_stories": 13,
     "seconds": 10.1,
     "slowest_answer_seconds": 0.4,
     "errors": [],
@@ -228,7 +228,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 4
+          "usable": 2
         },
         {
           "id": "cnbc_earnings",
@@ -256,7 +256,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 6
+          "usable": 7
         },
         {
           "id": "wsj_markets",
@@ -277,7 +277,7 @@
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 36,
-          "usable": 6
+          "usable": 5
         },
         {
           "id": "marketwatch_top",
@@ -324,8 +324,8 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 161,
-      "same_headline_again": 25
+      "older_than_limit": 163,
+      "same_headline_again": 26
     },
     "top_other_sites": []
   },
