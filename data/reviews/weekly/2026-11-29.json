@@ -1,0 +1,282 @@
+{
+  "schema_version": "1.0",
+  "run_day": "2026-11-29",
+  "coverage_start": "2026-11-23",
+  "coverage_end": "2026-11-29",
+  "label_days_found": 7,
+  "health_days_found": 7,
+  "last_label_day": "2026-11-29",
+  "latest_label_counts": {
+    "Bullish": 0,
+    "Neutral/Mixed": 59,
+    "Bearish": 14
+  },
+  "unstable_label_ids": {},
+  "health": [
+    {
+      "date": "2026-11-23",
+      "status": "degraded",
+      "current": 73,
+      "total": 73,
+      "missing": [],
+      "errors": [
+        {
+          "source": "institutional_flows",
+          "error": "Authorized NSE broker feed or final NSDL access unavailable"
+        },
+        {
+          "source": "market_news",
+          "error": "no answer from the news index within 45 seconds (3 tries)"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "status": "degraded",
+      "current": 73,
+      "total": 73,
+      "missing": [],
+      "errors": [
+        {
+          "source": "institutional_flows",
+          "error": "Authorized NSE broker feed or final NSDL access unavailable"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "status": "degraded",
+      "current": 73,
+      "total": 73,
+      "missing": [],
+      "errors": [
+        {
+          "source": "institutional_flows",
+          "error": "Authorized NSE broker feed or final NSDL access unavailable"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "status": "degraded",
+      "current": 73,
+      "total": 73,
+      "missing": [],
+      "errors": [
+        {
+          "source": "institutional_flows",
+          "error": "Authorized NSE broker feed or final NSDL access unavailable"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "status": "degraded",
+      "current": 73,
+      "total": 73,
+      "missing": [],
+      "errors": [
+        {
+          "source": "macro_stale:DGS2",
+          "error": "Last observation 2026-11-24; permitted 2 weekday sessions (exchange holidays require review)"
+        },
+        {
+          "source": "macro_stale:DGS10",
+          "error": "Last observation 2026-11-24; permitted 2 weekday sessions (exchange holidays require review)"
+        },
+        {
+          "source": "institutional_flows",
+          "error": "Authorized NSE broker feed or final NSDL access unavailable"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "status": "degraded",
+      "current": 73,
+      "total": 73,
+      "missing": [],
+      "errors": [
+        {
+          "source": "macro_stale:DGS2",
+          "error": "Last observation 2026-11-25; permitted 2 weekday sessions (exchange holidays require review)"
+        },
+        {
+          "source": "macro_stale:DGS10",
+          "error": "Last observation 2026-11-25; permitted 2 weekday sessions (exchange holidays require review)"
+        },
+        {
+          "source": "institutional_flows",
+          "error": "Authorized NSE broker feed or final NSDL access unavailable"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "status": "degraded",
+      "current": 73,
+      "total": 73,
+      "missing": [],
+      "errors": [
+        {
+          "source": "macro_stale:DGS2",
+          "error": "Last observation 2026-11-25; permitted 2 weekday sessions (exchange holidays require review)"
+        },
+        {
+          "source": "macro_stale:DGS10",
+          "error": "Last observation 2026-11-25; permitted 2 weekday sessions (exchange holidays require review)"
+        },
+        {
+          "source": "institutional_flows",
+          "error": "Authorized NSE broker feed or final NSDL access unavailable"
+        }
+      ]
+    }
+  ],
+  "warnings": [],
+  "research_only": true,
+  "sample_news_for_human_review": [
+    {
+      "headline_id": "60acfb163cb6d8f2",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "66c5879ed47432f1",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "f5859676338445cf",
+      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "2ac9b0f860cb1108",
+      "title": "Federal Reserve announces College Fed Challenge winners",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "82acfac704767e41",
+      "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "dd74b69dec10c4fd",
+      "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "a34973bc4d957dc2",
+      "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "bbea3780f69cefa3",
+      "title": "Agencies extend comment period for proposed third-party risk management guidance",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "697d000e72a48d8d",
+      "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "8780e9f08f2f30f4",
+      "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "f6a5d6fe91ea2450",
+      "title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "83a40e1376ed5923",
+      "title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "451bf10485d71230",
+      "title": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "68ab46e128b42907",
+      "title": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "beacfe1806dadbf1",
+      "title": "Federal Reserve issues FOMC statement",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "cfb2996d15dcbd14",
+      "title": "Boris Vuj\u010di\u0107: Interview with Kurier",
+      "source": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
+      "classifier": "deterministic_rules_NOT_AI",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "f06dd40c4bcbb8b0",
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "source": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
+      "classifier": "deterministic_rules_NOT_AI",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "26e0d13c666dc892",
+      "title": "ECB Consumer Expectations Survey results \u2013 October 2026",
+      "source": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
+      "classifier": "deterministic_rules_NOT_AI",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "bed7eecc397001b2",
+      "title": "Meeting of 28-29 October 2026",
+      "source": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
+      "classifier": "deterministic_rules_NOT_AI",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "a8885b831f5f172b",
+      "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
+      "source": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
+      "classifier": "deterministic_rules_NOT_AI",
+      "human_review_status": "pending"
+    }
+  ],
+  "news_review_completed": false,
+  "no_predictive_claim": true
+}
