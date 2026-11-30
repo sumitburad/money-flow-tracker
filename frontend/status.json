@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2026-11-30T16:59:08.247551+05:30",
-  "run_slot": "primary",
-  "completed_at_utc": "2026-11-30T11:34:17.728424+00:00",
+  "as_of_ist": "2026-11-30T21:33:40.844789+05:30",
+  "run_slot": "backup",
+  "completed_at_utc": "2026-11-30T16:09:33.466378+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
   "status": "degraded",
@@ -63,23 +63,21 @@
   "institutional_flow_status": "not_configured",
   "ai_classification": {
     "model_configured": true,
-    "model_calls": 8,
-    "model_classified": 15,
-    "rule_fallback": 15,
-    "rejected_model_responses": 5,
+    "model_calls": 10,
+    "model_classified": 12,
+    "rule_fallback": 18,
+    "rejected_model_responses": 10,
     "providers_used": [
-      "openrouter",
-      "gemini"
+      "openrouter"
     ],
     "empty_reply_retries": 0,
     "models_seen": [
-      "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "gemini-3.5-flash"
+      "nvidia/nemotron-3-ultra-550b-a55b:free"
     ],
     "failure_reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x3)",
-      "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use...",
-      "gemini: no answer within 75 seconds"
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x6)",
+      "openrouter: a tag failed the checks (free-form rationale must have no numerical assertions) (x3)",
+      "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use..."
     ],
     "free_pool": [
       "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -142,14 +140,8 @@
     "model_results": [
       {
         "model": "nvidia/nemotron-3-ultra-550b-a55b",
-        "accepted": 5,
-        "rejected": 0,
-        "empty": 0
-      },
-      {
-        "model": "gemini-3.5-flash",
-        "accepted": 10,
-        "rejected": 0,
+        "accepted": 12,
+        "rejected": 3,
         "empty": 0
       }
     ],
@@ -157,15 +149,13 @@
     "no_ai_is_not_model_inference": false
   },
   "flow_windows": {
-    "items_with_signal": 55,
+    "items_with_signal": 57,
     "items_in_rotation": 61,
     "items_without_volume": [
       "nifty50",
       "niftybank",
       "niftyit",
       "nifty500",
-      "hongkong",
-      "japan",
       "dollar",
       "usdinr",
       "eurusd",
@@ -206,7 +196,7 @@
     "status": "ok",
     "fred": {
       "status": "ok",
-      "rows_seen": 930,
+      "rows_seen": 932,
       "unmatched_releases": []
     },
     "events": 7,
@@ -221,8 +211,8 @@
     "from_listed_publishers": 400,
     "kept": 36,
     "company_stories": 14,
-    "seconds": 9.9,
-    "slowest_answer_seconds": 0.3,
+    "seconds": 10.6,
+    "slowest_answer_seconds": 1.2,
     "errors": [],
     "advisories": [],
     "feeds": {
@@ -234,7 +224,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 2
+          "usable": 1
         },
         {
           "id": "cnbc_earnings",
@@ -248,7 +238,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 14
+          "usable": 13
         },
         {
           "id": "cnbc_economy",
@@ -276,7 +266,7 @@
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 40,
-          "usable": 16
+          "usable": 17
         },
         {
           "id": "wsj_economy",
@@ -330,8 +320,8 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 161,
-      "same_headline_again": 20
+      "older_than_limit": 162,
+      "same_headline_again": 25
     },
     "top_other_sites": []
   },
@@ -344,13 +334,12 @@
     "rejected_answers": 3,
     "reasons": [
       "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "gemini: drivers_view contains a number",
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use..."
     ],
     "ai_configured": true,
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-3.5-flash",
       "nvidia/nemotron-3-ultra-550b-a55b:free"
     ],
     "free_pool": [
@@ -414,14 +403,8 @@
     "model_results": [
       {
         "model": "nvidia/nemotron-3-ultra-550b-a55b",
-        "accepted": 6,
-        "rejected": 0,
-        "empty": 0
-      },
-      {
-        "model": "gemini-3.5-flash",
-        "accepted": 10,
-        "rejected": 1,
+        "accepted": 13,
+        "rejected": 3,
         "empty": 0
       }
     ]
