@@ -15,15 +15,19 @@
       "region": [
         "US"
       ],
-      "affected": [],
+      "affected": [
+        "US financials",
+        "US banks",
+        "US consumer discretionary"
+      ],
       "direction": "unclear",
-      "horizon": "weeks",
+      "horizon": "months",
       "novelty": "new",
-      "confidence": "high",
-      "one_line_reason": "Federal Reserve announced dollar thresholds for consumer credit and leasing rule applicability.",
+      "confidence": "medium",
+      "one_line_reason": "Regulatory thresholds for consumer credit and lease rules announced",
       "classifier": "validated_model_json",
-      "model_provider": "gemini",
-      "model_name": "gemini-3.5-flash",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -44,15 +48,19 @@
       "region": [
         "US"
       ],
-      "affected": [],
+      "affected": [
+        "US financials",
+        "US banks",
+        "US real estate"
+      ],
       "direction": "unclear",
-      "horizon": "weeks",
+      "horizon": "months",
       "novelty": "new",
-      "confidence": "high",
-      "one_line_reason": "Federal Reserve announced dollar threshold exemptions for higher priced mortgage loan appraisal rules.",
+      "confidence": "medium",
+      "one_line_reason": "Mortgage appraisal exemption thresholds announced for higher-priced loans",
       "classifier": "validated_model_json",
-      "model_provider": "gemini",
-      "model_name": "gemini-3.5-flash",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -69,19 +77,23 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "f5859676338445cf",
-      "event_type": "rates",
+      "event_type": "central_bank",
       "region": [
         "US"
       ],
-      "affected": [],
+      "affected": [
+        "US financials",
+        "US banks",
+        "US short-term Treasuries"
+      ],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "weeks",
       "novelty": "new",
-      "confidence": "high",
-      "one_line_reason": "Federal Reserve released minutes covering discount rate meetings.",
+      "confidence": "medium",
+      "one_line_reason": "Discount rate meeting minutes released for October meetings",
       "classifier": "validated_model_json",
-      "model_provider": "gemini",
-      "model_name": "gemini-3.5-flash",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -106,11 +118,11 @@
       "direction": "unclear",
       "horizon": "intraday",
       "novelty": "new",
-      "confidence": "high",
-      "one_line_reason": "Federal Reserve announced winners of an academic competition.",
+      "confidence": "low",
+      "one_line_reason": "College Fed Challenge winners announced by Federal Reserve",
       "classifier": "validated_model_json",
-      "model_provider": "gemini",
-      "model_name": "gemini-3.5-flash",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -132,16 +144,18 @@
         "US"
       ],
       "affected": [
-        "US banks"
+        "US banks",
+        "US financials",
+        "US short-term Treasuries"
       ],
       "direction": "unclear",
       "horizon": "weeks",
       "novelty": "new",
-      "confidence": "high",
-      "one_line_reason": "Federal Reserve released survey results on bank reserve balance management strategies.",
+      "confidence": "medium",
+      "one_line_reason": "Survey on bank reserve management strategies released",
       "classifier": "validated_model_json",
-      "model_provider": "gemini",
-      "model_name": "gemini-3.5-flash",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -166,10 +180,10 @@
         "US banks"
       ],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "weeks",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve enforcement action against a former bank employee lacks clear market impact.",
+      "one_line_reason": "Enforcement action against a bank employee affects regulatory standing but market reaction remains unclear.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -195,10 +209,10 @@
       ],
       "affected": [],
       "direction": "unclear",
-      "horizon": "weeks",
+      "horizon": "days",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Release of policy meeting minutes provides monetary outlook context without immediate market movement.",
+      "one_line_reason": "Release of central bank meeting minutes without detailed economic policy stance yields unclear directional impact.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -223,14 +237,13 @@
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials"
+        "US banks"
       ],
       "direction": "unclear",
-      "horizon": "weeks",
+      "horizon": "months",
       "novelty": "follow_up",
       "confidence": "high",
-      "one_line_reason": "Extension of comment period for risk management guidance leaves regulatory impact uncertain.",
+      "one_line_reason": "Extension of comment period for risk management guidance delays final regulatory decisions.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -255,14 +268,13 @@
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials"
+        "US banks"
       ],
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Announcement of payment services pricing and check service changes has unclear overall financial effect.",
+      "one_line_reason": "Changes to bank payment and check service pricing have an unconfirmed broader market effect.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -291,7 +303,7 @@
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Revised meeting schedule is administrative and does not alter policy expectations.",
+      "one_line_reason": "Procedural updates to central bank meeting schedules carry no direct directional sentiment.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -316,13 +328,14 @@
         "US"
       ],
       "affected": [
-        "US banks"
+        "US banks",
+        "US financials"
       ],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "weeks",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve issues enforcement action regarding a former bank employee.",
+      "one_line_reason": "Federal Reserve Board issues enforcement action against a former bank employee.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -347,13 +360,14 @@
         "US"
       ],
       "affected": [
-        "US banks"
+        "US banks",
+        "US financials"
       ],
       "direction": "unclear",
       "horizon": "weeks",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve approves banking applications for specified financial entities.",
+      "one_line_reason": "Federal Reserve Board approves banking applications for Mutual Federal Bancorp and MFB Bancorp.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -378,13 +392,14 @@
         "US"
       ],
       "affected": [
-        "US banks"
+        "US banks",
+        "US financials"
       ],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "weeks",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve terminates an enforcement action against targeted banking entities.",
+      "one_line_reason": "Federal Reserve Board terminates enforcement action against banking entities.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -409,13 +424,14 @@
         "US"
       ],
       "affected": [
-        "US banks"
+        "US banks",
+        "US financials"
       ],
       "direction": "unclear",
       "horizon": "weeks",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve approves application related to banking institution operations.",
+      "one_line_reason": "Federal Reserve Board approves application by The Bank of Nova Scotia.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -441,16 +457,44 @@
       ],
       "affected": [
         "S&P 500",
+        "US long Treasury proxy",
         "US dollar index"
       ],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve releases official statement from Federal Open Market Committee.",
+      "one_line_reason": "Federal Reserve releases its official FOMC statement detailing monetary policy decisions.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
+      "human_review_required": true
+    },
+    "confirmation": "too_early_or_unverified"
+  },
+  {
+    "headline_id": "789440b455e14409",
+    "title": "Piero Cipollone: Interview with The Asian Banker",
+    "publisher": "European Central Bank",
+    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+    "event_type": "other",
+    "impact": "unconfirmed",
+    "direction": "unclear",
+    "data": "Headline only",
+    "reading": "No verified causal market reaction",
+    "classification": {
+      "headline_id": "789440b455e14409",
+      "event_type": "other",
+      "region": [
+        "EU"
+      ],
+      "affected": [],
+      "direction": "unclear",
+      "horizon": "days",
+      "novelty": "new",
+      "confidence": "low",
+      "one_line_reason": "Official headline metadata only; market reaction not independently confirmed",
+      "classifier": "deterministic_rules_NOT_AI",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -818,33 +862,6 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "c4768f7f969a2ed9",
-      "event_type": "other",
-      "region": [
-        "EU"
-      ],
-      "affected": [],
-      "direction": "unclear",
-      "horizon": "days",
-      "novelty": "new",
-      "confidence": "low",
-      "one_line_reason": "Official headline metadata only; market reaction not independently confirmed",
-      "classifier": "deterministic_rules_NOT_AI",
-      "human_review_required": true
-    },
-    "confirmation": "too_early_or_unverified"
-  },
-  {
-    "headline_id": "b082065da5343683",
-    "title": "Boris Vujčić: Risks and resilience in the euro area financial system",
-    "publisher": "European Central Bank",
-    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261116~db374b56ab.en.html",
-    "event_type": "other",
-    "impact": "unconfirmed",
-    "direction": "unclear",
-    "data": "Headline only",
-    "reading": "No verified causal market reaction",
-    "classification": {
-      "headline_id": "b082065da5343683",
       "event_type": "other",
       "region": [
         "EU"
