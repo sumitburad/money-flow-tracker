@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-01T09:41:27.534324+05:30
+# Global Money-Flow Brief | 2026-12-01T12:16:00.733035+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Broader Money Flows Show Monthly Pressure Easing As Regional Equities And Style Segments Gain Shorter-Term Traction
+Cross-asset volume flows show improving short-term conditions while monthly indicators remain subdued, with equities regaining momentum across select regional benchmarks and domestic technology sectors.
 
-The overall flow trend is improving despite a month led by outflows. Across the month, the market risk tone reflects a risk-off setting, though the weekly tone is mixed as conditions improve. Over the month, money moved into Equity sectors and themes while leaving Country and regional markets, Size and style, Metals, and Crypto. More recently, weekly participation picked up across Country and regional markets alongside Size and style, while Real estate (REITs) experienced daily outflows.
+Across the monthly timeline, cross-asset capital movement reflects a risk-off stance, led by volume outflows in foreign equities, metals, and digital assets. However, conditions are improving over the daily and weekly intervals, where risk tone appears mixed. Capital inflows over the past week show capital returning to Country and regional markets, including Nifty fifty and Japan equities, alongside Size and style assets like US growth stocks. Conversely, Equity sectors and themes show weakening momentum as profit-taking affects banking and infrastructure.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: risk-off over the last month and mixed over the last week (the short-term picture is improving).
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: risk-off over the last month and m
 - US consumer price inflation (CPI): 2026-12-10 (in 9 days). Date from FRED's release calendar.
 - US producer prices (PPI): 2026-12-15 (in 14 days). Date from FRED's release calendar.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-01T09:41:27.534324+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-01T12:16:00.733035+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._

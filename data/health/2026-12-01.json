@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2026-12-01T09:41:27.534324+05:30",
-  "run_slot": "primary",
-  "completed_at_utc": "2026-12-01T04:13:55.973934+00:00",
+  "as_of_ist": "2026-12-01T12:16:00.733035+05:30",
+  "run_slot": "backup",
+  "completed_at_utc": "2026-12-01T06:48:25.632010+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
   "status": "degraded",
@@ -137,8 +137,8 @@
     "from_listed_publishers": 400,
     "kept": 36,
     "company_stories": 14,
-    "seconds": 10.2,
-    "slowest_answer_seconds": 0.4,
+    "seconds": 9.3,
+    "slowest_answer_seconds": 0.2,
     "errors": [],
     "advisories": [],
     "feeds": {
@@ -164,21 +164,21 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 16
+          "usable": 17
         },
         {
           "id": "cnbc_economy",
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 4
+          "usable": 3
         },
         {
           "id": "cnbc_energy",
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 8
+          "usable": 7
         },
         {
           "id": "wsj_markets",
@@ -199,7 +199,7 @@
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 36,
-          "usable": 8
+          "usable": 9
         },
         {
           "id": "marketwatch_top",
@@ -247,7 +247,7 @@
     },
     "dropped": {
       "older_than_limit": 148,
-      "same_headline_again": 27
+      "same_headline_again": 25
     },
     "top_other_sites": []
   },
@@ -258,7 +258,7 @@
     ],
     "rejected_answers": 1,
     "reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+      "gemini: no answer within 75 seconds"
     ],
     "ai_configured": true,
     "empty_reply_retries": 0,
