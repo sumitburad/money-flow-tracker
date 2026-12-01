@@ -1,14 +1,14 @@
-# Global Money-Flow Brief | 2026-12-02T00:38:16.405907+05:30
+# Global Money-Flow Brief | 2026-12-02T04:32:26.234413+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
-## Executive summary (rule-based, no AI used)
-Money flow across the tracked markets is outflow-led over the month, mixed over the week and mixed on the latest day; the picture is improving.
+## Executive summary (AI-written, rule-checked)
+Money flows show an improving overall trajectory as equity sectors and size factors pick up daily participation, despite persistent monthly outflows across bonds, metals and cryptocurrency markets.
 
-Over the week, money appears to be moving into Country and regional markets and Size and style. Over the month, money appears to be moving into Equity sectors and themes and out of Country and regional markets, Size and style, Metals and Crypto. Among sectors and themes this week, inflow is visible in Nifty IT ETF (ITBEES) and Nifty IT and outflow in Nifty Infrastructure ETF (INFRABEES). Flow is improving in Country and regional markets, Size and style and Metals and weakening in Real estate (REITs). The risk-tone checklist reads risk-off over the month and mixed over the last week, so the short-term mood is improving.
+Across timeframes, overall flow trend is improving despite monthly outflows. Across asset groups, money moves into equity sectors and themes alongside size and style over the daily period, while crypto and real estate experience outflows. On a weekly basis, Nifty IT ETF and Japan equities show inflows, while emerging-market USD bonds face outflows. Over the month, US dollar ETF shows inflows while gold, silver, US long Treasury proxy and Bitcoin experience outflows. The rotation view indicates a mixed risk tone.
 
 ## Risk tone
-Risk tone, from a checklist of market groups: risk-off over the last month and mixed over the last week (the short-term picture is improving).
+Risk tone, from a checklist of market groups: mixed over the last month and mixed over the last week.
 
 ## Where money is flowing
 **Data — supportive evidence:**
@@ -19,9 +19,9 @@ Risk tone, from a checklist of market groups: risk-off over the last month and m
 - Euro area equities proxy: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FEZ/history/)
 
 ## What is driving it
-- Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions — unconfirmed; [source](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm)
+- Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure — unconfirmed; [source](https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm)
 - Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans — unconfirmed; [source](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm)
-- Minutes of the Board's discount rate meetings on October 19 and October 28, 2026 — unconfirmed; [source](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm)
+- Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions — unconfirmed; [source](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm)
 
 ## Liquidity check
 **Data:** Official U.S. macro series and their dates appear in the feed's macro section.
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: risk-off over the last month and m
 - US consumer price inflation (CPI): 2026-12-10 (in 8 days). Date from FRED's release calendar.
 - US producer prices (PPI): 2026-12-15 (in 13 days). Date from FRED's release calendar.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-02T00:38:16.405907+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-02T04:32:26.234413+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
