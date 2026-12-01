@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-01T07:54:21.967244+05:30
+# Global Money-Flow Brief | 2026-12-01T09:41:27.534324+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
-## Executive summary (rule-based, no AI used)
-Money flow across the tracked markets is outflow-led over the month, mixed over the week and mixed on the latest day; the picture is improving.
+## Executive summary (AI-written, rule-checked)
+Broader Money Flows Show Monthly Pressure Easing As Regional Equities And Style Segments Gain Shorter-Term Traction
 
-Over the week, money appears to be moving into Country and regional markets and Size and style. Over the month, money appears to be moving into Equity sectors and themes and out of Country and regional markets, Size and style, Metals and Crypto. Among sectors and themes this week, inflow is visible in Nifty IT ETF (ITBEES) and Nifty IT and outflow in PSU Bank ETF (PSUBNKBEES) and Nifty Infrastructure ETF (INFRABEES). Flow is improving in Country and regional markets, Size and style, Metals and Crypto and weakening in Equity sectors and themes and Real estate (REITs). The risk-tone checklist reads risk-off over the month and mixed over the last week, so the short-term mood is improving.
+The overall flow trend is improving despite a month led by outflows. Across the month, the market risk tone reflects a risk-off setting, though the weekly tone is mixed as conditions improve. Over the month, money moved into Equity sectors and themes while leaving Country and regional markets, Size and style, Metals, and Crypto. More recently, weekly participation picked up across Country and regional markets alongside Size and style, while Real estate (REITs) experienced daily outflows.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: risk-off over the last month and mixed over the last week (the short-term picture is improving).
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: risk-off over the last month and m
 - US consumer price inflation (CPI): 2026-12-10 (in 9 days). Date from FRED's release calendar.
 - US producer prices (PPI): 2026-12-15 (in 14 days). Date from FRED's release calendar.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-01T07:54:21.967244+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-01T09:41:27.534324+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
