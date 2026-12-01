@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-11-30T21:33:40.844789+05:30
+# Global Money-Flow Brief | 2026-12-01T07:54:21.967244+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
-## Executive summary (AI-written, rule-checked)
-Mixed daily and weekly flows; monthly outflows easing with improving trend, rotation into sectors, small caps, bonds and real estate
+## Executive summary (rule-based, no AI used)
+Money flow across the tracked markets is outflow-led over the month, mixed over the week and mixed on the latest day; the picture is improving.
 
-Daily flows mixed with money appearing to enter size and style and crypto. Weekly flows mixed but led by inflows into equity sectors, size and style, bonds and real estate while metals see outflows. Monthly flows remain outflow led but trend improving; outflows from country markets, size and style, metals and crypto; inflows into equity sectors. Risk tone shows month risk off, week mixed with shift improving.
+Over the week, money appears to be moving into Country and regional markets and Size and style. Over the month, money appears to be moving into Equity sectors and themes and out of Country and regional markets, Size and style, Metals and Crypto. Among sectors and themes this week, inflow is visible in Nifty IT ETF (ITBEES) and Nifty IT and outflow in PSU Bank ETF (PSUBNKBEES) and Nifty Infrastructure ETF (INFRABEES). Flow is improving in Country and regional markets, Size and style, Metals and Crypto and weakening in Equity sectors and themes and Real estate (REITs). The risk-tone checklist reads risk-off over the month and mixed over the last week, so the short-term mood is improving.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: risk-off over the last month and mixed over the last week (the short-term picture is improving).
@@ -15,8 +15,8 @@ Risk tone, from a checklist of market groups: risk-off over the last month and m
 - No qualifying directional signal; data may be incomplete.
 **Data — opposing evidence:**
 - China equities proxy: Bearish (Steady); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FXI/history/)
-- Hong Kong equities: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/%5EHSI/history/)
 - Euro area equities proxy: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FEZ/history/)
+- Emerging markets: Bearish (Steady); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/EEM/history/)
 
 ## What is driving it
 - Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions — unconfirmed; [source](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm)
@@ -33,9 +33,9 @@ Risk tone, from a checklist of market groups: risk-off over the last month and m
 - **Treasurer:** Separate liquidity changes from asset-specific flows; review stale-series alerts.
 
 ## Watch next
-- US jobs report: 2026-12-04 (in 4 days). Date from FRED's release calendar.
-- Fed interest-rate decision (FOMC): 2026-12-09 (in 9 days). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
-- US consumer price inflation (CPI): 2026-12-10 (in 10 days). Date from FRED's release calendar.
-- US producer prices (PPI): 2026-12-15 (in 15 days). Date from FRED's release calendar.
+- US jobs report: 2026-12-04 (in 3 days). Date from FRED's release calendar.
+- Fed interest-rate decision (FOMC): 2026-12-09 (in 8 days). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
+- US consumer price inflation (CPI): 2026-12-10 (in 9 days). Date from FRED's release calendar.
+- US producer prices (PPI): 2026-12-15 (in 14 days). Date from FRED's release calendar.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-11-30T21:33:40.844789+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-01T07:54:21.967244+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
