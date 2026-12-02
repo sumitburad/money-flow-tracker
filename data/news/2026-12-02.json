@@ -23,7 +23,7 @@
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Fed finalizes rule expanding FedNow access via intermediaries",
+      "one_line_reason": "Fed finalizes rule enabling intermediaries for FedNow instant payments",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -56,7 +56,7 @@
       "horizon": "months",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Agencies set appraisal exemption thresholds for higher-priced mortgages",
+      "one_line_reason": "Agencies set dollar thresholds for appraisal exemption on higher-priced mortgages",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -85,11 +85,11 @@
         "US financials",
         "US consumer discretionary"
       ],
-      "direction": "mixed",
+      "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Agencies update dollar thresholds for truth-in-lending and leasing rules",
+      "one_line_reason": "Agencies announce thresholds for truth in lending and consumer leasing rules",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -116,13 +116,14 @@
       "affected": [
         "US banks",
         "US financials",
-        "US short-term Treasuries"
+        "US short-term Treasuries",
+        "US dollar index"
       ],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "weeks",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Fed releases minutes from discount rate meetings",
+      "one_line_reason": "Fed releases minutes of discount rate meetings from late October",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -146,10 +147,7 @@
       "region": [
         "US"
       ],
-      "affected": [
-        "US banks",
-        "US financials"
-      ],
+      "affected": [],
       "direction": "unclear",
       "horizon": "intraday",
       "novelty": "new",
@@ -174,7 +172,7 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "82acfac704767e41",
-      "event_type": "central_bank",
+      "event_type": "liquidity",
       "region": [
         "US"
       ],
@@ -184,11 +182,11 @@
       "direction": "unclear",
       "horizon": "weeks",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "Fed survey reveals bank reserve management practices",
+      "confidence": "high",
+      "one_line_reason": "Survey reports on bank strategies for managing reserve balances without detailing specific financial impacts or market direction.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -216,10 +214,10 @@
       "horizon": "days",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Fed enforcement action against former bank employee",
+      "one_line_reason": "Enforcement action against a former employee presents no confirmed market direction for broad equity indexes.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -240,20 +238,15 @@
       "region": [
         "US"
       ],
-      "affected": [
-        "US banks",
-        "US long Treasury proxy",
-        "US dollar index",
-        "S&P 500"
-      ],
+      "affected": [],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "weeks",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "FOMC minutes released for October meeting",
+      "one_line_reason": "Release of central bank meeting minutes provides policy context with unconfirmed immediate market reaction.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -275,17 +268,16 @@
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials"
+        "US banks"
       ],
       "direction": "unclear",
-      "horizon": "months",
-      "novelty": "follow_up",
-      "confidence": "medium",
-      "one_line_reason": "Agencies extend comment period for third-party risk guidance",
+      "horizon": "weeks",
+      "novelty": "new",
+      "confidence": "high",
+      "one_line_reason": "Extension of comment period for risk guidance carries unclear market direction for banking entities.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -302,22 +294,21 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "697d000e72a48d8d",
-      "event_type": "central_bank",
+      "event_type": "regulation",
       "region": [
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials"
+        "US banks"
       ],
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "Fed announces new payment services pricing",
+      "confidence": "high",
+      "one_line_reason": "Pricing adjustments for central bank services carry unconfirmed market impacts across financial institutions.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -338,17 +329,15 @@
       "region": [
         "US"
       ],
-      "affected": [
-        "US banks"
-      ],
+      "affected": [],
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Fed releases revised tentative FOMC meeting schedule",
+      "one_line_reason": "Federal Reserve releases meeting schedule revision.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -376,10 +365,10 @@
       "horizon": "days",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Fed takes enforcement action against former United Community Bank employee",
+      "one_line_reason": "Federal Reserve issues enforcement action against former bank employee.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -404,13 +393,13 @@
         "US banks"
       ],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "weeks",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Fed approves applications for Mutual Federal Bancorp and MFB Bancorp",
+      "one_line_reason": "Federal Reserve approves banking applications.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -438,10 +427,10 @@
       "horizon": "days",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Fed terminates enforcement action against Allegiant United Holdings and Nano Banc",
+      "one_line_reason": "Federal Reserve terminates enforcement action.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -466,13 +455,13 @@
         "US banks"
       ],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "weeks",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Fed approves application for Bank of Nova Scotia US operations",
+      "one_line_reason": "Federal Reserve approves application by bank.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
