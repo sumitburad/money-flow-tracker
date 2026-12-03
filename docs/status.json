@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2026-12-02T19:19:50.400743+05:30",
-  "run_slot": "backup",
-  "completed_at_utc": "2026-12-02T13:54:29.270068+00:00",
+  "as_of_ist": "2026-12-03T05:50:30.851295+05:30",
+  "run_slot": "primary",
+  "completed_at_utc": "2026-12-03T00:23:20.316022+00:00",
   "needs_retry": true,
   "official_source_problems": 1,
   "status": "degraded",
@@ -67,17 +67,16 @@
     "rule_fallback": 15,
     "rejected_model_responses": 5,
     "providers_used": [
-      "openrouter",
-      "gemini"
+      "gemini",
+      "openrouter"
     ],
     "empty_reply_retries": 0,
     "models_seen": [
-      "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "gemini-3.5-flash"
+      "gemini-3.5-flash",
+      "nvidia/nemotron-3-ultra-550b-a55b:free"
     ],
     "failure_reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x3)",
-      "gemini: no answer within 75 seconds",
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x4)",
       "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use..."
     ],
     "free_pool": [
@@ -118,16 +117,16 @@
         "result": "spare, thinks"
       },
       {
+        "id": "recursive/flint-v1.1:free",
+        "result": "size unknown"
+      },
+      {
         "id": "scaledown/toolcall:free",
         "result": "size unknown"
       },
       {
         "id": "liquid/lfm-3-1.7b:free",
         "result": "too small"
-      },
-      {
-        "id": "recursive/flint-v1.0:free",
-        "result": "size unknown"
       },
       {
         "id": "nvidia/nemotron-3.5-super-vl:free",
@@ -140,14 +139,14 @@
     ],
     "model_results": [
       {
-        "model": "nvidia/nemotron-3-ultra-550b-a55b",
-        "accepted": 5,
+        "model": "gemini-3.5-flash",
+        "accepted": 10,
         "rejected": 0,
         "empty": 0
       },
       {
-        "model": "gemini-3.5-flash",
-        "accepted": 10,
+        "model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "accepted": 5,
         "rejected": 0,
         "empty": 0
       }
@@ -156,15 +155,9 @@
     "no_ai_is_not_model_inference": false
   },
   "flow_windows": {
-    "items_with_signal": 55,
+    "items_with_signal": 61,
     "items_in_rotation": 61,
     "items_without_volume": [
-      "nifty50",
-      "niftybank",
-      "niftyit",
-      "nifty500",
-      "hongkong",
-      "japan",
       "dollar",
       "usdinr",
       "eurusd",
@@ -175,7 +168,7 @@
   },
   "regime": {
     "status": "ok",
-    "label": "mixed",
+    "label": "risk_off",
     "short_term_label": "mixed",
     "checks_with_data": {
       "week": 8,
@@ -201,7 +194,7 @@
     "status": "ok",
     "fred": {
       "status": "ok",
-      "rows_seen": 853,
+      "rows_seen": 812,
       "unmatched_releases": []
     },
     "events": 7,
@@ -216,8 +209,8 @@
     "from_listed_publishers": 400,
     "kept": 36,
     "company_stories": 14,
-    "seconds": 10.4,
-    "slowest_answer_seconds": 0.5,
+    "seconds": 9.5,
+    "slowest_answer_seconds": 0.2,
     "errors": [],
     "advisories": [],
     "feeds": {
@@ -236,7 +229,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 2
+          "usable": 4
         },
         {
           "id": "cnbc_technology",
@@ -257,7 +250,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 8
+          "usable": 7
         },
         {
           "id": "wsj_markets",
@@ -325,27 +318,25 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 111,
-      "same_headline_again": 29
+      "older_than_limit": 110,
+      "same_headline_again": 25
     },
     "top_other_sites": []
   },
   "executive_summary": {
-    "method": "rules_only",
+    "method": "ai_validated",
     "providers_tried": [
-      "gemini",
-      "openrouter"
+      "gemini"
     ],
-    "rejected_answers": 4,
+    "rejected_answers": 1,
     "reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use...",
-      "openrouter: empty reply from nvidia/nemotron-3-ultra-550b-a55b:free: it used all its room thinking (finish: length)"
+      "gemini: no answer within 75 seconds"
     ],
     "ai_configured": true,
-    "empty_reply_retries": 1,
-    "models_seen": [],
+    "empty_reply_retries": 0,
+    "models_seen": [
+      "gemini-3.5-flash"
+    ],
     "free_pool": [
       "nvidia/nemotron-3-ultra-550b-a55b:free",
       "google/gemma-4-31b-it:free",
@@ -384,16 +375,16 @@
         "result": "spare, thinks"
       },
       {
+        "id": "recursive/flint-v1.1:free",
+        "result": "size unknown"
+      },
+      {
         "id": "scaledown/toolcall:free",
         "result": "size unknown"
       },
       {
         "id": "liquid/lfm-3-1.7b:free",
         "result": "too small"
-      },
-      {
-        "id": "recursive/flint-v1.0:free",
-        "result": "size unknown"
       },
       {
         "id": "nvidia/nemotron-3.5-super-vl:free",
@@ -406,14 +397,14 @@
     ],
     "model_results": [
       {
-        "model": "nvidia/nemotron-3-ultra-550b-a55b",
-        "accepted": 5,
+        "model": "gemini-3.5-flash",
+        "accepted": 11,
         "rejected": 0,
-        "empty": 2
+        "empty": 0
       },
       {
-        "model": "gemini-3.5-flash",
-        "accepted": 10,
+        "model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "accepted": 5,
         "rejected": 0,
         "empty": 0
       }
