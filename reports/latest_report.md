@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-03T21:33:46.548834+05:30
+# Global Money-Flow Brief | 2026-12-03T23:33:50.316025+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
-## Executive summary (rule-based, no AI used)
-Money flow across the tracked markets is outflow-led over the month, mixed over the week and mixed on the latest day; the picture is improving.
+## Executive summary (AI-written, rule-checked)
+Daily and weekly flows mixed; monthly outflows in equities, bonds, metals, crypto; risk tone mixed monthly, risk-on weekly; trend improving
 
-Over the week, money appears to be moving into Energy commodities. Over the month, money appears to be moving out of Country and regional markets, Bonds and credit, Metals and Crypto, and no asset class shows a clear inflow. Flow is improving in Country and regional markets, Bonds and credit, Metals and Crypto and weakening in none. The risk-tone checklist reads mixed over the month and risk-on over the last week, so the short-term mood is improving.
+Daily and weekly verdicts mixed; monthly outflows lead in country markets, bonds, metals, crypto. Weekly inflows in energy, Japan and Brazil equities, silver, copper. Monthly inflows favor Indian equities and consumer sectors; outflows hit US tech, semiconductors, AI theme, US banks, energy, materials, gold, crypto. Trend improving. Risk tone mixed monthly, risk-on weekly, shift improving. Macro shows rising US yields, shrinking central bank balance sheets, higher money supply.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: mixed over the last month and risk-on over the last week (the short-term picture is improving).
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: mixed over the last month and risk
 - US consumer price inflation (CPI): 2026-12-10 (in 7 days). Date from FRED's release calendar.
 - US producer prices (PPI): 2026-12-15 (in 12 days). Date from FRED's release calendar.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-03T21:33:46.548834+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-03T23:33:50.316025+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
