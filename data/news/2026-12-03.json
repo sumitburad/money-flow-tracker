@@ -23,7 +23,7 @@
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Fed finalizes rule enabling intermediaries for FedNow instant payments.",
+      "one_line_reason": "Fed finalizes rule enabling intermediaries for FedNow instant payments",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -52,11 +52,11 @@
         "US financials",
         "US real estate"
       ],
-      "direction": "mixed",
+      "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Agencies set appraisal exemption thresholds for higher-priced mortgages.",
+      "one_line_reason": "Agencies set appraisal exemption thresholds for higher-priced mortgages",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -89,7 +89,7 @@
       "horizon": "months",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Agencies set dollar thresholds for truth in lending and consumer leasing rules.",
+      "one_line_reason": "Agencies update dollar thresholds for truth-in-lending and consumer leasing rules",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -109,23 +109,17 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "f5859676338445cf",
-      "event_type": "central_bank",
+      "event_type": "other",
       "region": [
         "US"
       ],
-      "affected": [
-        "US banks",
-        "US financials",
-        "US short-term Treasuries"
-      ],
+      "affected": [],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "Fed releases minutes of discount rate meetings from October.",
-      "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "confidence": "low",
+      "one_line_reason": "Official headline metadata only; market reaction not independently confirmed",
+      "classifier": "deterministic_rules_NOT_AI",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -146,14 +140,12 @@
       "region": [
         "US"
       ],
-      "affected": [
-        "US banks"
-      ],
+      "affected": [],
       "direction": "unclear",
       "horizon": "intraday",
       "novelty": "new",
       "confidence": "low",
-      "one_line_reason": "Fed announces winners of College Fed Challenge competition.",
+      "one_line_reason": "Fed announces College Fed Challenge winners",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -181,10 +173,10 @@
         "US banks"
       ],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "weeks",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Fed publishes bank reserve management survey",
+      "one_line_reason": "Fed releases survey on bank reserve management strategies",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -235,23 +227,17 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "a34973bc4d957dc2",
-      "event_type": "central_bank",
+      "event_type": "other",
       "region": [
         "US"
       ],
-      "affected": [
-        "US long Treasury proxy",
-        "US dollar index",
-        "US banks"
-      ],
+      "affected": [],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
-      "confidence": "high",
-      "one_line_reason": "FOMC minutes released for October meeting",
-      "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "confidence": "low",
+      "one_line_reason": "Official headline metadata only; market reaction not independently confirmed",
+      "classifier": "deterministic_rules_NOT_AI",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -276,10 +262,10 @@
         "US banks"
       ],
       "direction": "unclear",
-      "horizon": "weeks",
+      "horizon": "months",
       "novelty": "follow_up",
       "confidence": "medium",
-      "one_line_reason": "Agencies extend comment period for risk guidance",
+      "one_line_reason": "Agencies extend comment period for third-party risk guidance",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -303,17 +289,13 @@
       "region": [
         "US"
       ],
-      "affected": [
-        "US banks"
-      ],
+      "affected": [],
       "direction": "unclear",
-      "horizon": "months",
+      "horizon": "days",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "Fed announces new payment service pricing for banks",
-      "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "confidence": "low",
+      "one_line_reason": "Official headline metadata only; market reaction not independently confirmed",
+      "classifier": "deterministic_rules_NOT_AI",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -367,8 +349,8 @@
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
-      "confidence": "low",
-      "one_line_reason": "Enforcement action against former bank employee",
+      "confidence": "high",
+      "one_line_reason": "Fed takes enforcement action against former bank employee",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -398,8 +380,8 @@
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "Fed approves bank applications",
+      "confidence": "high",
+      "one_line_reason": "Fed approves applications for Mutual Federal Bancorp and MFB Bancorp",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -429,8 +411,8 @@
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "Fed terminates enforcement action",
+      "confidence": "high",
+      "one_line_reason": "Fed terminates enforcement action against Allegiant United and Nano entities",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -460,8 +442,8 @@
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "Fed approves foreign bank application",
+      "confidence": "high",
+      "one_line_reason": "Fed approves application for Bank of Nova Scotia",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",

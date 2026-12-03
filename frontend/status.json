@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2026-12-03T09:43:16.207914+05:30",
-  "run_slot": "backup",
-  "completed_at_utc": "2026-12-03T04:20:20.680326+00:00",
+  "as_of_ist": "2026-12-03T21:33:46.548834+05:30",
+  "run_slot": "primary",
+  "completed_at_utc": "2026-12-03T16:08:16.771814+00:00",
   "needs_retry": true,
   "official_source_problems": 1,
   "status": "degraded",
@@ -63,9 +63,9 @@
   "ai_classification": {
     "model_configured": true,
     "model_calls": 10,
-    "model_classified": 14,
-    "rule_fallback": 16,
-    "rejected_model_responses": 8,
+    "model_classified": 11,
+    "rule_fallback": 19,
+    "rejected_model_responses": 11,
     "providers_used": [
       "openrouter"
     ],
@@ -74,10 +74,9 @@
       "nvidia/nemotron-3-ultra-550b-a55b:free"
     ],
     "failure_reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x4)",
-      "gemini: no answer within 75 seconds (x2)",
-      "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use...",
-      "openrouter: a tag failed the checks (free-form rationale must have no numerical assertions)"
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x6)",
+      "openrouter: a tag failed the checks (free-form rationale must have no numerical assertions) (x4)",
+      "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use..."
     ],
     "free_pool": [
       "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -148,8 +147,8 @@
     "model_results": [
       {
         "model": "nvidia/nemotron-3-ultra-550b-a55b",
-        "accepted": 14,
-        "rejected": 1,
+        "accepted": 11,
+        "rejected": 4,
         "empty": 0
       }
     ],
@@ -157,9 +156,13 @@
     "no_ai_is_not_model_inference": false
   },
   "flow_windows": {
-    "items_with_signal": 60,
+    "items_with_signal": 56,
     "items_in_rotation": 61,
     "items_without_volume": [
+      "nifty50",
+      "niftybank",
+      "niftyit",
+      "nifty500",
       "dollar",
       "usdinr",
       "eurusd",
@@ -172,7 +175,7 @@
   "regime": {
     "status": "ok",
     "label": "mixed",
-    "short_term_label": "mixed",
+    "short_term_label": "risk_on",
     "checks_with_data": {
       "week": 8,
       "month": 8
@@ -212,8 +215,8 @@
     "from_listed_publishers": 400,
     "kept": 36,
     "company_stories": 14,
-    "seconds": 9.7,
-    "slowest_answer_seconds": 0.3,
+    "seconds": 9.8,
+    "slowest_answer_seconds": 0.2,
     "errors": [],
     "advisories": [],
     "feeds": {
@@ -225,7 +228,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 6
+          "usable": 8
         },
         {
           "id": "cnbc_earnings",
@@ -246,7 +249,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 11
+          "usable": 9
         },
         {
           "id": "cnbc_energy",
@@ -267,14 +270,14 @@
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 40,
-          "usable": 29
+          "usable": 30
         },
         {
           "id": "wsj_economy",
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 36,
-          "usable": 13
+          "usable": 14
         },
         {
           "id": "marketwatch_top",
@@ -302,7 +305,7 @@
           "publisher": "BusinessLine",
           "status": "ok",
           "items": 60,
-          "usable": 30
+          "usable": 29
         },
         {
           "id": "mint_markets",
@@ -321,27 +324,29 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 109,
-      "same_headline_again": 24
+      "older_than_limit": 107,
+      "same_headline_again": 34,
+      "unusable_headline": 1
     },
     "top_other_sites": []
   },
   "executive_summary": {
-    "method": "ai_validated",
+    "method": "rules_only",
     "providers_tried": [
       "gemini",
       "openrouter"
     ],
-    "rejected_answers": 3,
+    "rejected_answers": 4,
     "reasons": [
       "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use..."
+      "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use...",
+      "openrouter: drivers_view contains advice or a prediction"
     ],
     "ai_configured": true,
-    "empty_reply_retries": 1,
+    "empty_reply_retries": 0,
     "models_seen": [
-      "particle-ai/particle-1:free"
+      "nvidia/nemotron-3-ultra-550b-a55b:free"
     ],
     "free_pool": [
       "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -412,14 +417,8 @@
     "model_results": [
       {
         "model": "nvidia/nemotron-3-ultra-550b-a55b",
-        "accepted": 14,
-        "rejected": 1,
-        "empty": 1
-      },
-      {
-        "model": "particle-ai/particle-1",
-        "accepted": 1,
-        "rejected": 0,
+        "accepted": 11,
+        "rejected": 5,
         "empty": 0
       }
     ]
