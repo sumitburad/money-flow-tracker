@@ -1,22 +1,22 @@
-# Global Money-Flow Brief | 2026-12-03T05:50:30.851295+05:30
+# Global Money-Flow Brief | 2026-12-03T09:43:16.207914+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Money flows demonstrate an improving short-term momentum across asset classes despite persistent monthly outflows, as risk tone shifts from monthly risk-off to a mixed weekly stance.
+Month shows outflow-led rotation across markets, bonds, metals and crypto, while the week has selective inflows and risk tone stays mixed.
 
-Across the month, overall flows remain outflow-led, though short-term trends are improving. The monthly risk tone is risk-off, while the weekly risk tone is mixed. Country and regional markets, metals, crypto, and bonds and credit experienced broader monthly outflows. However, recent participation gained in UK equities, Japan equities, silver, and copper. Conversely, US technology, semiconductors, and US banks faced monthly selling pressure, alongside persistent outflows in US growth stocks.
+Day and week are mixed; the month is outflow-led but improving. Country and regional markets show month outflows, with week inflows into Japan, UK and Brazil equities and month inflows into India proxies. Sectors are mixed: week Nifty IT inflow; month Nifty Bank, Nifty Pharma and US consumer staples and discretionary inflows, while Semiconductors, AI and big-data theme, US technology, US banks, US energy and US materials show outflows. Bonds, metals and crypto are month outflow-led but improving; energy and real estate show no clear signal. Risk tone is mixed.
 
 ## Risk tone
-Risk tone, from a checklist of market groups: risk-off over the last month and mixed over the last week (the short-term picture is improving).
+Risk tone, from a checklist of market groups: mixed over the last month and mixed over the last week.
 
 ## Where money is flowing
 **Data — supportive evidence:**
 - No qualifying directional signal; data may be incomplete.
 **Data — opposing evidence:**
 - China equities proxy: Bearish (Steady); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FXI/history/)
-- Hong Kong equities: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/%5EHSI/history/)
 - Euro area equities proxy: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FEZ/history/)
+- Emerging markets: Bearish (Steady); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/EEM/history/)
 
 ## What is driving it
 - Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure — unconfirmed; [source](https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm)
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: risk-off over the last month and m
 - US consumer price inflation (CPI): 2026-12-10 (in 7 days). Date from FRED's release calendar.
 - US producer prices (PPI): 2026-12-15 (in 12 days). Date from FRED's release calendar.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-03T05:50:30.851295+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-03T09:43:16.207914+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
