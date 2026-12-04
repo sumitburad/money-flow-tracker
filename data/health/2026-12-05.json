@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2026-12-05T03:08:29.357566+05:30",
-  "run_slot": "primary",
-  "completed_at_utc": "2026-12-04T21:42:18.779575+00:00",
+  "as_of_ist": "2026-12-05T04:40:44.173618+05:30",
+  "run_slot": "backup",
+  "completed_at_utc": "2026-12-04T23:13:50.220521+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
   "status": "degraded",
@@ -60,31 +60,22 @@
   "institutional_flow_status": "not_configured",
   "ai_classification": {
     "model_configured": true,
-    "model_calls": 4,
+    "model_calls": 3,
     "model_classified": 15,
     "rule_fallback": 15,
-    "rejected_model_responses": 1,
+    "rejected_model_responses": 0,
     "providers_used": [
       "gemini"
     ],
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-flash-latest",
-      "gemini-3.5-flash"
+      "gemini-flash-latest"
     ],
-    "failure_reasons": [
-      "gemini: no answer within 75 seconds"
-    ],
+    "failure_reasons": [],
     "model_results": [
       {
         "model": "gemini-flash-latest",
-        "accepted": 10,
-        "rejected": 0,
-        "empty": 0
-      },
-      {
-        "model": "gemini-3.5-flash",
-        "accepted": 5,
+        "accepted": 15,
         "rejected": 0,
         "empty": 0
       }
@@ -148,8 +139,8 @@
     "from_listed_publishers": 400,
     "kept": 36,
     "company_stories": 14,
-    "seconds": 12.7,
-    "slowest_answer_seconds": 2.0,
+    "seconds": 9.1,
+    "slowest_answer_seconds": 0.2,
     "errors": [],
     "advisories": [],
     "feeds": {
@@ -189,7 +180,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 9
+          "usable": 8
         },
         {
           "id": "wsj_markets",
@@ -203,7 +194,7 @@
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 40,
-          "usable": 30
+          "usable": 29
         },
         {
           "id": "wsj_economy",
@@ -257,8 +248,8 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 99,
-      "same_headline_again": 21,
+      "older_than_limit": 101,
+      "same_headline_again": 20,
       "unusable_headline": 1
     },
     "top_other_sites": []
@@ -268,25 +259,17 @@
     "providers_tried": [
       "gemini"
     ],
-    "rejected_answers": 1,
-    "reasons": [
-      "gemini: no answer within 75 seconds"
-    ],
+    "rejected_answers": 0,
+    "reasons": [],
     "ai_configured": true,
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-3.5-flash"
+      "gemini-flash-latest"
     ],
     "model_results": [
       {
         "model": "gemini-flash-latest",
-        "accepted": 10,
-        "rejected": 0,
-        "empty": 0
-      },
-      {
-        "model": "gemini-3.5-flash",
-        "accepted": 6,
+        "accepted": 16,
         "rejected": 0,
         "empty": 0
       }
