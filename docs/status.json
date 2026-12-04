@@ -1,26 +1,24 @@
 {
-  "as_of_ist": "2026-12-03T23:33:50.316025+05:30",
-  "run_slot": "backup",
-  "completed_at_utc": "2026-12-03T18:05:22.786990+00:00",
-  "needs_retry": true,
-  "official_source_problems": 1,
+  "as_of_ist": "2026-12-04T08:36:12.614982+05:30",
+  "run_slot": "primary",
+  "completed_at_utc": "2026-12-04T03:11:48.758811+00:00",
+  "needs_retry": false,
+  "official_source_problems": 0,
   "status": "degraded",
   "items_configured": 73,
   "price_proxies_current": 73,
-  "macro_series_available": 9,
-  "macro_series_current": 9,
+  "macro_series_available": 11,
+  "macro_series_current": 11,
   "macro_series_stale": [],
   "macro_series_unavailable": [
     "PBOC_TOTAL_ASSETS",
-    "RBI_SYSTEM_LIQUIDITY",
-    "UST_PAR_10Y",
-    "UST_PAR_2Y"
+    "RBI_SYSTEM_LIQUIDITY"
   ],
   "liquidity_regions": {
     "US": {
       "series_id": "WALCL",
       "status": "current",
-      "observation_date": "2026-11-25",
+      "observation_date": "2026-12-02",
       "source": "https://fred.stlouisfed.org/series/WALCL",
       "note": "Not a complete cross-border money flow measurement"
     },
@@ -62,24 +60,100 @@
   "institutional_flow_status": "not_configured",
   "ai_classification": {
     "model_configured": true,
-    "model_calls": 6,
+    "model_calls": 8,
     "model_classified": 15,
     "rule_fallback": 15,
-    "rejected_model_responses": 3,
+    "rejected_model_responses": 5,
     "providers_used": [
+      "openrouter",
       "gemini"
     ],
     "empty_reply_retries": 0,
     "models_seen": [
+      "nvidia/nemotron-3-ultra-550b-a55b:free",
       "gemini-3.5-flash"
     ],
     "failure_reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x3)"
+      "gemini: no answer within 75 seconds (x2)",
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x2)",
+      "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use..."
+    ],
+    "free_pool": [
+      "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "particle-ai/particle-1:free",
+      "google/gemma-4-31b-it:free"
+    ],
+    "pool_thinking": [
+      "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "particle-ai/particle-1:free",
+      "google/gemma-4-31b-it:free"
+    ],
+    "pool_counts": {
+      "free models with an unknown size that are not on a preferred list": 3,
+      "free models whose name says they are small": 1,
+      "models on the avoid list": 2,
+      "free models seen": 12
+    },
+    "pool_seen": [
+      {
+        "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "result": "asked first, thinks briefly"
+      },
+      {
+        "id": "particle-ai/particle-1:free",
+        "result": "backup, thinks briefly"
+      },
+      {
+        "id": "google/gemma-4-31b-it:free",
+        "result": "backup, thinks briefly"
+      },
+      {
+        "id": "google/gemma-4-26b-a4b-it:free",
+        "result": "spare, thinks"
+      },
+      {
+        "id": "baidu/ernie-5.5-flash-preview:free",
+        "result": "spare, thinks"
+      },
+      {
+        "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+        "result": "spare, thinks"
+      },
+      {
+        "id": "~recursive/flint-latest:free",
+        "result": "size unknown"
+      },
+      {
+        "id": "recursive/flint-v1.1:free",
+        "result": "size unknown"
+      },
+      {
+        "id": "scaledown/toolcall:free",
+        "result": "size unknown"
+      },
+      {
+        "id": "liquid/lfm-3-1.7b:free",
+        "result": "too small"
+      },
+      {
+        "id": "nvidia/nemotron-3.5-super-vl:free",
+        "result": "on the avoid list"
+      },
+      {
+        "id": "nvidia/nemotron-3.5-lightning:free",
+        "result": "on the avoid list"
+      }
     ],
     "model_results": [
       {
+        "model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "accepted": 5,
+        "rejected": 0,
+        "empty": 0
+      },
+      {
         "model": "gemini-3.5-flash",
-        "accepted": 15,
+        "accepted": 10,
         "rejected": 0,
         "empty": 0
       }
@@ -88,21 +162,15 @@
     "no_ai_is_not_model_inference": false
   },
   "flow_windows": {
-    "items_with_signal": 55,
+    "items_with_signal": 61,
     "items_in_rotation": 61,
     "items_without_volume": [
-      "nifty50",
-      "niftybank",
-      "niftyit",
-      "nifty500",
-      "uk",
       "dollar",
       "usdinr",
       "eurusd",
       "usdjpy",
       "usdcny",
-      "gbpusd",
-      "platinum"
+      "gbpusd"
     ]
   },
   "regime": {
@@ -118,10 +186,6 @@
   "missing": [],
   "errors": [
     {
-      "source": "us_treasury_par_curve",
-      "error": "HTTPError: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rate"
-    },
-    {
       "source": "institutional_flows",
       "error": "Authorized NSE broker feed or final NSDL access unavailable"
     }
@@ -133,35 +197,37 @@
     "status": "ok",
     "fred": {
       "status": "ok",
-      "rows_seen": 812,
+      "rows_seen": 774,
       "unmatched_releases": []
     },
     "events": 7,
     "advisories": []
   },
   "market_news": {
-    "status": "ok",
+    "status": "partial",
     "queries_asked": 14,
-    "queries_answered": 14,
+    "queries_answered": 13,
     "queries_skipped": 0,
-    "articles_seen": 400,
-    "from_listed_publishers": 400,
-    "kept": 36,
+    "articles_seen": 390,
+    "from_listed_publishers": 390,
+    "kept": 30,
     "company_stories": 14,
-    "seconds": 10.5,
-    "slowest_answer_seconds": 0.3,
-    "errors": [],
+    "seconds": 9.8,
+    "slowest_answer_seconds": 0.2,
+    "errors": [
+      "MarketWatch (marketwatch_top): the feed answered HTTP 400 (it said: Error: host not found)"
+    ],
     "advisories": [],
     "feeds": {
       "asked": 14,
-      "answered": 14,
+      "answered": 13,
       "results": [
         {
           "id": "cnbc_finance",
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 8
+          "usable": 10
         },
         {
           "id": "cnbc_earnings",
@@ -182,14 +248,14 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 9
+          "usable": 11
         },
         {
           "id": "cnbc_energy",
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 7
+          "usable": 6
         },
         {
           "id": "wsj_markets",
@@ -210,14 +276,15 @@
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 36,
-          "usable": 14
+          "usable": 12
         },
         {
           "id": "marketwatch_top",
           "publisher": "MarketWatch",
-          "status": "ok",
-          "items": 10,
-          "usable": 10
+          "status": "failed",
+          "items": 0,
+          "usable": 0,
+          "error": "the feed answered HTTP 400 (it said: Error: host not found)"
         },
         {
           "id": "et_markets",
@@ -257,8 +324,8 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 107,
-      "same_headline_again": 32
+      "older_than_limit": 106,
+      "same_headline_again": 25
     },
     "top_other_sites": []
   },
@@ -270,12 +337,12 @@
     ],
     "rejected_answers": 3,
     "reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "gemini: no answer within 75 seconds",
       "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use..."
     ],
     "ai_configured": true,
-    "empty_reply_retries": 0,
+    "empty_reply_retries": 1,
     "models_seen": [
       "nvidia/nemotron-3-ultra-550b-a55b:free"
     ],
@@ -347,14 +414,14 @@
     ],
     "model_results": [
       {
-        "model": "gemini-3.5-flash",
-        "accepted": 15,
+        "model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "accepted": 6,
         "rejected": 0,
-        "empty": 0
+        "empty": 1
       },
       {
-        "model": "nvidia/nemotron-3-ultra-550b-a55b",
-        "accepted": 1,
+        "model": "gemini-3.5-flash",
+        "accepted": 10,
         "rejected": 0,
         "empty": 0
       }
