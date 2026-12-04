@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2026-12-04T08:36:12.614982+05:30",
+  "as_of_ist": "2026-12-05T03:08:29.357566+05:30",
   "run_slot": "primary",
-  "completed_at_utc": "2026-12-04T03:11:48.758811+00:00",
+  "completed_at_utc": "2026-12-04T21:42:18.779575+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
   "status": "degraded",
@@ -53,107 +53,38 @@
   },
   "cftc_markets_with_evidence": [
     "nasdaq100",
-    "us_treasury",
+    "sp500",
     "dollar",
-    "sp500"
+    "us_treasury"
   ],
   "institutional_flow_status": "not_configured",
   "ai_classification": {
     "model_configured": true,
-    "model_calls": 8,
+    "model_calls": 4,
     "model_classified": 15,
     "rule_fallback": 15,
-    "rejected_model_responses": 5,
+    "rejected_model_responses": 1,
     "providers_used": [
-      "openrouter",
       "gemini"
     ],
     "empty_reply_retries": 0,
     "models_seen": [
-      "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "gemini-flash-latest",
       "gemini-3.5-flash"
     ],
     "failure_reasons": [
-      "gemini: no answer within 75 seconds (x2)",
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x2)",
-      "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use..."
-    ],
-    "free_pool": [
-      "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "particle-ai/particle-1:free",
-      "google/gemma-4-31b-it:free"
-    ],
-    "pool_thinking": [
-      "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "particle-ai/particle-1:free",
-      "google/gemma-4-31b-it:free"
-    ],
-    "pool_counts": {
-      "free models with an unknown size that are not on a preferred list": 3,
-      "free models whose name says they are small": 1,
-      "models on the avoid list": 2,
-      "free models seen": 12
-    },
-    "pool_seen": [
-      {
-        "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
-        "result": "asked first, thinks briefly"
-      },
-      {
-        "id": "particle-ai/particle-1:free",
-        "result": "backup, thinks briefly"
-      },
-      {
-        "id": "google/gemma-4-31b-it:free",
-        "result": "backup, thinks briefly"
-      },
-      {
-        "id": "google/gemma-4-26b-a4b-it:free",
-        "result": "spare, thinks"
-      },
-      {
-        "id": "baidu/ernie-5.5-flash-preview:free",
-        "result": "spare, thinks"
-      },
-      {
-        "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-        "result": "spare, thinks"
-      },
-      {
-        "id": "~recursive/flint-latest:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "recursive/flint-v1.1:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "scaledown/toolcall:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "liquid/lfm-3-1.7b:free",
-        "result": "too small"
-      },
-      {
-        "id": "nvidia/nemotron-3.5-super-vl:free",
-        "result": "on the avoid list"
-      },
-      {
-        "id": "nvidia/nemotron-3.5-lightning:free",
-        "result": "on the avoid list"
-      }
+      "gemini: no answer within 75 seconds"
     ],
     "model_results": [
       {
-        "model": "nvidia/nemotron-3-ultra-550b-a55b",
-        "accepted": 5,
+        "model": "gemini-flash-latest",
+        "accepted": 10,
         "rejected": 0,
         "empty": 0
       },
       {
         "model": "gemini-3.5-flash",
-        "accepted": 10,
+        "accepted": 5,
         "rejected": 0,
         "empty": 0
       }
@@ -162,9 +93,10 @@
     "no_ai_is_not_model_inference": false
   },
   "flow_windows": {
-    "items_with_signal": 61,
+    "items_with_signal": 60,
     "items_in_rotation": 61,
     "items_without_volume": [
+      "uk",
       "dollar",
       "usdinr",
       "eurusd",
@@ -176,7 +108,7 @@
   "regime": {
     "status": "ok",
     "label": "mixed",
-    "short_term_label": "risk_on",
+    "short_term_label": "mixed",
     "checks_with_data": {
       "week": 8,
       "month": 8
@@ -197,44 +129,46 @@
     "status": "ok",
     "fred": {
       "status": "ok",
-      "rows_seen": 774,
-      "unmatched_releases": []
+      "rows_seen": 738,
+      "unmatched_releases": [
+        "jobs"
+      ]
     },
-    "events": 7,
-    "advisories": []
+    "events": 6,
+    "advisories": [
+      "No upcoming FRED date was found for: jobs. Check the release names in config/events.yaml against FRED."
+    ]
   },
   "market_news": {
-    "status": "partial",
+    "status": "ok",
     "queries_asked": 14,
-    "queries_answered": 13,
+    "queries_answered": 14,
     "queries_skipped": 0,
-    "articles_seen": 390,
-    "from_listed_publishers": 390,
-    "kept": 30,
+    "articles_seen": 400,
+    "from_listed_publishers": 400,
+    "kept": 36,
     "company_stories": 14,
-    "seconds": 9.8,
-    "slowest_answer_seconds": 0.2,
-    "errors": [
-      "MarketWatch (marketwatch_top): the feed answered HTTP 400 (it said: Error: host not found)"
-    ],
+    "seconds": 12.7,
+    "slowest_answer_seconds": 2.0,
+    "errors": [],
     "advisories": [],
     "feeds": {
       "asked": 14,
-      "answered": 13,
+      "answered": 14,
       "results": [
         {
           "id": "cnbc_finance",
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 10
+          "usable": 11
         },
         {
           "id": "cnbc_earnings",
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 5
+          "usable": 4
         },
         {
           "id": "cnbc_technology",
@@ -248,14 +182,14 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 11
+          "usable": 9
         },
         {
           "id": "cnbc_energy",
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 6
+          "usable": 9
         },
         {
           "id": "wsj_markets",
@@ -276,15 +210,14 @@
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 36,
-          "usable": 12
+          "usable": 18
         },
         {
           "id": "marketwatch_top",
           "publisher": "MarketWatch",
-          "status": "failed",
-          "items": 0,
-          "usable": 0,
-          "error": "the feed answered HTTP 400 (it said: Error: host not found)"
+          "status": "ok",
+          "items": 10,
+          "usable": 10
         },
         {
           "id": "et_markets",
@@ -305,7 +238,7 @@
           "publisher": "BusinessLine",
           "status": "ok",
           "items": 60,
-          "usable": 30
+          "usable": 29
         },
         {
           "id": "mint_markets",
@@ -324,104 +257,36 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 106,
-      "same_headline_again": 25
+      "older_than_limit": 99,
+      "same_headline_again": 21,
+      "unusable_headline": 1
     },
     "top_other_sites": []
   },
   "executive_summary": {
     "method": "ai_validated",
     "providers_tried": [
-      "gemini",
-      "openrouter"
+      "gemini"
     ],
-    "rejected_answers": 3,
+    "rejected_answers": 1,
     "reasons": [
-      "gemini: no answer within 75 seconds",
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use..."
+      "gemini: no answer within 75 seconds"
     ],
     "ai_configured": true,
-    "empty_reply_retries": 1,
+    "empty_reply_retries": 0,
     "models_seen": [
-      "nvidia/nemotron-3-ultra-550b-a55b:free"
-    ],
-    "free_pool": [
-      "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "particle-ai/particle-1:free",
-      "google/gemma-4-31b-it:free"
-    ],
-    "pool_thinking": [
-      "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "particle-ai/particle-1:free",
-      "google/gemma-4-31b-it:free"
-    ],
-    "pool_counts": {
-      "free models with an unknown size that are not on a preferred list": 3,
-      "free models whose name says they are small": 1,
-      "models on the avoid list": 2,
-      "free models seen": 12
-    },
-    "pool_seen": [
-      {
-        "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
-        "result": "asked first, thinks briefly"
-      },
-      {
-        "id": "particle-ai/particle-1:free",
-        "result": "backup, thinks briefly"
-      },
-      {
-        "id": "google/gemma-4-31b-it:free",
-        "result": "backup, thinks briefly"
-      },
-      {
-        "id": "google/gemma-4-26b-a4b-it:free",
-        "result": "spare, thinks"
-      },
-      {
-        "id": "baidu/ernie-5.5-flash-preview:free",
-        "result": "spare, thinks"
-      },
-      {
-        "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-        "result": "spare, thinks"
-      },
-      {
-        "id": "~recursive/flint-latest:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "recursive/flint-v1.1:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "scaledown/toolcall:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "liquid/lfm-3-1.7b:free",
-        "result": "too small"
-      },
-      {
-        "id": "nvidia/nemotron-3.5-super-vl:free",
-        "result": "on the avoid list"
-      },
-      {
-        "id": "nvidia/nemotron-3.5-lightning:free",
-        "result": "on the avoid list"
-      }
+      "gemini-3.5-flash"
     ],
     "model_results": [
       {
-        "model": "nvidia/nemotron-3-ultra-550b-a55b",
-        "accepted": 6,
+        "model": "gemini-flash-latest",
+        "accepted": 10,
         "rejected": 0,
-        "empty": 1
+        "empty": 0
       },
       {
         "model": "gemini-3.5-flash",
-        "accepted": 10,
+        "accepted": 6,
         "rejected": 0,
         "empty": 0
       }
