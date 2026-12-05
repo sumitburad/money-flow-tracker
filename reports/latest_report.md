@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-05T19:11:27.177509+05:30
+# Global Money-Flow Brief | 2026-12-06T02:58:24.388993+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Cross-Asset Money Flow Research Dashboard: Mixed Market Signals with Crypto and Metal Outflows
+Cross-asset money flows reflect a mixed tone across daily, weekly, and monthly periods, while bonds and real estate show daily inflows despite broader multi-week outflows across crypto and metals.
 
-Across the monthly and weekly windows, overall asset money flow remains mixed and steady. The broader market risk tone shows a mixed reading for both the month and the week, with a steady shift. Recent weekly inflows appeared in Japan equities, UK equities, and Natural gas, while US dollar (ETF proxy) showed gains. Outflows led over the week in Crypto, including Bitcoin and Ethereum, alongside Brent crude and US banks. Monthly flows display noticeable exits from Gold, Silver (ETF proxy), and real estate.
+The cross-asset risk tone is mixed over both the month and the week. On the day, flow appears to enter Bonds and credit alongside Real estate (REITs). Weekly flows show departures from Crypto, led by outflows in Bitcoin and Ethereum, while US dollar (ETF proxy), Japan equities, and UK equities recorded inflows. Over the month, money appears to have left Metals, Crypto, and Bonds and credit, with outflows in Gold and US short-term Treasuries, whereas Nifty 50 and US consumer staples registered monthly inflows.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: mixed over the last month and mixed over the last week.
@@ -33,9 +33,9 @@ Risk tone, from a checklist of market groups: mixed over the last month and mixe
 - **Treasurer:** Separate liquidity changes from asset-specific flows; review stale-series alerts.
 
 ## Watch next
-- Fed interest-rate decision (FOMC): 2026-12-09 (in 4 days). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
-- US consumer price inflation (CPI): 2026-12-10 (in 5 days). Date from FRED's release calendar.
-- US producer prices (PPI): 2026-12-15 (in 10 days). Date from FRED's release calendar.
-- US retail sales: 2026-12-16 (in 11 days). Date from FRED's release calendar.
+- Fed interest-rate decision (FOMC): 2026-12-09 (in 3 days). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
+- US consumer price inflation (CPI): 2026-12-10 (in 4 days). Date from FRED's release calendar.
+- US producer prices (PPI): 2026-12-15 (in 9 days). Date from FRED's release calendar.
+- US retail sales: 2026-12-16 (in 10 days). Date from FRED's release calendar.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-05T19:11:27.177509+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-06T02:58:24.388993+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
