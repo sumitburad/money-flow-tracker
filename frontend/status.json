@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2026-12-05T04:40:44.173618+05:30",
-  "run_slot": "backup",
-  "completed_at_utc": "2026-12-04T23:13:50.220521+00:00",
+  "as_of_ist": "2026-12-05T16:07:00.225654+05:30",
+  "run_slot": "primary",
+  "completed_at_utc": "2026-12-05T10:38:00.538139+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
   "status": "degraded",
@@ -87,13 +87,13 @@
     "items_with_signal": 60,
     "items_in_rotation": 61,
     "items_without_volume": [
-      "uk",
       "dollar",
       "usdinr",
       "eurusd",
       "usdjpy",
       "usdcny",
-      "gbpusd"
+      "gbpusd",
+      "platinum"
     ]
   },
   "regime": {
@@ -138,9 +138,9 @@
     "articles_seen": 400,
     "from_listed_publishers": 400,
     "kept": 36,
-    "company_stories": 14,
-    "seconds": 9.1,
-    "slowest_answer_seconds": 0.2,
+    "company_stories": 17,
+    "seconds": 10.8,
+    "slowest_answer_seconds": 0.4,
     "errors": [],
     "advisories": [],
     "feeds": {
@@ -152,7 +152,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 11
+          "usable": 10
         },
         {
           "id": "cnbc_earnings",
@@ -173,14 +173,14 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 9
+          "usable": 7
         },
         {
           "id": "cnbc_energy",
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 8
+          "usable": 9
         },
         {
           "id": "wsj_markets",
@@ -194,14 +194,14 @@
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 40,
-          "usable": 29
+          "usable": 27
         },
         {
           "id": "wsj_economy",
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 36,
-          "usable": 18
+          "usable": 17
         },
         {
           "id": "marketwatch_top",
@@ -229,7 +229,7 @@
           "publisher": "BusinessLine",
           "status": "ok",
           "items": 60,
-          "usable": 29
+          "usable": 30
         },
         {
           "id": "mint_markets",
@@ -248,9 +248,8 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 101,
-      "same_headline_again": 20,
-      "unusable_headline": 1
+      "older_than_limit": 106,
+      "same_headline_again": 18
     },
     "top_other_sites": []
   },
