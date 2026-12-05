@@ -22,8 +22,8 @@
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "Regulatory approval allows the banking entity to proceed with its corporate application.",
+      "confidence": "high",
+      "one_line_reason": "Approval of the bank application directly benefits the institution and supports the banking sector.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-flash-latest",
@@ -55,7 +55,7 @@
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Rule permits banks and credit unions to use intermediaries on instant payment infrastructure.",
+      "one_line_reason": "Enabling intermediaries to access instant payments facilitates expanded operations for domestic lenders.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-flash-latest",
@@ -84,10 +84,10 @@
         "US financials"
       ],
       "direction": "unclear",
-      "horizon": "weeks",
+      "horizon": "months",
       "novelty": "new",
-      "confidence": "low",
-      "one_line_reason": "Updated dollar thresholds for consumer credit and leasing adjust regulatory applicability limits.",
+      "confidence": "medium",
+      "one_line_reason": "Adjusting regulatory dollar thresholds presents uncertain operational implications for consumer lenders.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-flash-latest",
@@ -113,13 +113,14 @@
       ],
       "affected": [
         "US banks",
-        "US financials"
+        "US financials",
+        "US real estate"
       ],
       "direction": "unclear",
-      "horizon": "weeks",
+      "horizon": "months",
       "novelty": "new",
-      "confidence": "low",
-      "one_line_reason": "Annual dollar threshold changes adjust appraisal exemptions for higher priced mortgage loans.",
+      "confidence": "medium",
+      "one_line_reason": "Setting smaller loan appraisal exemption thresholds has an unclear overall net effect on mortgage lenders.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-flash-latest",
@@ -144,14 +145,15 @@
         "US"
       ],
       "affected": [
-        "US long Treasury proxy",
-        "US banks"
+        "US banks",
+        "US short-term Treasuries",
+        "US long Treasury proxy"
       ],
       "direction": "unclear",
       "horizon": "intraday",
       "novelty": "new",
-      "confidence": "low",
-      "one_line_reason": "Discount rate meeting minutes offer perspective on monetary policy deliberations.",
+      "confidence": "medium",
+      "one_line_reason": "The release of discount rate meeting minutes provides policy background without explicit directional bias.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-flash-latest",
@@ -211,8 +213,8 @@
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "survey results on bank reserve balance strategies have unclear market impacts",
+      "confidence": "low",
+      "one_line_reason": "survey results on bank reserve balance management provide operational insights without clear directional market impact",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-flash-latest",
@@ -242,8 +244,8 @@
       "direction": "unclear",
       "horizon": "intraday",
       "novelty": "new",
-      "confidence": "high",
-      "one_line_reason": "enforcement action against an individual has negligible broader market implications",
+      "confidence": "low",
+      "one_line_reason": "enforcement action against an individual employee lacks broader market consequence",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-flash-latest",
@@ -273,10 +275,10 @@
         "US dollar index"
       ],
       "direction": "unclear",
-      "horizon": "intraday",
+      "horizon": "days",
       "novelty": "new",
-      "confidence": "high",
-      "one_line_reason": "release of central bank minutes provides monetary policy details with unclear market direction",
+      "confidence": "low",
+      "one_line_reason": "release of central bank minutes introduces monetary policy details with uncertain overall market direction",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-flash-latest",
@@ -307,8 +309,8 @@
       "direction": "unclear",
       "horizon": "weeks",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "extending a comment period on proposed guidance creates unclear regulatory effects",
+      "confidence": "low",
+      "one_line_reason": "extending a public comment period on proposed guidance has no immediate directional effect",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-flash-latest",
@@ -340,7 +342,7 @@
       "horizon": "months",
       "novelty": "new",
       "confidence": "low",
-      "one_line_reason": "Changes to Federal Reserve payment and check service fees have an uncertain financial impact on banks.",
+      "one_line_reason": "Federal Reserve updates pricing and structures for payment services affecting financial institutions.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-flash-latest",
@@ -365,14 +367,14 @@
         "US"
       ],
       "affected": [
-        "US short-term Treasuries",
-        "US long Treasury proxy"
+        "US long Treasury proxy",
+        "US short-term Treasuries"
       ],
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
       "confidence": "low",
-      "one_line_reason": "A revised meeting schedule is an operational update with unclear market effects.",
+      "one_line_reason": "Federal Reserve updates its future meeting schedule without signaling policy stances.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-flash-latest",
@@ -397,13 +399,14 @@
         "US"
       ],
       "affected": [
-        "US banks"
+        "US banks",
+        "US financials"
       ],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
       "confidence": "low",
-      "one_line_reason": "An individual enforcement action has minimal and unclear broader market impact.",
+      "one_line_reason": "Regulatory enforcement action against an individual has minimal broader sector impact.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-flash-latest",
@@ -428,13 +431,14 @@
         "US"
       ],
       "affected": [
-        "US banks"
+        "US banks",
+        "US financials"
       ],
       "direction": "unclear",
       "horizon": "weeks",
       "novelty": "new",
       "confidence": "low",
-      "one_line_reason": "Approval of bank applications has unclear implications for broader financial markets.",
+      "one_line_reason": "Regulatory approval of bank applications supports the involved banking entities.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-flash-latest",
@@ -459,13 +463,14 @@
         "US"
       ],
       "affected": [
-        "US banks"
+        "US banks",
+        "US financials"
       ],
       "direction": "unclear",
       "horizon": "weeks",
       "novelty": "new",
       "confidence": "low",
-      "one_line_reason": "Termination of an enforcement action removes regulatory burdens for the involved banking entities.",
+      "one_line_reason": "Termination of enforcement actions removes regulatory restrictions from the named institutions.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-flash-latest",
