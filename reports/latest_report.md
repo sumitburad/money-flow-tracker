@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-06T19:23:08.646203+05:30
+# Global Money-Flow Brief | 2026-12-07T02:58:49.452834+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Crypto assets face sustained selling pressure across multiple timeframes while metals and bonds show signs of daily improvement despite monthly outflows.
+Mixed flows persist; bonds and real estate attract day inflows while crypto sees outflows across all horizons; dollar strengthens versus yen and pound.
 
-Across the month, outflow led in Bonds and credit, Metals, Crypto, and Real estate (REITs). Over the week, money left Crypto alongside US banks, while entering Japan equities, UK equities, Silver, Copper, and Natural gas. On the day, inflows moved into Bonds and credit and Real estate (REITs), while Crypto lost flow. Trends are improving for Bonds and credit, Metals, and Real estate (REITs). The risk tone remains mixed across both the monthly and weekly windows.
+Day flows favored bonds and credit alongside real estate REITs, while crypto led outflows. Week showed Japan and UK equities drawing inflows, US banks seeing outflows, dollar gaining versus yen, silver and copper rising, natural gas up, Brent crude down. Month highlighted Indian benchmarks and banking ETFs inflowing, US financials and TIPS outflowing, gold and silver retreating, global ex-US REITs exiting. Bonds trend improving, metals improving, real estate improving; crypto steady outflow. Risk tone mixed both month and week with steady shift.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: mixed over the last month and mixed over the last week.
@@ -33,9 +33,9 @@ Risk tone, from a checklist of market groups: mixed over the last month and mixe
 - **Treasurer:** Separate liquidity changes from asset-specific flows; review stale-series alerts.
 
 ## Watch next
-- Fed interest-rate decision (FOMC): 2026-12-09 (in 3 days). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
-- US consumer price inflation (CPI): 2026-12-10 (in 4 days). Date from FRED's release calendar.
-- US producer prices (PPI): 2026-12-15 (in 9 days). Date from FRED's release calendar.
-- US retail sales: 2026-12-16 (in 10 days). Date from FRED's release calendar.
+- Fed interest-rate decision (FOMC): 2026-12-09 (in 2 days). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
+- US consumer price inflation (CPI): 2026-12-10 (in 3 days). Date from FRED's release calendar.
+- US producer prices (PPI): 2026-12-15 (in 8 days). Date from FRED's release calendar.
+- US retail sales: 2026-12-16 (in 9 days). Date from FRED's release calendar.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-06T19:23:08.646203+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-07T02:58:49.452834+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
