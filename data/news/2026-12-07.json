@@ -47,14 +47,13 @@
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials"
+        "US banks"
       ],
       "direction": "unclear",
       "horizon": "weeks",
       "novelty": "new",
-      "confidence": "high",
-      "one_line_reason": "Fed finalizes FedNow intermediary rule",
+      "confidence": "medium",
+      "one_line_reason": "Fed finalizes rule for FedNow intermediaries",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -79,15 +78,13 @@
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials",
-        "US consumer discretionary"
+        "US banks"
       ],
       "direction": "unclear",
-      "horizon": "months",
+      "horizon": "weeks",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Agencies set lending rule thresholds",
+      "one_line_reason": "Agencies set dollar thresholds for lending rules",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -113,14 +110,13 @@
       ],
       "affected": [
         "US banks",
-        "US financials",
         "US real estate"
       ],
       "direction": "unclear",
-      "horizon": "months",
+      "horizon": "weeks",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Agencies set mortgage appraisal thresholds",
+      "one_line_reason": "Agencies set thresholds for mortgage appraisal exemption",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -145,15 +141,13 @@
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials",
-        "US short-term Treasuries"
+        "US banks"
       ],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Fed releases discount rate minutes",
+      "one_line_reason": "Fed releases discount rate meeting minutes",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -181,11 +175,11 @@
       "direction": "unclear",
       "horizon": "intraday",
       "novelty": "new",
-      "confidence": "high",
-      "one_line_reason": "Academic competition announcement has no financial market impact.",
+      "confidence": "low",
+      "one_line_reason": "Educational competition announcement, no market impact",
       "classifier": "validated_model_json",
-      "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -211,13 +205,13 @@
         "US financials"
       ],
       "direction": "unclear",
-      "horizon": "weeks",
+      "horizon": "days",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Survey on bank reserve management provides technical insights with unclear market direction.",
+      "one_line_reason": "Survey on reserve management practices released",
       "classifier": "validated_model_json",
-      "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -239,16 +233,17 @@
         "US"
       ],
       "affected": [
-        "US banks"
+        "US banks",
+        "US financials"
       ],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
-      "confidence": "high",
-      "one_line_reason": "Enforcement action against an individual employee has negligible systemic market impact.",
+      "confidence": "medium",
+      "one_line_reason": "Enforcement action against former bank employee",
       "classifier": "validated_model_json",
-      "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -271,17 +266,20 @@
       ],
       "affected": [
         "S&P 500",
+        "US long Treasury proxy",
         "US dollar index",
-        "US long Treasury proxy"
+        "US VIX",
+        "US investment-grade credit proxy",
+        "US high-yield credit proxy"
       ],
       "direction": "unclear",
       "horizon": "days",
-      "novelty": "new",
+      "novelty": "follow_up",
       "confidence": "high",
-      "one_line_reason": "Release of policy meeting minutes provides policy clues with market reaction dependent on contents.",
+      "one_line_reason": "FOMC minutes released for October meeting",
       "classifier": "validated_model_json",
-      "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -308,12 +306,12 @@
       ],
       "direction": "unclear",
       "horizon": "months",
-      "novelty": "new",
+      "novelty": "follow_up",
       "confidence": "medium",
-      "one_line_reason": "Extended comment window for third party risk guidance delays regulatory finalization.",
+      "one_line_reason": "Comment period extended for risk guidance",
       "classifier": "validated_model_json",
-      "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -334,13 +332,18 @@
       "region": [
         "US"
       ],
-      "affected": [],
+      "affected": [
+        "US banks",
+        "US financials"
+      ],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "months",
       "novelty": "new",
-      "confidence": "low",
-      "one_line_reason": "Official headline metadata only; market reaction not independently confirmed",
-      "classifier": "deterministic_rules_NOT_AI",
+      "confidence": "medium",
+      "one_line_reason": "Fed announces future payment services pricing changes for banks",
+      "classifier": "validated_model_json",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -394,7 +397,7 @@
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
-      "confidence": "high",
+      "confidence": "medium",
       "one_line_reason": "Fed takes enforcement action against former United Community Bank employee",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
@@ -420,12 +423,13 @@
         "US"
       ],
       "affected": [
-        "US banks"
+        "US banks",
+        "US financials"
       ],
       "direction": "unclear",
-      "horizon": "weeks",
+      "horizon": "days",
       "novelty": "new",
-      "confidence": "high",
+      "confidence": "medium",
       "one_line_reason": "Fed approves applications for Mutual Federal Bancorp and MFB Bancorp",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
@@ -451,13 +455,14 @@
         "US"
       ],
       "affected": [
-        "US banks"
+        "US banks",
+        "US financials"
       ],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
-      "confidence": "high",
-      "one_line_reason": "Fed terminates enforcement action against Allegiant United Holdings and Nano Banc",
+      "confidence": "medium",
+      "one_line_reason": "Fed ends enforcement action against Allegiant United Holdings and Nano entities",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
