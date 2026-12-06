@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-06T04:11:07.467135+05:30
+# Global Money-Flow Brief | 2026-12-06T15:46:35.818292+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Cross-asset money flows display mixed momentum across monthly and weekly periods, while Bonds and credit together with Real estate record daily inflows despite ongoing monthly outflows from Crypto and Metals.
+Money flows show mixed broad trends while bonds and real estate improve on the day, set against persistent crypto outflows and rising United States Treasury yields.
 
-Across the monthly window, participation leans mixed overall, and risk tone remains mixed with a steady shift. Money appears to be moving out of Crypto, Metals, and Bonds and credit on a monthly view, though Bonds and credit and Real estate reflect improving trends with daily inflow leadership. Within equities, Japan equities and UK equities show weekly inflows, whereas US banks face weekly outflows. Currencies show strength in US dollar ETF proxy participation alongside weekly outflows from Japanese yen ETF proxy.
+The overall risk tone is mixed across both the month and the week, with steady momentum. Crypto faces sustained outflow-led participation across the day, week, and month, with selling pressure in Bitcoin and Ethereum. Bonds and credit along with Real estate (REITs) display improving trends and day-level inflow leadership, despite month-long outflows across US inflation-protected bonds (TIPS) and Global ex-US real estate (REITs). Weekly inflows entered Japan equities, UK equities, Silver, and Copper, whereas US banks and Brent crude experienced weekly outflows.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: mixed over the last month and mixed over the last week.
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: mixed over the last month and mixe
 - US producer prices (PPI): 2026-12-15 (in 9 days). Date from FRED's release calendar.
 - US retail sales: 2026-12-16 (in 10 days). Date from FRED's release calendar.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-06T04:11:07.467135+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-06T15:46:35.818292+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
