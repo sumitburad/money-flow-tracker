@@ -25,6 +25,12 @@ You do not need to read or write any code. This page lists every step that needs
 - **Inflation charts**: CPI and PCE, all items and core, shown as the change from a year earlier, inside **Official history**. They appear after the one-click history load in Step 3.
 - **Market and company news**: headlines from major business publishers about US and India markets, interest rates and inflation, AI and chips, commodities and currencies, crypto, and about 20 big companies (for example Micron, Nvidia and Reliance). Only the headline, the publisher's name, the time and a link to the publisher are kept. The executive summary uses them to explain stories such as a company's results. A headline is not proof that a price moved because of it. The news comes from the publishers' own free news feeds (the same ones news-reader apps use). The free news index used before (GDELT) would not answer GitHub's computers.
 
+## What is new on the dashboard (7 December 2026)
+
+- **What changed and what is persisting** (just below the menu): what moved since the previous market session (the risk tone, each group's verdict, and items that newly turned to inflow or outflow over the week), which groups have kept the same verdict for several sessions in a row, and which items showed the same week signal in most of the last 10 sessions.
+- **Session by session**: a row of small squares for the risk tone and for every group, one square per market session for the last 30 sessions, so you can see at a glance whether the mood is turning. A button switches the groups between the week and the month view. Each square has a symbol and a word as well as a colour; hover or tap it for the date.
+- It is built from the dashboard's own dated daily snapshots, so it needs no new data source and shows only words and counts, never prices or scores. It appears after the next scheduled refresh.
+
 ## One-time setup (about 10 minutes)
 
 ### Step 0 — Keep GitHub free: make the repository public (done)

@@ -37,6 +37,7 @@ DATED_FEED_FOLDER = "data/feed/v1/daily"
 DATED_HEALTH_FOLDER = "data/health"
 HISTORY_SOURCE = "data/history/v1"
 HISTORY_COPIES = ("docs/history/v1", "frontend/history/v1")
+RECENT_COPIES = ("docs/feed/v1/recent.json", "frontend/feed/v1/recent.json")
 
 DAY = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 SHOW_AT_MOST = 3
@@ -196,6 +197,23 @@ def run_checks(root):
                 problems.append("The history copy %s does not match %s (%s)."
                                 % (target, HISTORY_SOURCE, "; ".join(parts)))
     section("the history folders on the website match data/history/v1", history_copies_agree)
+
+    def recent_copies_agree():
+        first, second = (_read(root, r) for r in RECENT_COPIES)
+        if first is None and second is None:
+            return  # the what-changed digest is optional
+        if first is None or second is None or first != second:
+            problems.append("The two copies of the what-changed digest (%s, %s) are not the same."
+                            % RECENT_COPIES)
+            return
+        digest = _json_object(first, "The what-changed digest (%s)" % RECENT_COPIES[0], problems)
+        regime = feed.get("regime") if isinstance(feed, dict) else None
+        if digest is not None and isinstance(regime, dict) and regime.get("as_of") \
+                and digest.get("latest_session") != regime.get("as_of"):
+            problems.append("The what-changed digest is for session %s but the data file is for %s."
+                            % (digest.get("latest_session"), regime.get("as_of")))
+    section("the what-changed digest copies match each other and the data file",
+            recent_copies_agree)
 
     return problems, passed
 
