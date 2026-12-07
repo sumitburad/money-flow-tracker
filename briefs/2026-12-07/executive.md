@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-07T16:57:00.765440+05:30
+# Global Money-Flow Brief | 2026-12-07T21:34:38.845248+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Mixed flows persist across horizons; bonds and real estate see daily inflows while crypto and metals face monthly outflows; risk tone mixed
+Mixed flows persist across horizons; bonds and real estate attract day inflows while crypto metals and credit see monthly outflows; risk tone mixed
 
-Daily flows favor bonds and real estate with inflow-led signals; weekly outflows concentrate in crypto while the dollar strengthens against yen and pound; monthly outflows broaden across bonds, metals, crypto and global REITs, though Indian bank and pharma ETFs attract inflows alongside US consumer staples. Risk tone remains mixed for both month and week with steady shift.
+Day flows favored bonds and real estate; week showed crypto outflows; month saw broad outflows from bonds metals crypto and real estate. Japan and UK equities drew weekly inflows while US banks and financials saw weekly and monthly outflows. Indian sector ETFs and US staples gained monthly inflows. Midcap ETFs weakened weekly. Gold silver and copper lost ground monthly. Natural gas attracted inflows weekly and monthly. Risk tone remains mixed across month and week with steady shift
 
 ## Risk tone
 Risk tone, from a checklist of market groups: mixed over the last month and mixed over the last week.
@@ -15,8 +15,8 @@ Risk tone, from a checklist of market groups: mixed over the last month and mixe
 - No qualifying directional signal; data may be incomplete.
 **Data — opposing evidence:**
 - China equities proxy: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FXI/history/)
-- Euro area equities proxy: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FEZ/history/)
-- US technology: Bearish (Steady); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/XLK/history/)
+- Hong Kong equities: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/%5EHSI/history/)
+- Emerging markets: Bearish (Steady); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/EEM/history/)
 
 ## What is driving it
 - Federal Reserve Board announces approval of application by First Bancorp — unconfirmed; [source](https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm)
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: mixed over the last month and mixe
 - US producer prices (PPI): 2026-12-15 (in 8 days). Date from FRED's release calendar.
 - US retail sales: 2026-12-16 (in 9 days). Date from FRED's release calendar.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-07T16:57:00.765440+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-07T21:34:38.845248+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
