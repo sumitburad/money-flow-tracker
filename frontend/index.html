@@ -152,6 +152,20 @@ footer{color:#718394;font-size:12px;margin-top:30px;border-top:1px solid #dbe6ec
 .hnotes .warn{font-weight:500}
 .hnotes details{border-top:0;margin-top:2px;padding-top:0;font-size:13px}
 .hnotes details ul{margin:4px 0 2px 18px;padding:0;color:var(--ink-2)}
+/* --- what changed and what persists (every colour also has a symbol and a word) --- */
+.chgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:10px 0 16px;align-items:start}
+.chgrid .card{padding:13px 15px}
+.chgrid .k{font-size:12px;color:var(--ink-muted);margin-bottom:7px}
+.chgrid ul{margin:4px 0 0 0;padding:0;list-style:none;font-size:13px;line-height:1.55;color:#25384a}
+.chgrid li{margin:5px 0;display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.chgrid .arrow{color:var(--ink-muted)}
+.strip{overflow-x:auto;border:1px solid #d9e3ea;border-radius:10px;background:#fff;padding:10px 12px}
+.strip table{width:auto;font-size:12px;background:none}
+.strip th,.strip td{padding:3px 2px;border:0;background:none;white-space:nowrap}
+.strip th.rowh{text-align:left;padding-right:12px;font-weight:600;color:#1c3445;position:sticky;left:0;background:#fff;min-width:150px}
+.strip td.cell span{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:5px;font-size:11px;font-weight:700;border:1px solid transparent}
+.strip thead th{font-size:10.5px;color:var(--ink-muted);font-weight:500;text-align:center}
+.strip td.cell span.latest{outline:2px solid #145c90;outline-offset:1px}
 </style>
 </head>
 <body>
@@ -164,6 +178,7 @@ footer{color:#718394;font-size:12px;margin-top:30px;border-top:1px solid #dbe6ec
   <div id="regime" class="regime" role="region" aria-label="Risk tone: risk-on or risk-off" hidden></div>
   <div id="status" class="status" role="status">Loading source-checked observations…</div>
   <nav aria-label="Dashboard sections">
+    <a href="#changes">What changed</a>
     <a href="#summary">Executive summary</a>
     <a href="#events">Coming events</a>
     <a href="#flow">Money-flow windows</a>
@@ -178,6 +193,10 @@ footer{color:#718394;font-size:12px;margin-top:30px;border-top:1px solid #dbe6ec
     <a href="#history">Official history</a>
     <a href="#health">Data quality</a>
   </nav>
+  <section id="changes" hidden><h2>What changed and what is persisting</h2>
+    <p class="note">How the risk tone and each group's flow verdict have moved session by session, read from this dashboard's own dated daily snapshots. Words and counts only; it describes what already happened and is not a signal to buy or sell.</p>
+    <div id="changes-body"></div>
+  </section>
   <section id="summary"><h2>Executive summary</h2>
     <div id="summary-box" class="summary">Loading the summary…</div>
   </section>
@@ -1185,6 +1204,101 @@ function renderHealth(h,feed){
   }
 }
 
+
+/* ---------- what changed and what is persisting ---------- */
+function verdictWord(v){return (VERDICT[v]||["","Unknown"])[1]}
+function cellChip(map,key,parent,title,latest){
+  const m=map[key]||["?",String(key),"sig-na"];
+  const e=add(parent,"span",m[0],m[2]+(latest?" latest":""));
+  e.title=title+": "+m[1];e.setAttribute("aria-label",e.title);return e;
+}
+function shortDay(iso){
+  const d=new Date(String(iso)+"T00:00:00Z");
+  return isNaN(d.getTime())?String(iso):d.toLocaleDateString("en-GB",{day:"2-digit",month:"short",timeZone:"UTC"});
+}
+function changeList(card,rows,empty){
+  const ul=add(card,"ul");
+  if(!rows.length){add(ul,"li",empty);return}
+  rows.forEach(fn=>fn(add(ul,"li")));
+}
+function renderChanges(rec){
+  const sec=$("changes"),body=$("changes-body");body.textContent="";
+  if(!rec||rec.schema!=="recent-1"||!Array.isArray(rec.sessions)||rec.sessions.length<2){sec.hidden=true;return}
+  sec.hidden=false;
+  const c=rec.changes||{},sessions=rec.sessions,last=sessions[sessions.length-1];
+  const grid=add(body,"div",undefined,"chgrid");
+
+  const tone=add(grid,"div",undefined,"card");
+  add(tone,"div","Risk tone since "+fmtDay(c.since,true),"k");
+  changeList(tone,(c.tone||[]).map(t=>li=>{
+    add(li,"span",t.window==="month"?"This month:":"This week:");
+    chip(REGIME_LABEL,t.from,li);add(li,"span","→","arrow");chip(REGIME_LABEL,t.to,li);
+  }),"No change: "+(REGIME_LABEL[last.tone.month]||["",""])[1]+" this month, "+
+    (REGIME_LABEL[last.tone.week]||["",""])[1]+" this week.");
+
+  const groups=add(grid,"div",undefined,"card");
+  add(groups,"div","Group verdicts that changed","k");
+  changeList(groups,(c.groups||[]).map(g=>li=>{
+    add(li,"strong",g.name);add(li,"small","("+(g.window==="week"?"week":"month")+")");
+    chip(VERDICT,g.from,li,undefined,"sig sm");add(li,"span","→","arrow");chip(VERDICT,g.to,li,undefined,"sig sm");
+  }),"No group changed its week or month verdict.");
+
+  const items=add(grid,"div",undefined,"card");
+  add(items,"div","Items that turned this week","k");
+  const turned=[...(c.week_turned_inflow||[]),...(c.week_turned_outflow||[])];
+  changeList(items,turned.map(t=>li=>{
+    add(li,"span",t.name);chip(SIG,t.from,li,undefined,"sig sm");add(li,"span","→","arrow");chip(SIG,t.to,li,undefined,"sig sm");
+  }),"No item newly turned to inflow or outflow over the week.");
+
+  const held=add(grid,"div",undefined,"card");
+  add(held,"div","Holding the same week verdict","k");
+  const streaks=(rec.streaks||[]).filter(s=>s.verdict!=="mixed"||s.sessions>=5).slice(0,6);
+  changeList(held,streaks.map(s=>li=>{
+    add(li,"span",s.name);chip(VERDICT,s.verdict,li,undefined,"sig sm");
+    add(li,"small",s.sessions+(s.sessions===1?" session":" sessions in a row"));
+  }),"No group has held one verdict for long.");
+
+  const p=rec.persistent||{};
+  if(p.look_back_sessions>=10&&((p.inflow||[]).length||(p.outflow||[]).length)){
+    const per=add(grid,"div",undefined,"card");
+    add(per,"div","Repeated week signals (at least "+p.at_least+" of the last "+p.look_back_sessions+" sessions)","k");
+    changeList(per,[...(p.inflow||[]).map(x=>["inflow",x]),...(p.outflow||[]).map(x=>["outflow",x])].map(([k,x])=>li=>{
+      add(li,"span",x.name);chip(SIG,k,li,undefined,"sig sm");add(li,"small",x.sessions+" of "+p.look_back_sessions);
+    }),"");
+  }
+
+  add(body,"h3","Session by session");
+  const filters=add(body,"div",undefined,"filters");
+  add(filters,"span","Group verdicts over the","label");
+  const host=add(body,"div",undefined,"strip");
+  let windowName="week";
+  const draw=()=>{
+    host.textContent="";
+    const t=add(host,"table"),hr=add(add(t,"thead"),"tr");
+    add(hr,"th","","rowh");
+    sessions.forEach(s=>{const th=add(hr,"th",shortDay(s.session));th.title=fmtDay(s.session,true)});
+    const tb=add(t,"tbody");
+    const toneRow=(label,key)=>{
+      const tr=add(tb,"tr");add(tr,"th",label,"rowh");
+      sessions.forEach((s,i)=>cellChip(REGIME_LABEL,s.tone[key],add(tr,"td",undefined,"cell"),
+        fmtDay(s.session,true)+" · "+label,i===sessions.length-1));
+    };
+    toneRow("Risk tone, month","month");toneRow("Risk tone, week","week");
+    for(const b of rec.buckets||[]){
+      const tr=add(tb,"tr");add(tr,"th",b.name,"rowh");
+      sessions.forEach((s,i)=>{
+        const v=((s.buckets||{})[b.id]||{})[windowName]||"not_enough_data";
+        cellChip(VERDICT,v,add(tr,"td",undefined,"cell"),fmtDay(s.session,true)+" · "+b.name,i===sessions.length-1);
+      });
+    }
+  };
+  [["week","week (5 sessions)"],["month","month (20 sessions)"]].forEach(([w,text])=>{
+    const btn=add(filters,"button",text);btn.type="button";btn.setAttribute("aria-pressed",String(w===windowName));
+    btn.addEventListener("click",()=>{windowName=w;filters.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===btn)));draw()});
+  });
+  draw();
+  add(body,"p","Each column is one market session (weekend and holiday runs repeat the last session and are shown once). The outlined square is the latest. Hover or tap a square for its date and word. "+(rec.notice||""),"note");
+}
 async function start(){
   let bannerShown=false;
   try{
@@ -1208,6 +1322,8 @@ async function start(){
     renderAdvanced(feed);
     const h=await fetch("status.json",{cache:"no-store"}).then(x=>x.ok?x.json():null).catch(()=>null);
     renderHealth(h,feed);
+    fetch("feed/v1/recent.json",{cache:"no-store"}).then(x=>x.ok?x.json():null)
+      .then(renderChanges).catch(()=>renderChanges(null));
     loadHistory();
   }catch(e){
     if(!bannerShown)renderFreshness(null);
