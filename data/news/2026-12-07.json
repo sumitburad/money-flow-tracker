@@ -16,16 +16,17 @@
         "US"
       ],
       "affected": [
-        "US banks"
+        "US banks",
+        "US financials"
       ],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "weeks",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "Fed approves First Bancorp application",
+      "confidence": "high",
+      "one_line_reason": "Federal Reserve approved a bank application which supports bank expansion.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -47,16 +48,17 @@
         "US"
       ],
       "affected": [
-        "US banks"
+        "US banks",
+        "US financials"
       ],
       "direction": "unclear",
-      "horizon": "weeks",
+      "horizon": "months",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "Fed finalizes rule for FedNow intermediaries",
+      "confidence": "high",
+      "one_line_reason": "Federal Reserve finalized rules permitting intermediaries for instant payments infrastructure.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -78,16 +80,17 @@
         "US"
       ],
       "affected": [
-        "US banks"
+        "US banks",
+        "US financials"
       ],
       "direction": "unclear",
-      "horizon": "weeks",
+      "horizon": "months",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "Agencies set dollar thresholds for lending rules",
+      "confidence": "high",
+      "one_line_reason": "Regulatory agencies announced annual dollar thresholds for consumer credit rules.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -110,16 +113,16 @@
       ],
       "affected": [
         "US banks",
-        "US real estate"
+        "US financials"
       ],
       "direction": "unclear",
-      "horizon": "weeks",
+      "horizon": "months",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "Agencies set thresholds for mortgage appraisal exemption",
+      "confidence": "high",
+      "one_line_reason": "Regulatory agencies announced dollar thresholds for higher priced mortgage appraisal exemptions.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -141,16 +144,17 @@
         "US"
       ],
       "affected": [
-        "US banks"
+        "US long Treasury proxy",
+        "S&P 500"
       ],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "Fed releases discount rate meeting minutes",
+      "confidence": "high",
+      "one_line_reason": "Federal Reserve released discount rate meeting minutes detailing monetary policy discussions.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -176,7 +180,7 @@
       "horizon": "intraday",
       "novelty": "new",
       "confidence": "low",
-      "one_line_reason": "Educational competition announcement, no market impact",
+      "one_line_reason": "Educational competition winners announced, no market impact",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -202,13 +206,13 @@
       ],
       "affected": [
         "US banks",
-        "US financials"
+        "US short-term Treasuries"
       ],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Survey on reserve management practices released",
+      "one_line_reason": "Survey on bank reserve management strategies released",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -233,14 +237,13 @@
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials"
+        "US banks"
       ],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Enforcement action against former bank employee",
+      "one_line_reason": "Enforcement action against former bank employee announced",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -268,15 +271,13 @@
         "S&P 500",
         "US long Treasury proxy",
         "US dollar index",
-        "US VIX",
-        "US investment-grade credit proxy",
-        "US high-yield credit proxy"
+        "US VIX"
       ],
       "direction": "unclear",
-      "horizon": "days",
-      "novelty": "follow_up",
+      "horizon": "weeks",
+      "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "FOMC minutes released for October meeting",
+      "one_line_reason": "FOMC minutes released, may shape rate outlook",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -308,7 +309,7 @@
       "horizon": "months",
       "novelty": "follow_up",
       "confidence": "medium",
-      "one_line_reason": "Comment period extended for risk guidance",
+      "one_line_reason": "Comment period extended for third-party risk guidance",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -333,17 +334,16 @@
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials"
+        "US banks"
       ],
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "Fed announces future payment services pricing changes for banks",
+      "confidence": "high",
+      "one_line_reason": "Federal Reserve announced payment service pricing and check service adjustments for banks and credit unions.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -366,11 +366,13 @@
       ],
       "affected": [],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "months",
       "novelty": "new",
-      "confidence": "low",
-      "one_line_reason": "Official headline metadata only; market reaction not independently confirmed",
-      "classifier": "deterministic_rules_NOT_AI",
+      "confidence": "high",
+      "one_line_reason": "Federal Reserve announced a revised tentative meeting schedule for the Federal Open Market Committee.",
+      "classifier": "validated_model_json",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -397,11 +399,11 @@
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "Fed takes enforcement action against former United Community Bank employee",
+      "confidence": "high",
+      "one_line_reason": "Federal Reserve issued an enforcement action involving a former bank employee.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -423,17 +425,16 @@
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials"
+        "US banks"
       ],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "weeks",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "Fed approves applications for Mutual Federal Bancorp and MFB Bancorp",
+      "confidence": "high",
+      "one_line_reason": "Federal Reserve approved bank applications for specified holding companies.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -455,17 +456,16 @@
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials"
+        "US banks"
       ],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "weeks",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "Fed ends enforcement action against Allegiant United Holdings and Nano entities",
+      "confidence": "high",
+      "one_line_reason": "Federal Reserve terminated an enforcement action against listed banking entities.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"

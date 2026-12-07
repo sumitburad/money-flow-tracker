@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2026-12-07T04:15:59.795186+05:30",
-  "run_slot": "backup",
-  "completed_at_utc": "2026-12-06T22:54:46.150329+00:00",
+  "as_of_ist": "2026-12-07T16:57:00.765440+05:30",
+  "run_slot": "primary",
+  "completed_at_utc": "2026-12-07T11:33:04.281423+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
   "status": "degraded",
@@ -62,22 +62,23 @@
   "institutional_flow_status": "not_configured",
   "ai_classification": {
     "model_configured": true,
-    "model_calls": 10,
-    "model_classified": 14,
-    "rule_fallback": 16,
-    "rejected_model_responses": 8,
+    "model_calls": 8,
+    "model_classified": 15,
+    "rule_fallback": 15,
+    "rejected_model_responses": 5,
     "providers_used": [
+      "gemini",
       "openrouter"
     ],
     "empty_reply_retries": 0,
     "models_seen": [
+      "gemini-3.5-flash",
       "nvidia/nemotron-3-ultra-550b-a55b:free"
     ],
     "failure_reasons": [
-      "gemini: no answer within 75 seconds (x4)",
+      "gemini: no answer within 75 seconds (x2)",
       "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x2)",
-      "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use...",
-      "openrouter: a tag failed the checks (free-form rationale must have no numerical assertions)"
+      "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use..."
     ],
     "free_pool": [
       "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -93,7 +94,7 @@
       "free models with an unknown size that are not on a preferred list": 3,
       "free models whose name says they are small": 1,
       "models on the avoid list": 2,
-      "free models seen": 12
+      "free models seen": 11
     },
     "pool_seen": [
       {
@@ -110,10 +111,6 @@
       },
       {
         "id": "google/gemma-4-26b-a4b-it:free",
-        "result": "spare, thinks"
-      },
-      {
-        "id": "baidu/ernie-5.5-flash-preview:free",
         "result": "spare, thinks"
       },
       {
@@ -147,9 +144,15 @@
     ],
     "model_results": [
       {
+        "model": "gemini-3.5-flash",
+        "accepted": 10,
+        "rejected": 0,
+        "empty": 0
+      },
+      {
         "model": "nvidia/nemotron-3-ultra-550b-a55b",
-        "accepted": 14,
-        "rejected": 1,
+        "accepted": 5,
+        "rejected": 0,
         "empty": 0
       }
     ],
@@ -157,9 +160,15 @@
     "no_ai_is_not_model_inference": false
   },
   "flow_windows": {
-    "items_with_signal": 60,
+    "items_with_signal": 54,
     "items_in_rotation": 61,
     "items_without_volume": [
+      "nifty50",
+      "niftybank",
+      "niftyit",
+      "nifty500",
+      "hongkong",
+      "japan",
       "dollar",
       "usdinr",
       "eurusd",
@@ -216,8 +225,8 @@
     "from_listed_publishers": 400,
     "kept": 36,
     "company_stories": 14,
-    "seconds": 8.6,
-    "slowest_answer_seconds": 0.1,
+    "seconds": 9.5,
+    "slowest_answer_seconds": 0.3,
     "errors": [],
     "advisories": [],
     "feeds": {
@@ -229,7 +238,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 4
+          "usable": 3
         },
         {
           "id": "cnbc_earnings",
@@ -250,14 +259,14 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 6
+          "usable": 5
         },
         {
           "id": "cnbc_energy",
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 6
+          "usable": 4
         },
         {
           "id": "wsj_markets",
@@ -271,7 +280,7 @@
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 40,
-          "usable": 23
+          "usable": 22
         },
         {
           "id": "wsj_economy",
@@ -299,7 +308,7 @@
           "publisher": "The Economic Times",
           "status": "ok",
           "items": 50,
-          "usable": 30
+          "usable": 25
         },
         {
           "id": "businessline",
@@ -325,8 +334,8 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 133,
-      "same_headline_again": 22
+      "older_than_limit": 143,
+      "same_headline_again": 21
     },
     "top_other_sites": []
   },
@@ -361,7 +370,7 @@
       "free models with an unknown size that are not on a preferred list": 3,
       "free models whose name says they are small": 1,
       "models on the avoid list": 2,
-      "free models seen": 12
+      "free models seen": 11
     },
     "pool_seen": [
       {
@@ -378,10 +387,6 @@
       },
       {
         "id": "google/gemma-4-26b-a4b-it:free",
-        "result": "spare, thinks"
-      },
-      {
-        "id": "baidu/ernie-5.5-flash-preview:free",
         "result": "spare, thinks"
       },
       {
@@ -415,9 +420,15 @@
     ],
     "model_results": [
       {
+        "model": "gemini-3.5-flash",
+        "accepted": 10,
+        "rejected": 0,
+        "empty": 0
+      },
+      {
         "model": "nvidia/nemotron-3-ultra-550b-a55b",
-        "accepted": 15,
-        "rejected": 1,
+        "accepted": 6,
+        "rejected": 0,
         "empty": 0
       }
     ]
