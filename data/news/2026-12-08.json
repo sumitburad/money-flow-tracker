@@ -23,7 +23,7 @@
       "horizon": "weeks",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve approved a bank application which supports the target banking institution.",
+      "one_line_reason": "Federal Reserve approval of a bank application supports the affected financial entity and broader banking sector regulation.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -55,7 +55,7 @@
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve finalized a payment rule permitting intermediaries for bank instant transfers.",
+      "one_line_reason": "Finalized rule enabling payments infrastructure usage via intermediaries provides regulatory clarity for domestic banks.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -87,7 +87,7 @@
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Agencies announced annual threshold adjustments for consumer credit rules.",
+      "one_line_reason": "Regulatory updates to dollar thresholds for consumer credit laws establish standard administrative adjustments.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -119,7 +119,7 @@
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Regulators announced dollar thresholds for mortgage appraisal exemptions.",
+      "one_line_reason": "Announced threshold updates for mortgage appraisal exemptions reflect annual regulatory mandate adjustments.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -139,7 +139,7 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "f5859676338445cf",
-      "event_type": "central_bank",
+      "event_type": "rates",
       "region": [
         "US"
       ],
@@ -151,7 +151,7 @@
       "horizon": "days",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve published minutes detailing historical discount rate discussions.",
+      "one_line_reason": "Release of discount rate meeting minutes provides detail on central bank policy deliberations.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -177,13 +177,13 @@
       ],
       "affected": [],
       "direction": "unclear",
-      "horizon": "intraday",
+      "horizon": "days",
       "novelty": "new",
-      "confidence": "low",
-      "one_line_reason": "Educational competition announcement, no market impact",
+      "confidence": "high",
+      "one_line_reason": "Federal Reserve announced winners of a student competition which has no direct impact on financial markets.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -200,7 +200,7 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "82acfac704767e41",
-      "event_type": "central_bank",
+      "event_type": "liquidity",
       "region": [
         "US"
       ],
@@ -209,13 +209,13 @@
         "US financials"
       ],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "weeks",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "Survey on bank reserve management practices released",
+      "confidence": "high",
+      "one_line_reason": "Federal Reserve released survey results regarding senior bank officers liquidity management strategies.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -237,17 +237,16 @@
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials"
+        "US banks"
       ],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "Enforcement action against former bank employee",
+      "confidence": "high",
+      "one_line_reason": "Federal Reserve issued an enforcement action targeting an individual former banking employee.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -270,19 +269,17 @@
       ],
       "affected": [
         "S&P 500",
-        "Nasdaq 100",
         "US long Treasury proxy",
-        "US dollar index",
-        "US VIX"
+        "US dollar index"
       ],
       "direction": "unclear",
       "horizon": "weeks",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "FOMC minutes released, may influence rate expectations",
+      "one_line_reason": "Federal Reserve published the policy meeting minutes detailing macroeconomic and interest rate discussions.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -308,13 +305,13 @@
         "US financials"
       ],
       "direction": "unclear",
-      "horizon": "months",
-      "novelty": "follow_up",
-      "confidence": "medium",
-      "one_line_reason": "Comment period extended for third-party risk guidance",
+      "horizon": "weeks",
+      "novelty": "new",
+      "confidence": "high",
+      "one_line_reason": "Regulatory agencies extended the public comment period for proposed risk management guidance.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -336,13 +333,14 @@
         "US"
       ],
       "affected": [
-        "US banks"
+        "US banks",
+        "US financials"
       ],
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve announces updated payment services pricing and adjustments to check services for financial institutions.",
+      "one_line_reason": "Federal Reserve announced check service changes and pricing updates for banks without immediate market reaction details.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -371,7 +369,7 @@
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve announces a revised tentative schedule for future monetary policy committee meetings.",
+      "one_line_reason": "Federal Reserve announced a revised meeting schedule without providing policy or rate guidance.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -399,10 +397,10 @@
         "US banks"
       ],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "weeks",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve issues an enforcement action involving a former bank employee.",
+      "one_line_reason": "Federal Reserve issued an enforcement action regarding a former bank employee.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -433,7 +431,7 @@
       "horizon": "weeks",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve approves regulatory applications for bank holding companies.",
+      "one_line_reason": "Federal Reserve approved bank applications for specified holding companies.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -461,10 +459,10 @@
         "US banks"
       ],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "weeks",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve terminates an existing enforcement action against banking entities.",
+      "one_line_reason": "Federal Reserve terminated enforcement actions for the specified banking institutions.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",

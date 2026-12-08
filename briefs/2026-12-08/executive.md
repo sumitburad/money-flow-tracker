@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-08T18:37:38.076252+05:30
+# Global Money-Flow Brief | 2026-12-08T21:21:02.807914+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Capital movements show a mixed tone across daily, weekly and monthly horizons, with metals, bonds and crypto seeing monthly outflows while energy and Indian sector funds attract selective participation.
+Mixed flows persist across windows; crypto draws day money while bonds metals real estate see monthly outflows; dollar strengthens versus pound
 
-The rotation view reflects a mixed risk tone across both the monthly and weekly frames. Over the month, money appears to be leaving metals, real estate, crypto, and bonds and credit, alongside technology, growth stocks, and broad global real estate. Conversely, natural gas and select Indian financial and defensive sector funds show monthly inflows. On the weekly frame, inflows persist in natural gas, small-cap proxies, and information technology funds, while capital moves out of crude oil, major cryptocurrencies, and financials. Daily action remains mixed across asset groups.
+Day flows favored crypto while real estate faced outflows. Weekly crypto outflows continued; monthly outflows broadened to bonds, metals, crypto and real estate. Indian IT saw weekly inflows; US banks weekly outflows. Monthly Indian bank, pharma and consumption inflows contrasted with AI theme, US technology and financial outflows. Small caps gained weekly; US growth stocks lost monthly. Dollar strengthened versus pound across week and month. Gold, silver and copper saw monthly outflows. Natural gas attracted weekly and monthly inflows; Brent crude weekly outflows. Risk tone mixed with a risk-off lean.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: mixed over the last month and mixed over the last week.
@@ -15,7 +15,7 @@ Risk tone, from a checklist of market groups: mixed over the last month and mixe
 - No qualifying directional signal; data may be incomplete.
 **Data — opposing evidence:**
 - China equities proxy: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FXI/history/)
-- Emerging markets: Bearish (Steady); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/EEM/history/)
+- Emerging markets: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/EEM/history/)
 - US small-cap stocks: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/IWM/history/)
 
 ## What is driving it
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: mixed over the last month and mixe
 - US producer prices (PPI): 2026-12-15 (in 7 days). Date from FRED's release calendar.
 - US retail sales: 2026-12-16 (in 8 days). Date from FRED's release calendar.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-08T18:37:38.076252+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-08T21:21:02.807914+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
