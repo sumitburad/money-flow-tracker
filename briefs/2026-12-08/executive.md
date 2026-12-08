@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-08T08:39:54.306747+05:30
+# Global Money-Flow Brief | 2026-12-08T10:28:35.746727+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
-## Executive summary (rule-based, no AI used)
-Money flow across the tracked markets is mixed in all three windows (month, week and latest day).
+## Executive summary (AI-written, rule-checked)
+Mixed flows persist; Indian equities and dollar gain monthly, while crypto, metals, bonds and real estate see monthly outflows; risk tone turns risk-off weekly.
 
-Over the week, money appears to be moving out of Crypto, and no asset class shows a clear inflow. Over the month, money appears to be moving out of Bonds and credit, Metals, Crypto and Real estate (REITs), and no asset class shows a clear inflow. Among sectors and themes this week, inflow is visible in none and outflow in US banks. Flow is improving in Bonds and credit, Metals and Crypto and weakening in none. The risk-tone checklist reads mixed over the month and risk-off over the last week, so the short-term mood is weakening.
+Monthly inflows favor Indian equities and the dollar, with natural gas also drawing weekly and monthly interest. Indian banking, pharma, consumption and infrastructure sectors see monthly inflows. Monthly outflows hit bonds, metals, crypto and global real estate; weekly outflows from crypto and US banks. Risk tone is mixed for the month but risk-off for the week, weakening.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: mixed over the last month and risk-off over the last week (the short-term picture is weakening).
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: mixed over the last month and risk
 - US producer prices (PPI): 2026-12-15 (in 7 days). Date from FRED's release calendar.
 - US retail sales: 2026-12-16 (in 8 days). Date from FRED's release calendar.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-08T08:39:54.306747+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-08T10:28:35.746727+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
