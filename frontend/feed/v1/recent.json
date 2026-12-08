@@ -549,10 +549,10 @@
   },
   {
    "session": "2026-12-07",
-   "run_day": "2026-12-07",
+   "run_day": "2026-12-08",
    "tone": {
     "month": "mixed",
-    "week": "mixed"
+    "week": "risk_off"
    },
    "buckets": {
     "markets": {
@@ -596,14 +596,20 @@
  ],
  "changes": {
   "since": "2026-12-05",
-  "tone": [],
+  "tone": [
+   {
+    "window": "week",
+    "from": "mixed",
+    "to": "risk_off"
+   }
+  ],
   "groups": [],
   "week_turned_inflow": [],
   "week_turned_outflow": [
    {
-    "id": "niftymid",
-    "name": "Nifty Midcap 150 ETF proxy",
-    "from": "unclear",
+    "id": "pound_etf",
+    "name": "British pound (ETF proxy)",
+    "from": "outflow_fading",
     "to": "outflow"
    }
   ]
@@ -662,11 +668,6 @@
   "look_back_sessions": 10,
   "at_least": 6,
   "inflow": [
-   {
-    "id": "uk",
-    "name": "UK equities",
-    "sessions": 6
-   },
    {
     "id": "dollar_etf",
     "name": "US dollar (ETF proxy)",
