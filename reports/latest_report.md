@@ -1,14 +1,14 @@
-# Global Money-Flow Brief | 2026-12-08T10:28:35.746727+05:30
+# Global Money-Flow Brief | 2026-12-08T18:37:38.076252+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Mixed flows persist; Indian equities and dollar gain monthly, while crypto, metals, bonds and real estate see monthly outflows; risk tone turns risk-off weekly.
+Capital movements show a mixed tone across daily, weekly and monthly horizons, with metals, bonds and crypto seeing monthly outflows while energy and Indian sector funds attract selective participation.
 
-Monthly inflows favor Indian equities and the dollar, with natural gas also drawing weekly and monthly interest. Indian banking, pharma, consumption and infrastructure sectors see monthly inflows. Monthly outflows hit bonds, metals, crypto and global real estate; weekly outflows from crypto and US banks. Risk tone is mixed for the month but risk-off for the week, weakening.
+The rotation view reflects a mixed risk tone across both the monthly and weekly frames. Over the month, money appears to be leaving metals, real estate, crypto, and bonds and credit, alongside technology, growth stocks, and broad global real estate. Conversely, natural gas and select Indian financial and defensive sector funds show monthly inflows. On the weekly frame, inflows persist in natural gas, small-cap proxies, and information technology funds, while capital moves out of crude oil, major cryptocurrencies, and financials. Daily action remains mixed across asset groups.
 
 ## Risk tone
-Risk tone, from a checklist of market groups: mixed over the last month and risk-off over the last week (the short-term picture is weakening).
+Risk tone, from a checklist of market groups: mixed over the last month and mixed over the last week.
 
 ## Where money is flowing
 **Data — supportive evidence:**
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: mixed over the last month and risk
 - US producer prices (PPI): 2026-12-15 (in 7 days). Date from FRED's release calendar.
 - US retail sales: 2026-12-16 (in 8 days). Date from FRED's release calendar.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-08T10:28:35.746727+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-08T18:37:38.076252+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
