@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-09T07:19:34.965440+05:30
+# Global Money-Flow Brief | 2026-12-09T20:13:28.263939+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Cross-asset flows remain mixed while the broader risk tone stays risk-off over the month, with daily inflows into crypto contrasted by persistent outflows from metals and real estate.
+Money flows show mixed activity across daily and weekly windows, with weekly inflows leading in size and style while crypto faces steady outflows alongside a risk-off monthly tone.
 
-The monthly risk tone is risk-off, though the weekly tone is mixed and shifting toward improvement. Over the month, money appears to be leaving metals, real estate, and crypto, alongside Nasdaq one hundred and emerging markets. Over the week, outflows continued from Bitcoin, Ethereum, and US banks, while Euro area equities proxy saw inflows. On the latest day, flow improved into crypto, while real estate faced net outflows. Equity sectors remain mixed, with domestic Indian themes attracting monthly inflows while United States technology and semiconductors experienced outflows.
+The headline risk tone is risk-off over the month, but shifts to mixed over the week as conditions show signs of improving. Overall money flow is steady across all windows. Over the week, participation rotated into size and style, led by Nifty Midcap 150 ETF proxy and Nifty Smallcap 250 ETF proxy, while money moved out of crypto, particularly Bitcoin and Ethereum. Metals, crypto, and real estate reflect longer-term monthly outflows, whereas Indian sector proxies maintain positive weekly and monthly inflows.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: risk-off over the last month and mixed over the last week (the short-term picture is improving).
@@ -15,8 +15,8 @@ Risk tone, from a checklist of market groups: risk-off over the last month and m
 - No qualifying directional signal; data may be incomplete.
 **Data — opposing evidence:**
 - China equities proxy: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FXI/history/)
+- Euro area equities proxy: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FEZ/history/)
 - Emerging markets: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/EEM/history/)
-- US small-cap stocks: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/IWM/history/)
 
 ## What is driving it
 - Federal Reserve Board announces approval of application by First Bancorp — unconfirmed; [source](https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm)
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: risk-off over the last month and m
 - US producer prices (PPI): 2026-12-15 (in 6 days). Date from FRED's release calendar.
 - US retail sales: 2026-12-16 (in 7 days). Date from FRED's release calendar.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-09T07:19:34.965440+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-09T20:13:28.263939+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._

@@ -1,6 +1,6 @@
 {
  "schema": "recent-1",
- "latest_session": "2026-12-08",
+ "latest_session": "2026-12-09",
  "notice": "Built from the dashboard's own dated daily snapshots. Words and counts only. It describes what already happened and is not a signal to buy or sell.",
  "buckets": [
   {
@@ -595,6 +595,52 @@
   },
   {
    "session": "2026-12-08",
+   "run_day": "2026-12-08",
+   "tone": {
+    "month": "mixed",
+    "week": "mixed"
+   },
+   "buckets": {
+    "markets": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "sectors": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "size_style": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "bonds": {
+     "week": "mixed",
+     "month": "outflow_led"
+    },
+    "currencies": {
+     "week": "not_applicable",
+     "month": "not_applicable"
+    },
+    "metals": {
+     "week": "mixed",
+     "month": "outflow_led"
+    },
+    "energy": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "crypto": {
+     "week": "outflow_led",
+     "month": "outflow_led"
+    },
+    "real_estate": {
+     "week": "mixed",
+     "month": "outflow_led"
+    }
+   }
+  },
+  {
+   "session": "2026-12-09",
    "run_day": "2026-12-09",
    "tone": {
     "month": "risk_off",
@@ -610,7 +656,7 @@
      "month": "mixed"
     },
     "size_style": {
-     "week": "mixed",
+     "week": "inflow_led",
      "month": "mixed"
     },
     "bonds": {
@@ -641,7 +687,7 @@
   }
  ],
  "changes": {
-  "since": "2026-12-07",
+  "since": "2026-12-08",
   "tone": [
    {
     "window": "month",
@@ -650,6 +696,13 @@
    }
   ],
   "groups": [
+   {
+    "id": "size_style",
+    "name": "Size and style",
+    "window": "week",
+    "from": "mixed",
+    "to": "inflow_led"
+   },
    {
     "id": "bonds",
     "name": "Bonds and credit",
@@ -662,6 +715,24 @@
    {
     "id": "europe",
     "name": "Euro area equities proxy",
+    "from": "inflow_fading",
+    "to": "inflow"
+   },
+   {
+    "id": "bankbees",
+    "name": "Nifty Bank ETF (BANKBEES)",
+    "from": "unclear",
+    "to": "inflow"
+   },
+   {
+    "id": "niftymid",
+    "name": "Nifty Midcap 150 ETF proxy",
+    "from": "unclear",
+    "to": "inflow"
+   },
+   {
+    "id": "psubnkbees",
+    "name": "PSU Bank ETF (PSUBNKBEES)",
     "from": "unclear",
     "to": "inflow"
    }
@@ -673,49 +744,49 @@
    "id": "energy",
    "name": "Energy commodities",
    "verdict": "mixed",
-   "sessions": 13
+   "sessions": 14
   },
   {
    "id": "bonds",
    "name": "Bonds and credit",
    "verdict": "mixed",
-   "sessions": 7
+   "sessions": 8
   },
   {
    "id": "sectors",
    "name": "Equity sectors and themes",
    "verdict": "mixed",
-   "sessions": 7
+   "sessions": 8
   },
   {
    "id": "metals",
    "name": "Metals",
    "verdict": "mixed",
-   "sessions": 7
+   "sessions": 8
   },
   {
    "id": "real_estate",
    "name": "Real estate (REITs)",
    "verdict": "mixed",
-   "sessions": 7
+   "sessions": 8
   },
   {
    "id": "markets",
    "name": "Country and regional markets",
    "verdict": "mixed",
-   "sessions": 6
-  },
-  {
-   "id": "size_style",
-   "name": "Size and style",
-   "verdict": "mixed",
-   "sessions": 6
+   "sessions": 7
   },
   {
    "id": "crypto",
    "name": "Crypto",
    "verdict": "outflow_led",
-   "sessions": 4
+   "sessions": 5
+  },
+  {
+   "id": "size_style",
+   "name": "Size and style",
+   "verdict": "inflow_led",
+   "sessions": 1
   }
  ],
  "persistent": {
@@ -725,6 +796,11 @@
    {
     "id": "uk",
     "name": "UK equities",
+    "sessions": 6
+   },
+   {
+    "id": "dollar_etf",
+    "name": "US dollar (ETF proxy)",
     "sessions": 6
    }
   ],
