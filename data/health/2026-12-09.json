@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2026-12-09T05:48:36.066607+05:30",
-  "run_slot": "primary",
-  "completed_at_utc": "2026-12-09T00:20:49.353357+00:00",
+  "as_of_ist": "2026-12-09T07:19:34.965440+05:30",
+  "run_slot": "backup",
+  "completed_at_utc": "2026-12-09T01:50:39.781146+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
   "status": "degraded",
@@ -60,22 +60,31 @@
   "institutional_flow_status": "not_configured",
   "ai_classification": {
     "model_configured": true,
-    "model_calls": 3,
+    "model_calls": 4,
     "model_classified": 15,
     "rule_fallback": 15,
-    "rejected_model_responses": 0,
+    "rejected_model_responses": 1,
     "providers_used": [
       "gemini"
     ],
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-flash-latest"
+      "gemini-flash-latest",
+      "gemini-3.5-flash"
     ],
-    "failure_reasons": [],
+    "failure_reasons": [
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    ],
     "model_results": [
       {
         "model": "gemini-flash-latest",
-        "accepted": 15,
+        "accepted": 10,
+        "rejected": 0,
+        "empty": 0
+      },
+      {
+        "model": "gemini-3.5-flash",
+        "accepted": 5,
         "rejected": 0,
         "empty": 0
       }
@@ -139,8 +148,8 @@
     "from_listed_publishers": 400,
     "kept": 36,
     "company_stories": 15,
-    "seconds": 10.7,
-    "slowest_answer_seconds": 0.4,
+    "seconds": 10.0,
+    "slowest_answer_seconds": 0.3,
     "errors": [],
     "advisories": [],
     "feeds": {
@@ -166,14 +175,14 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 28
+          "usable": 30
         },
         {
           "id": "cnbc_economy",
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 5
+          "usable": 6
         },
         {
           "id": "cnbc_energy",
@@ -201,7 +210,7 @@
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 36,
-          "usable": 11
+          "usable": 12
         },
         {
           "id": "marketwatch_top",
@@ -248,8 +257,8 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 127,
-      "same_headline_again": 24
+      "older_than_limit": 123,
+      "same_headline_again": 23
     },
     "top_other_sites": []
   },
@@ -258,25 +267,23 @@
     "providers_tried": [
       "gemini"
     ],
-    "rejected_answers": 1,
-    "reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-    ],
+    "rejected_answers": 0,
+    "reasons": [],
     "ai_configured": true,
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-3.5-flash"
+      "gemini-flash-latest"
     ],
     "model_results": [
       {
         "model": "gemini-flash-latest",
-        "accepted": 15,
+        "accepted": 11,
         "rejected": 0,
         "empty": 0
       },
       {
         "model": "gemini-3.5-flash",
-        "accepted": 1,
+        "accepted": 5,
         "rejected": 0,
         "empty": 0
       }
