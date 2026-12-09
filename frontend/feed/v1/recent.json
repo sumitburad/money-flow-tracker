@@ -595,9 +595,9 @@
   },
   {
    "session": "2026-12-08",
-   "run_day": "2026-12-08",
+   "run_day": "2026-12-09",
    "tone": {
-    "month": "mixed",
+    "month": "risk_off",
     "week": "mixed"
    },
    "buckets": {
@@ -615,7 +615,7 @@
     },
     "bonds": {
      "week": "mixed",
-     "month": "outflow_led"
+     "month": "mixed"
     },
     "currencies": {
      "week": "not_applicable",
@@ -642,30 +642,31 @@
  ],
  "changes": {
   "since": "2026-12-07",
-  "tone": [],
-  "groups": [],
+  "tone": [
+   {
+    "window": "month",
+    "from": "mixed",
+    "to": "risk_off"
+   }
+  ],
+  "groups": [
+   {
+    "id": "bonds",
+    "name": "Bonds and credit",
+    "window": "month",
+    "from": "outflow_led",
+    "to": "mixed"
+   }
+  ],
   "week_turned_inflow": [
    {
-    "id": "itbees",
-    "name": "Nifty IT ETF (ITBEES)",
-    "from": "inflow_fading",
-    "to": "inflow"
-   },
-   {
-    "id": "niftysmall",
-    "name": "Nifty Smallcap 250 ETF proxy",
-    "from": "inflow_fading",
+    "id": "europe",
+    "name": "Euro area equities proxy",
+    "from": "unclear",
     "to": "inflow"
    }
   ],
-  "week_turned_outflow": [
-   {
-    "id": "pound_etf",
-    "name": "British pound (ETF proxy)",
-    "from": "outflow_fading",
-    "to": "outflow"
-   }
-  ]
+  "week_turned_outflow": []
  },
  "streaks": [
   {
@@ -724,11 +725,6 @@
    {
     "id": "uk",
     "name": "UK equities",
-    "sessions": 6
-   },
-   {
-    "id": "dollar_etf",
-    "name": "US dollar (ETF proxy)",
     "sessions": 6
    }
   ],

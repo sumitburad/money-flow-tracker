@@ -1,17 +1,15 @@
 {
-  "as_of_ist": "2026-12-08T21:21:02.807914+05:30",
-  "run_slot": "backup",
-  "completed_at_utc": "2026-12-08T15:56:02.802021+00:00",
+  "as_of_ist": "2026-12-09T05:48:36.066607+05:30",
+  "run_slot": "primary",
+  "completed_at_utc": "2026-12-09T00:20:49.353357+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
   "status": "degraded",
   "items_configured": 73,
   "price_proxies_current": 73,
   "macro_series_available": 11,
-  "macro_series_current": 10,
-  "macro_series_stale": [
-    "DEXINUS"
-  ],
+  "macro_series_current": 11,
+  "macro_series_stale": [],
   "macro_series_unavailable": [
     "PBOC_TOTAL_ASSETS",
     "RBI_SYSTEM_LIQUIDITY"
@@ -27,7 +25,7 @@
     "EU": {
       "series_id": "ECB_ILM_TOTAL_ASSETS",
       "status": "current",
-      "observation_date": "2026-11-27",
+      "observation_date": "2026-12-04",
       "source": "https://data-api.ecb.europa.eu/service/data/ILM/W.U2.C.T000000.Z5.Z01",
       "note": "Not a complete cross-border money flow measurement"
     },
@@ -62,24 +60,21 @@
   "institutional_flow_status": "not_configured",
   "ai_classification": {
     "model_configured": true,
-    "model_calls": 6,
+    "model_calls": 3,
     "model_classified": 15,
     "rule_fallback": 15,
-    "rejected_model_responses": 3,
+    "rejected_model_responses": 0,
     "providers_used": [
       "gemini"
     ],
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-3.5-flash"
+      "gemini-flash-latest"
     ],
-    "failure_reasons": [
-      "gemini: no answer within 75 seconds (x2)",
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-    ],
+    "failure_reasons": [],
     "model_results": [
       {
-        "model": "gemini-3.5-flash",
+        "model": "gemini-flash-latest",
         "accepted": 15,
         "rejected": 0,
         "empty": 0
@@ -89,14 +84,9 @@
     "no_ai_is_not_model_inference": false
   },
   "flow_windows": {
-    "items_with_signal": 55,
+    "items_with_signal": 60,
     "items_in_rotation": 61,
     "items_without_volume": [
-      "nifty50",
-      "niftybank",
-      "niftyit",
-      "nifty500",
-      "hongkong",
       "dollar",
       "usdinr",
       "eurusd",
@@ -108,7 +98,7 @@
   },
   "regime": {
     "status": "ok",
-    "label": "mixed",
+    "label": "risk_off",
     "short_term_label": "mixed",
     "checks_with_data": {
       "week": 8,
@@ -118,10 +108,6 @@
   },
   "missing": [],
   "errors": [
-    {
-      "source": "macro_stale:DEXINUS",
-      "error": "Last observation 2026-11-23; permitted 12 calendar days"
-    },
     {
       "source": "institutional_flows",
       "error": "Authorized NSE broker feed or final NSDL access unavailable"
@@ -134,7 +120,7 @@
     "status": "ok",
     "fred": {
       "status": "ok",
-      "rows_seen": 1176,
+      "rows_seen": 653,
       "unmatched_releases": [
         "jobs"
       ]
@@ -152,9 +138,9 @@
     "articles_seen": 400,
     "from_listed_publishers": 400,
     "kept": 36,
-    "company_stories": 14,
-    "seconds": 9.9,
-    "slowest_answer_seconds": 0.3,
+    "company_stories": 15,
+    "seconds": 10.7,
+    "slowest_answer_seconds": 0.4,
     "errors": [],
     "advisories": [],
     "feeds": {
@@ -173,21 +159,21 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 1
+          "usable": 2
         },
         {
           "id": "cnbc_technology",
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 25
+          "usable": 28
         },
         {
           "id": "cnbc_economy",
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 4
+          "usable": 5
         },
         {
           "id": "cnbc_energy",
@@ -208,7 +194,7 @@
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 40,
-          "usable": 27
+          "usable": 30
         },
         {
           "id": "wsj_economy",
@@ -236,7 +222,7 @@
           "publisher": "The Economic Times",
           "status": "ok",
           "items": 50,
-          "usable": 26
+          "usable": 27
         },
         {
           "id": "businessline",
@@ -262,99 +248,34 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 136,
-      "same_headline_again": 21
+      "older_than_limit": 127,
+      "same_headline_again": 24
     },
     "top_other_sites": []
   },
   "executive_summary": {
     "method": "ai_validated",
     "providers_tried": [
-      "gemini",
-      "openrouter"
+      "gemini"
     ],
-    "rejected_answers": 3,
+    "rejected_answers": 1,
     "reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use..."
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
     ],
     "ai_configured": true,
     "empty_reply_retries": 0,
     "models_seen": [
-      "nvidia/nemotron-3-ultra-550b-a55b:free"
-    ],
-    "free_pool": [
-      "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "particle-ai/particle-1:free",
-      "google/gemma-4-31b-it:free"
-    ],
-    "pool_thinking": [
-      "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "particle-ai/particle-1:free",
-      "google/gemma-4-31b-it:free"
-    ],
-    "pool_counts": {
-      "free models with an unknown size that are not on a preferred list": 3,
-      "free models whose name says they are small": 1,
-      "models on the avoid list": 2,
-      "free models seen": 11
-    },
-    "pool_seen": [
-      {
-        "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
-        "result": "asked first, thinks briefly"
-      },
-      {
-        "id": "particle-ai/particle-1:free",
-        "result": "backup, thinks briefly"
-      },
-      {
-        "id": "google/gemma-4-31b-it:free",
-        "result": "backup, thinks briefly"
-      },
-      {
-        "id": "google/gemma-4-26b-a4b-it:free",
-        "result": "spare, thinks"
-      },
-      {
-        "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-        "result": "spare, thinks"
-      },
-      {
-        "id": "~recursive/flint-latest:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "recursive/flint-v1.1:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "scaledown/toolcall:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "liquid/lfm-3-1.7b:free",
-        "result": "too small"
-      },
-      {
-        "id": "nvidia/nemotron-3.5-super-vl:free",
-        "result": "on the avoid list"
-      },
-      {
-        "id": "nvidia/nemotron-3.5-lightning:free",
-        "result": "on the avoid list"
-      }
+      "gemini-3.5-flash"
     ],
     "model_results": [
       {
-        "model": "gemini-3.5-flash",
+        "model": "gemini-flash-latest",
         "accepted": 15,
         "rejected": 0,
         "empty": 0
       },
       {
-        "model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "model": "gemini-3.5-flash",
         "accepted": 1,
         "rejected": 0,
         "empty": 0

@@ -1,22 +1,22 @@
-# Global Money-Flow Brief | 2026-12-08T21:21:02.807914+05:30
+# Global Money-Flow Brief | 2026-12-09T05:48:36.066607+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Mixed flows persist across windows; crypto draws day money while bonds metals real estate see monthly outflows; dollar strengthens versus pound
+Global market flows display steady overall momentum with mixed asset rotation, while metals, real estate, and crypto face monthly outflow pressure despite recent stabilization in selected risk indicators.
 
-Day flows favored crypto while real estate faced outflows. Weekly crypto outflows continued; monthly outflows broadened to bonds, metals, crypto and real estate. Indian IT saw weekly inflows; US banks weekly outflows. Monthly Indian bank, pharma and consumption inflows contrasted with AI theme, US technology and financial outflows. Small caps gained weekly; US growth stocks lost monthly. Dollar strengthened versus pound across week and month. Gold, silver and copper saw monthly outflows. Natural gas attracted weekly and monthly inflows; Brent crude weekly outflows. Risk tone mixed with a risk-off lean.
+Overall flows remain steady across windows. Over the month, the broader risk tone reflects a risk-off posture, though the weekly tone is mixed as conditions show an improving shift. Monthly outflows are led by Metals, Real estate (REITs), and Crypto, with assets like Gold, Silver (ETF proxy), Bitcoin, and Ethereum experiencing selling pressure. Conversely, US growth stocks and technology groups remain weak, while participation across broader markets remains divided.
 
 ## Risk tone
-Risk tone, from a checklist of market groups: mixed over the last month and mixed over the last week.
+Risk tone, from a checklist of market groups: risk-off over the last month and mixed over the last week (the short-term picture is improving).
 
 ## Where money is flowing
 **Data — supportive evidence:**
 - No qualifying directional signal; data may be incomplete.
 **Data — opposing evidence:**
 - China equities proxy: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FXI/history/)
+- Hong Kong equities: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/%5EHSI/history/)
 - Emerging markets: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/EEM/history/)
-- US small-cap stocks: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/IWM/history/)
 
 ## What is driving it
 - Federal Reserve Board announces approval of application by First Bancorp — unconfirmed; [source](https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm)
@@ -33,9 +33,9 @@ Risk tone, from a checklist of market groups: mixed over the last month and mixe
 - **Treasurer:** Separate liquidity changes from asset-specific flows; review stale-series alerts.
 
 ## Watch next
-- Fed interest-rate decision (FOMC): 2026-12-09 (tomorrow). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
-- US consumer price inflation (CPI): 2026-12-10 (in 2 days). Date from FRED's release calendar.
-- US producer prices (PPI): 2026-12-15 (in 7 days). Date from FRED's release calendar.
-- US retail sales: 2026-12-16 (in 8 days). Date from FRED's release calendar.
+- Fed interest-rate decision (FOMC): 2026-12-09 (today). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
+- US consumer price inflation (CPI): 2026-12-10 (tomorrow). Date from FRED's release calendar.
+- US producer prices (PPI): 2026-12-15 (in 6 days). Date from FRED's release calendar.
+- US retail sales: 2026-12-16 (in 7 days). Date from FRED's release calendar.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-08T21:21:02.807914+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-09T05:48:36.066607+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
