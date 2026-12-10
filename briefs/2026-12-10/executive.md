@@ -1,22 +1,22 @@
-# Global Money-Flow Brief | 2026-12-10T11:44:44.468089+05:30
+# Global Money-Flow Brief | 2026-12-10T22:17:10.745753+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Participation indicators show mixed overall tone while risk gauges weaken over the week, with participation leaving crypto and domestic size proxies even as Indian equity segments post selective weekly inflows.
+Mixed flows persist; day shows inflows into markets bonds crypto real estate; week sees outflows from size and style; month shows outflows from metals crypto real estate
 
-Across the monthly window, risk tone is mixed, but the weekly tone weakens to risk-off. Country and regional markets, bonds and credit, size and style, and real estate saw daily participation gains. Over the week, participation weakened in crypto, with departures from Bitcoin and Ethereum, alongside outflows from US growth stocks, US value stocks, US financials, US banks, and US utilities. Conversely, weekly inflows entered Nifty five hundred, Nifty Bank, Nifty IT ETF, Natural gas, and Gold ETF proxy.
+Day inflows led markets bonds crypto real estate. Week outflows led size and style with US growth and value pressured. Month outflows led metals crypto real estate. Sectors: weekly inflows Indian IT PSU banks; outflows US financials banks utilities. Monthly inflows Indian banks PSU banks consumption; outflows semiconductors US tech financials banks Indian infrastructure. Metals weekly gold inflow; monthly broad outflows. Energy weekly natural gas inflow Brent outflow. Currencies weekly euro pound inflows; monthly dollar inflow euro pound outflows. Bonds daily inflows; monthly TIPS outflows. Risk tone mixed
 
 ## Risk tone
-Risk tone, from a checklist of market groups: mixed over the last month and risk-off over the last week (the short-term picture is weakening).
+Risk tone, from a checklist of market groups: mixed over the last month and mixed over the last week.
 
 ## Where money is flowing
 **Data — supportive evidence:**
 - No qualifying directional signal; data may be incomplete.
 **Data — opposing evidence:**
 - China equities proxy: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FXI/history/)
-- Emerging markets: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/EEM/history/)
-- US small-cap stocks: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/IWM/history/)
+- Hong Kong equities: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/%5EHSI/history/)
+- Euro area equities proxy: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FEZ/history/)
 
 ## What is driving it
 - Federal Reserve issues FOMC statement — unconfirmed; [source](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: mixed over the last month and risk
 - US retail sales: 2026-12-16 (in 6 days). Date from FRED's release calendar.
 - US personal income and spending (PCE inflation): 2026-12-23 (in 13 days). Date from FRED's release calendar.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-10T11:44:44.468089+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-10T22:17:10.745753+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
