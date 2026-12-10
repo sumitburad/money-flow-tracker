@@ -641,10 +641,10 @@
   },
   {
    "session": "2026-12-09",
-   "run_day": "2026-12-09",
+   "run_day": "2026-12-10",
    "tone": {
-    "month": "risk_off",
-    "week": "mixed"
+    "month": "mixed",
+    "week": "risk_off"
    },
    "buckets": {
     "markets": {
@@ -656,7 +656,7 @@
      "month": "mixed"
     },
     "size_style": {
-     "week": "inflow_led",
+     "week": "outflow_led",
      "month": "mixed"
     },
     "bonds": {
@@ -690,7 +690,7 @@
   "since": "2026-12-08",
   "tone": [
    {
-    "window": "month",
+    "window": "week",
     "from": "mixed",
     "to": "risk_off"
    }
@@ -701,7 +701,7 @@
     "name": "Size and style",
     "window": "week",
     "from": "mixed",
-    "to": "inflow_led"
+    "to": "outflow_led"
    },
    {
     "id": "bonds",
@@ -719,31 +719,56 @@
     "to": "inflow"
    },
    {
-    "id": "europe",
-    "name": "Euro area equities proxy",
-    "from": "inflow_fading",
+    "id": "euro_etf",
+    "name": "Euro (ETF proxy)",
+    "from": "outflow_fading",
     "to": "inflow"
    },
    {
-    "id": "bankbees",
-    "name": "Nifty Bank ETF (BANKBEES)",
+    "id": "gold_etf",
+    "name": "Gold (ETF proxy)",
     "from": "unclear",
     "to": "inflow"
    },
    {
-    "id": "niftymid",
-    "name": "Nifty Midcap 150 ETF proxy",
-    "from": "unclear",
+    "id": "nifty500",
+    "name": "Nifty 500",
+    "from": "not_available",
     "to": "inflow"
    },
    {
-    "id": "psubnkbees",
-    "name": "PSU Bank ETF (PSUBNKBEES)",
-    "from": "unclear",
+    "id": "niftybank",
+    "name": "Nifty Bank",
+    "from": "not_available",
     "to": "inflow"
    }
   ],
-  "week_turned_outflow": []
+  "week_turned_outflow": [
+   {
+    "id": "us_financials",
+    "name": "US financials",
+    "from": "outflow_fading",
+    "to": "outflow"
+   },
+   {
+    "id": "us_growth",
+    "name": "US growth stocks",
+    "from": "outflow_fading",
+    "to": "outflow"
+   },
+   {
+    "id": "us_utilities",
+    "name": "US utilities",
+    "from": "inflow_fading",
+    "to": "outflow"
+   },
+   {
+    "id": "us_value",
+    "name": "US value stocks",
+    "from": "unclear",
+    "to": "outflow"
+   }
+  ]
  },
  "streaks": [
   {
@@ -791,7 +816,7 @@
   {
    "id": "size_style",
    "name": "Size and style",
-   "verdict": "inflow_led",
+   "verdict": "outflow_led",
    "sessions": 1
   }
  ],
