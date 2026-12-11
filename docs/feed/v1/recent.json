@@ -687,10 +687,10 @@
   },
   {
    "session": "2026-12-10",
-   "run_day": "2026-12-10",
+   "run_day": "2026-12-11",
    "tone": {
-    "month": "mixed",
-    "week": "mixed"
+    "month": "risk_off",
+    "week": "risk_off"
    },
    "buckets": {
     "markets": {
@@ -726,7 +726,7 @@
      "month": "outflow_led"
     },
     "real_estate": {
-     "week": "mixed",
+     "week": "outflow_led",
      "month": "outflow_led"
     }
    }
@@ -736,9 +736,9 @@
   "since": "2026-12-09",
   "tone": [
    {
-    "window": "month",
-    "from": "risk_off",
-    "to": "mixed"
+    "window": "week",
+    "from": "mixed",
+    "to": "risk_off"
    }
   ],
   "groups": [
@@ -755,23 +755,96 @@
     "window": "week",
     "from": "outflow_led",
     "to": "mixed"
+   },
+   {
+    "id": "real_estate",
+    "name": "Real estate (REITs)",
+    "window": "week",
+    "from": "mixed",
+    "to": "outflow_led"
    }
   ],
   "week_turned_inflow": [
    {
+    "id": "niftybank",
+    "name": "Nifty Bank",
+    "from": "not_available",
+    "to": "inflow"
+   },
+   {
+    "id": "niftyit",
+    "name": "Nifty IT",
+    "from": "not_available",
+    "to": "inflow"
+   },
+   {
+    "id": "us_communications",
+    "name": "US communications",
+    "from": "unclear",
+    "to": "inflow"
+   },
+   {
+    "id": "dollar_etf",
+    "name": "US dollar (ETF proxy)",
+    "from": "unclear",
+    "to": "inflow"
+   },
+   {
+    "id": "us_short_treasury",
+    "name": "US short-term Treasuries",
+    "from": "inflow_fading",
+    "to": "inflow"
+   }
+  ],
+  "week_turned_outflow": [
+   {
+    "id": "pound_etf",
+    "name": "British pound (ETF proxy)",
+    "from": "inflow",
+    "to": "outflow"
+   },
+   {
+    "id": "em",
+    "name": "Emerging markets",
+    "from": "outflow_fading",
+    "to": "outflow"
+   },
+   {
     "id": "euro_etf",
     "name": "Euro (ETF proxy)",
     "from": "unclear",
-    "to": "inflow"
+    "to": "outflow"
+   },
+   {
+    "id": "europe",
+    "name": "Euro area equities proxy",
+    "from": "inflow",
+    "to": "outflow"
+   },
+   {
+    "id": "global_reit",
+    "name": "Global ex-US real estate (REITs)",
+    "from": "unclear",
+    "to": "outflow"
    },
    {
     "id": "gold_etf",
     "name": "Gold (ETF proxy)",
     "from": "unclear",
-    "to": "inflow"
-   }
-  ],
-  "week_turned_outflow": [
+    "to": "outflow"
+   },
+   {
+    "id": "semis",
+    "name": "Semiconductors",
+    "from": "outflow_fading",
+    "to": "outflow"
+   },
+   {
+    "id": "us_consumer",
+    "name": "US consumer discretionary",
+    "from": "outflow_fading",
+    "to": "outflow"
+   },
    {
     "id": "us_financials",
     "name": "US financials",
@@ -782,6 +855,36 @@
     "id": "us_growth",
     "name": "US growth stocks",
     "from": "unclear",
+    "to": "outflow"
+   },
+   {
+    "id": "us_highyield",
+    "name": "US high-yield credit proxy",
+    "from": "unclear",
+    "to": "outflow"
+   },
+   {
+    "id": "us_industrials",
+    "name": "US industrials",
+    "from": "outflow_fading",
+    "to": "outflow"
+   },
+   {
+    "id": "us_materials",
+    "name": "US materials",
+    "from": "unclear",
+    "to": "outflow"
+   },
+   {
+    "id": "russell2000",
+    "name": "US small-cap stocks",
+    "from": "outflow_fading",
+    "to": "outflow"
+   },
+   {
+    "id": "us_technology",
+    "name": "US technology",
+    "from": "outflow_fading",
     "to": "outflow"
    },
    {
@@ -824,12 +927,6 @@
    "sessions": 9
   },
   {
-   "id": "real_estate",
-   "name": "Real estate (REITs)",
-   "verdict": "mixed",
-   "sessions": 9
-  },
-  {
    "id": "markets",
    "name": "Country and regional markets",
    "verdict": "mixed",
@@ -839,6 +936,12 @@
    "id": "crypto",
    "name": "Crypto",
    "verdict": "mixed",
+   "sessions": 1
+  },
+  {
+   "id": "real_estate",
+   "name": "Real estate (REITs)",
+   "verdict": "outflow_led",
    "sessions": 1
   },
   {
@@ -860,6 +963,11 @@
    {
     "id": "uk",
     "name": "UK equities",
+    "sessions": 6
+   },
+   {
+    "id": "dollar_etf",
+    "name": "US dollar (ETF proxy)",
     "sessions": 6
    }
   ],
