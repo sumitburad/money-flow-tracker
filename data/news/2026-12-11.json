@@ -23,10 +23,10 @@
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Final capital rules alter banking regulatory standards and requirements.",
+      "one_line_reason": "Federal agencies issued final rules to modernize banking regulatory capital rules.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -53,13 +53,13 @@
         "US long Treasury proxy"
       ],
       "direction": "unclear",
-      "horizon": "intraday",
+      "horizon": "days",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "The release of the monetary policy statement impacts broad financial markets.",
+      "one_line_reason": "The Federal Reserve released its policy statement following the committee meeting.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -82,17 +82,16 @@
       ],
       "affected": [
         "S&P 500",
-        "US dollar index",
         "US long Treasury proxy"
       ],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "weeks",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Updated economic projections from the central bank influence policy and growth expectations.",
+      "one_line_reason": "The central bank released economic projections from its recent policy meeting.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -109,21 +108,22 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "2c305426071c0833",
-      "event_type": "regulation",
+      "event_type": "corporate",
       "region": [
         "US"
       ],
       "affected": [
-        "US banks"
+        "US banks",
+        "US financials"
       ],
       "direction": "unclear",
-      "horizon": "weeks",
+      "horizon": "days",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Regulatory approval permits the institution to proceed with its corporate application.",
+      "one_line_reason": "The regulatory board approved an application submitted by a banking company.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -152,10 +152,10 @@
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "The final rule expands operational access to the instant payments service.",
+      "one_line_reason": "A finalized rule permits financial institutions to use intermediaries on instant payment infrastructure.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -177,14 +177,15 @@
         "US"
       ],
       "affected": [
+        "US financials",
         "US banks",
-        "US financials"
+        "US real estate"
       ],
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Agencies set dollar thresholds for appraisal exemptions on smaller higher priced mortgage loans.",
+      "one_line_reason": "Agencies set new exemption thresholds for appraisal requirements on higher-priced mortgages.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-flash-latest",
@@ -209,14 +210,15 @@
         "US"
       ],
       "affected": [
+        "US financials",
         "US banks",
-        "US financials"
+        "US consumer discretionary"
       ],
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Dollar thresholds were announced for consumer credit and lease rules applicability.",
+      "one_line_reason": "Agencies establish updated thresholds for lending and consumer leasing rules.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-flash-latest",
@@ -241,15 +243,15 @@
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials",
-        "US short-term Treasuries"
+        "US short-term Treasuries",
+        "US long Treasury proxy",
+        "US banks"
       ],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Federal Reserve released minutes detailing past discount rate discussions.",
+      "one_line_reason": "The Federal Reserve released minutes covering discount rate meetings.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-flash-latest",
@@ -278,7 +280,7 @@
       "horizon": "intraday",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Announcement of student competition winners has no market effect.",
+      "one_line_reason": "An educational competition announcement has no direct market impact.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-flash-latest",
@@ -304,13 +306,14 @@
       ],
       "affected": [
         "US banks",
-        "US financials"
+        "US financials",
+        "US short-term Treasuries"
       ],
       "direction": "unclear",
       "horizon": "weeks",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Survey findings provide insight into how senior financial officers manage bank reserve balances.",
+      "one_line_reason": "Survey findings detail bank strategies and practices for reserve balance management.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-flash-latest",
@@ -335,17 +338,16 @@
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials"
+        "US banks"
       ],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "weeks",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve issues enforcement action against an individual at a banking institution.",
+      "one_line_reason": "Federal Reserve issued an enforcement action involving a former bank employee.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -366,19 +368,15 @@
       "region": [
         "US"
       ],
-      "affected": [
-        "S&P 500",
-        "US long Treasury proxy",
-        "US dollar index"
-      ],
+      "affected": [],
       "direction": "unclear",
-      "horizon": "intraday",
+      "horizon": "days",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Release of Federal Open Market Committee minutes details monetary policy discussions without immediate directional certainty.",
+      "one_line_reason": "Federal Reserve released meeting minutes detailing policy discussions.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -405,12 +403,12 @@
       ],
       "direction": "unclear",
       "horizon": "weeks",
-      "novelty": "new",
+      "novelty": "follow_up",
       "confidence": "high",
-      "one_line_reason": "Agencies extend comment period regarding proposed guidance on risk management.",
+      "one_line_reason": "Regulatory agencies extended the comment period for proposed risk management guidance.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -432,17 +430,16 @@
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials"
+        "US banks"
       ],
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve updates pricing and structures for payment and check processing services.",
+      "one_line_reason": "Federal Reserve announced upcoming pricing and operational changes for payment services.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -463,18 +460,15 @@
       "region": [
         "US"
       ],
-      "affected": [
-        "US long Treasury proxy",
-        "US dollar index"
-      ],
+      "affected": [],
       "direction": "unclear",
       "horizon": "months",
-      "novelty": "new",
+      "novelty": "follow_up",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve releases a revised meeting schedule without altering monetary policy stance.",
+      "one_line_reason": "Federal Reserve published a revised meeting schedule for the policy committee.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"

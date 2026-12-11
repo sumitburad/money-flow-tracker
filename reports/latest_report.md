@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-11T12:17:29.186009+05:30
+# Global Money-Flow Brief | 2026-12-11T13:32:37.962214+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Capital flows remain mixed across asset classes while risk tone stays defensive, as outflows drag equity sectors, size and style segments, and high-yield credit over recent trading periods.
+Money flows show weakening trends in equity sectors and style groups, alongside persistent outflows from real estate, while Indian banking themes attract week-long volume and headline risk tone stays defensive.
 
-Across recent windows, capital participation remains mixed while overall risk tone is risk-off. Outflows are leading in Equity sectors and themes as well as Size and style, with pressure on US technology, Semiconductors, US financials, and US growth stocks. Conversely, Indian banking and technology proxies, such as Nifty Bank ETF (BANKBEES) and Nifty IT ETF (ITBEES), along with US short-term Treasuries, display positive weekly interest. Metals and Crypto show improving trends despite prior monthly redemptions in Gold and Bitcoin.
+The underlying risk tone remains risk-off across both the month and week windows. Overall flows display mixed conditions across all horizons, yet equity sectors and themes alongside size and style exhibit weakening momentum, driven by daily and weekly exits from US growth stocks, US small-cap stocks, semiconductors, and US technology. Conversely, weekly inflows support Nifty IT, Nifty Bank, and US short-term Treasuries, alongside US dollar proxies. Meanwhile, real estate, metals, and crypto reflect broader month-long participation pullbacks despite isolated improvements in trend.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: risk-off over the last month and risk-off over the last week.
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: risk-off over the last month and r
 - US personal income and spending (PCE inflation): 2026-12-23 (in 12 days). Date from FRED's release calendar.
 - US economic growth (GDP): 2026-12-23 (in 12 days). Date from FRED's release calendar.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-11T12:17:29.186009+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-11T13:32:37.962214+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._

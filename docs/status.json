@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2026-12-11T12:17:29.186009+05:30",
-  "run_slot": "primary",
-  "completed_at_utc": "2026-12-11T06:49:38.719390+00:00",
+  "as_of_ist": "2026-12-11T13:32:37.962214+05:30",
+  "run_slot": "backup",
+  "completed_at_utc": "2026-12-11T08:03:48.364992+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
   "status": "degraded",
@@ -60,22 +60,31 @@
   "institutional_flow_status": "not_configured",
   "ai_classification": {
     "model_configured": true,
-    "model_calls": 3,
+    "model_calls": 5,
     "model_classified": 15,
     "rule_fallback": 15,
-    "rejected_model_responses": 0,
+    "rejected_model_responses": 2,
     "providers_used": [
       "gemini"
     ],
     "empty_reply_retries": 0,
     "models_seen": [
+      "gemini-3.5-flash",
       "gemini-flash-latest"
     ],
-    "failure_reasons": [],
+    "failure_reasons": [
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x2)"
+    ],
     "model_results": [
       {
+        "model": "gemini-3.5-flash",
+        "accepted": 10,
+        "rejected": 0,
+        "empty": 0
+      },
+      {
         "model": "gemini-flash-latest",
-        "accepted": 15,
+        "accepted": 5,
         "rejected": 0,
         "empty": 0
       }
@@ -84,9 +93,10 @@
     "no_ai_is_not_model_inference": false
   },
   "flow_windows": {
-    "items_with_signal": 60,
+    "items_with_signal": 59,
     "items_in_rotation": 61,
     "items_without_volume": [
+      "japan",
       "dollar",
       "usdinr",
       "eurusd",
@@ -140,8 +150,8 @@
     "from_listed_publishers": 400,
     "kept": 36,
     "company_stories": 16,
-    "seconds": 10.3,
-    "slowest_answer_seconds": 0.4,
+    "seconds": 8.9,
+    "slowest_answer_seconds": 0.2,
     "errors": [],
     "advisories": [],
     "feeds": {
@@ -181,7 +191,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 8
+          "usable": 7
         },
         {
           "id": "wsj_markets",
@@ -249,8 +259,8 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 101,
-      "same_headline_again": 24
+      "older_than_limit": 102,
+      "same_headline_again": 25
     },
     "top_other_sites": []
   },
@@ -259,25 +269,23 @@
     "providers_tried": [
       "gemini"
     ],
-    "rejected_answers": 1,
-    "reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-    ],
+    "rejected_answers": 0,
+    "reasons": [],
     "ai_configured": true,
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-3.5-flash"
+      "gemini-flash-latest"
     ],
     "model_results": [
       {
-        "model": "gemini-flash-latest",
-        "accepted": 15,
+        "model": "gemini-3.5-flash",
+        "accepted": 10,
         "rejected": 0,
         "empty": 0
       },
       {
-        "model": "gemini-3.5-flash",
-        "accepted": 1,
+        "model": "gemini-flash-latest",
+        "accepted": 6,
         "rejected": 0,
         "empty": 0
       }
