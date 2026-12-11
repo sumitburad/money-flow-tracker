@@ -744,7 +744,7 @@
      "month": "mixed"
     },
     "sectors": {
-     "week": "mixed",
+     "week": "outflow_led",
      "month": "mixed"
     },
     "size_style": {
@@ -794,6 +794,13 @@
   ],
   "groups": [
    {
+    "id": "sectors",
+    "name": "Equity sectors and themes",
+    "window": "week",
+    "from": "mixed",
+    "to": "outflow_led"
+   },
+   {
     "id": "real_estate",
     "name": "Real estate (REITs)",
     "window": "week",
@@ -803,32 +810,14 @@
   ],
   "week_turned_inflow": [
    {
-    "id": "niftybank",
-    "name": "Nifty Bank",
-    "from": "not_available",
-    "to": "inflow"
-   },
-   {
-    "id": "bankbees",
-    "name": "Nifty Bank ETF (BANKBEES)",
-    "from": "inflow_fading",
-    "to": "inflow"
-   },
-   {
-    "id": "niftyit",
-    "name": "Nifty IT",
-    "from": "not_available",
-    "to": "inflow"
-   },
-   {
-    "id": "niftymid",
-    "name": "Nifty Midcap 150 ETF proxy",
+    "id": "consumbees",
+    "name": "Nifty India Consumption ETF (CONSUMBEES)",
     "from": "unclear",
     "to": "inflow"
    },
    {
-    "id": "niftysmall",
-    "name": "Nifty Smallcap 250 ETF proxy",
+    "id": "pharmabees",
+    "name": "Nifty Pharma ETF (PHARMABEES)",
     "from": "unclear",
     "to": "inflow"
    },
@@ -946,12 +935,6 @@
    "sessions": 10
   },
   {
-   "id": "sectors",
-   "name": "Equity sectors and themes",
-   "verdict": "mixed",
-   "sessions": 10
-  },
-  {
    "id": "metals",
    "name": "Metals",
    "verdict": "mixed",
@@ -974,6 +957,12 @@
    "name": "Size and style",
    "verdict": "outflow_led",
    "sessions": 2
+  },
+  {
+   "id": "sectors",
+   "name": "Equity sectors and themes",
+   "verdict": "outflow_led",
+   "sessions": 1
   },
   {
    "id": "real_estate",

@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2026-12-11T13:32:37.962214+05:30",
-  "run_slot": "backup",
-  "completed_at_utc": "2026-12-11T08:03:48.364992+00:00",
+  "as_of_ist": "2026-12-11T23:32:33.602113+05:30",
+  "run_slot": "primary",
+  "completed_at_utc": "2026-12-11T18:04:50.233225+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
   "status": "degraded",
@@ -60,10 +60,10 @@
   "institutional_flow_status": "not_configured",
   "ai_classification": {
     "model_configured": true,
-    "model_calls": 5,
+    "model_calls": 4,
     "model_classified": 15,
     "rule_fallback": 15,
-    "rejected_model_responses": 2,
+    "rejected_model_responses": 1,
     "providers_used": [
       "gemini"
     ],
@@ -73,18 +73,18 @@
       "gemini-flash-latest"
     ],
     "failure_reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x2)"
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
     ],
     "model_results": [
       {
         "model": "gemini-3.5-flash",
-        "accepted": 10,
+        "accepted": 5,
         "rejected": 0,
         "empty": 0
       },
       {
         "model": "gemini-flash-latest",
-        "accepted": 5,
+        "accepted": 10,
         "rejected": 0,
         "empty": 0
       }
@@ -93,10 +93,14 @@
     "no_ai_is_not_model_inference": false
   },
   "flow_windows": {
-    "items_with_signal": 59,
+    "items_with_signal": 55,
     "items_in_rotation": 61,
     "items_without_volume": [
-      "japan",
+      "nifty50",
+      "niftybank",
+      "niftyit",
+      "nifty500",
+      "uk",
       "dollar",
       "usdinr",
       "eurusd",
@@ -149,9 +153,9 @@
     "articles_seen": 400,
     "from_listed_publishers": 400,
     "kept": 36,
-    "company_stories": 16,
-    "seconds": 8.9,
-    "slowest_answer_seconds": 0.2,
+    "company_stories": 14,
+    "seconds": 10.1,
+    "slowest_answer_seconds": 0.6,
     "errors": [],
     "advisories": [],
     "feeds": {
@@ -163,14 +167,14 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 9
+          "usable": 8
         },
         {
           "id": "cnbc_earnings",
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 5
+          "usable": 4
         },
         {
           "id": "cnbc_technology",
@@ -184,7 +188,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 12
+          "usable": 11
         },
         {
           "id": "cnbc_energy",
@@ -205,14 +209,14 @@
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 40,
-          "usable": 27
+          "usable": 29
         },
         {
           "id": "wsj_economy",
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 36,
-          "usable": 18
+          "usable": 14
         },
         {
           "id": "marketwatch_top",
@@ -259,8 +263,8 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 102,
-      "same_headline_again": 25
+      "older_than_limit": 107,
+      "same_headline_again": 23
     },
     "top_other_sites": []
   },
@@ -279,13 +283,13 @@
     "model_results": [
       {
         "model": "gemini-3.5-flash",
-        "accepted": 10,
+        "accepted": 5,
         "rejected": 0,
         "empty": 0
       },
       {
         "model": "gemini-flash-latest",
-        "accepted": 6,
+        "accepted": 11,
         "rejected": 0,
         "empty": 0
       }
