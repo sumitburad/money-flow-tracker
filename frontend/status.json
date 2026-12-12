@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2026-12-12T13:41:20.917299+05:30",
-  "run_slot": "backup",
-  "completed_at_utc": "2026-12-12T08:13:51.896109+00:00",
+  "as_of_ist": "2026-12-12T22:20:20.340012+05:30",
+  "run_slot": "primary",
+  "completed_at_utc": "2026-12-12T16:53:27.389039+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
   "status": "degraded",
@@ -60,10 +60,10 @@
   "institutional_flow_status": "not_configured",
   "ai_classification": {
     "model_configured": true,
-    "model_calls": 4,
+    "model_calls": 5,
     "model_classified": 15,
     "rule_fallback": 15,
-    "rejected_model_responses": 1,
+    "rejected_model_responses": 2,
     "providers_used": [
       "gemini"
     ],
@@ -73,18 +73,19 @@
       "gemini-3.5-flash"
     ],
     "failure_reasons": [
-      "gemini: no answer within 75 seconds"
+      "gemini: no answer within 75 seconds",
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
     ],
     "model_results": [
       {
         "model": "gemini-flash-latest",
-        "accepted": 10,
+        "accepted": 5,
         "rejected": 0,
         "empty": 0
       },
       {
         "model": "gemini-3.5-flash",
-        "accepted": 5,
+        "accepted": 10,
         "rejected": 0,
         "empty": 0
       }
@@ -149,8 +150,8 @@
     "from_listed_publishers": 400,
     "kept": 36,
     "company_stories": 14,
-    "seconds": 9.6,
-    "slowest_answer_seconds": 0.2,
+    "seconds": 10.2,
+    "slowest_answer_seconds": 0.5,
     "errors": [],
     "advisories": [],
     "feeds": {
@@ -169,7 +170,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 4
+          "usable": 3
         },
         {
           "id": "cnbc_technology",
@@ -204,14 +205,14 @@
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 40,
-          "usable": 28
+          "usable": 27
         },
         {
           "id": "wsj_economy",
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 36,
-          "usable": 13
+          "usable": 12
         },
         {
           "id": "marketwatch_top",
@@ -258,8 +259,8 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 111,
-      "same_headline_again": 22
+      "older_than_limit": 114,
+      "same_headline_again": 26
     },
     "top_other_sites": []
   },
@@ -268,23 +269,25 @@
     "providers_tried": [
       "gemini"
     ],
-    "rejected_answers": 0,
-    "reasons": [],
+    "rejected_answers": 1,
+    "reasons": [
+      "gemini: no answer within 75 seconds"
+    ],
     "ai_configured": true,
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-flash-latest"
+      "gemini-3.5-flash"
     ],
     "model_results": [
       {
         "model": "gemini-flash-latest",
-        "accepted": 11,
+        "accepted": 5,
         "rejected": 0,
         "empty": 0
       },
       {
         "model": "gemini-3.5-flash",
-        "accepted": 5,
+        "accepted": 11,
         "rejected": 0,
         "empty": 0
       }
