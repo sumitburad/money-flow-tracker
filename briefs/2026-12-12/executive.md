@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-12T12:14:48.478929+05:30
+# Global Money-Flow Brief | 2026-12-12T13:41:20.917299+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Capital flows stay mixed as investors demonstrate risk-off behavior across multiple asset classes while size and style proxies experience broad month-long selling pressure.
+Money flows show broad mixed participation while risk tone remains risk-off, with weekly departures across major style categories and diverse domestic equity sectors alongside persistent dollar inflows.
 
-Across the month and week windows, market trends remain steady but mixed overall. The risk tone is risk-off across both monthly and weekly periods. Size and style assets, metals, crypto, and real estate suffered monthly outflows, though real estate showed daily inflow leadership. Weekly inflows targeted Nifty IT ETF (ITBEES), PSU Bank ETF (PSUBNKBEES), and US short-term Treasuries, whereas US financials and Euro area equities proxy saw money leaving. US dollar (ETF proxy) attracted monthly inflows while metals faced consistent selling.
+Across day, week, and month periods, overall participation remains mixed, with risk tone standing firmly risk-off across both the month and the week. Size and style saw outflow-led activity over the week and month, with selling pressure in US small-cap stocks and US growth stocks, though the group trend is improving. Real estate shows improving daily inflow, while metals and crypto reflect monthly outflows. US dollar ETF proxy logged steady weekly and monthly inflows, while US high-yield credit faced weekly outflows.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: risk-off over the last month and risk-off over the last week.
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: risk-off over the last month and r
 - US personal income and spending (PCE inflation): 2026-12-23 (in 11 days). Date from FRED's release calendar.
 - US economic growth (GDP): 2026-12-23 (in 11 days). Date from FRED's release calendar.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-12T12:14:48.478929+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-12T13:41:20.917299+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
