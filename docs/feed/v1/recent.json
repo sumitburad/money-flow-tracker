@@ -733,7 +733,7 @@
   },
   {
    "session": "2026-12-11",
-   "run_day": "2026-12-11",
+   "run_day": "2026-12-12",
    "tone": {
     "month": "risk_off",
     "week": "risk_off"
@@ -744,12 +744,12 @@
      "month": "mixed"
     },
     "sectors": {
-     "week": "outflow_led",
+     "week": "mixed",
      "month": "mixed"
     },
     "size_style": {
      "week": "outflow_led",
-     "month": "mixed"
+     "month": "outflow_led"
     },
     "bonds": {
      "week": "mixed",
@@ -772,7 +772,7 @@
      "month": "outflow_led"
     },
     "real_estate": {
-     "week": "outflow_led",
+     "week": "mixed",
      "month": "outflow_led"
     }
    }
@@ -794,25 +794,30 @@
   ],
   "groups": [
    {
-    "id": "sectors",
-    "name": "Equity sectors and themes",
-    "window": "week",
-    "from": "mixed",
-    "to": "outflow_led"
-   },
-   {
-    "id": "real_estate",
-    "name": "Real estate (REITs)",
-    "window": "week",
+    "id": "size_style",
+    "name": "Size and style",
+    "window": "month",
     "from": "mixed",
     "to": "outflow_led"
    }
   ],
   "week_turned_inflow": [
    {
+    "id": "china",
+    "name": "China equities proxy",
+    "from": "outflow_fading",
+    "to": "inflow"
+   },
+   {
     "id": "consumbees",
     "name": "Nifty India Consumption ETF (CONSUMBEES)",
     "from": "unclear",
+    "to": "inflow"
+   },
+   {
+    "id": "niftyit",
+    "name": "Nifty IT",
+    "from": "not_available",
     "to": "inflow"
    },
    {
@@ -848,12 +853,6 @@
     "to": "outflow"
    },
    {
-    "id": "em",
-    "name": "Emerging markets",
-    "from": "outflow_fading",
-    "to": "outflow"
-   },
-   {
     "id": "euro_etf",
     "name": "Euro (ETF proxy)",
     "from": "inflow",
@@ -866,26 +865,14 @@
     "to": "outflow"
    },
    {
-    "id": "global_reit",
-    "name": "Global ex-US real estate (REITs)",
-    "from": "unclear",
-    "to": "outflow"
-   },
-   {
-    "id": "gold_etf",
-    "name": "Gold (ETF proxy)",
-    "from": "inflow",
-    "to": "outflow"
-   },
-   {
-    "id": "semis",
-    "name": "Semiconductors",
+    "id": "us_consumer",
+    "name": "US consumer discretionary",
     "from": "outflow_fading",
     "to": "outflow"
    },
    {
-    "id": "us_consumer",
-    "name": "US consumer discretionary",
+    "id": "us_energy",
+    "name": "US energy",
     "from": "outflow_fading",
     "to": "outflow"
    },
@@ -912,12 +899,6 @@
     "name": "US small-cap stocks",
     "from": "unclear",
     "to": "outflow"
-   },
-   {
-    "id": "us_technology",
-    "name": "US technology",
-    "from": "outflow_fading",
-    "to": "outflow"
    }
   ]
  },
@@ -935,8 +916,20 @@
    "sessions": 10
   },
   {
+   "id": "sectors",
+   "name": "Equity sectors and themes",
+   "verdict": "mixed",
+   "sessions": 10
+  },
+  {
    "id": "metals",
    "name": "Metals",
+   "verdict": "mixed",
+   "sessions": 10
+  },
+  {
+   "id": "real_estate",
+   "name": "Real estate (REITs)",
    "verdict": "mixed",
    "sessions": 10
   },
@@ -957,18 +950,6 @@
    "name": "Size and style",
    "verdict": "outflow_led",
    "sessions": 2
-  },
-  {
-   "id": "sectors",
-   "name": "Equity sectors and themes",
-   "verdict": "outflow_led",
-   "sessions": 1
-  },
-  {
-   "id": "real_estate",
-   "name": "Real estate (REITs)",
-   "verdict": "outflow_led",
-   "sessions": 1
   }
  ],
  "persistent": {
