@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-12T22:20:20.340012+05:30
+# Global Money-Flow Brief | 2026-12-13T01:30:24.692379+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Capital flows reflect a risk-off posture as size and style factors face outflows alongside broader strength in the greenback and select Indian sector funds.
+Money flows show persistent defensiveness as size and style face outflows across periods, while commodities and real estate demonstrate improving trends despite broad risk-off tone.
 
-The overall market risk tone remains risk-off across both the monthly and weekly windows, with weekly risk signals holding steady. Country markets display mixed short-term activity, though China equities proxy drew inflows over the week while Euro area equities proxy suffered outflows. Equity sectors and themes show selective demand in Nifty IT ETF (ITBEES) and US communications, whereas US financials and US banks experienced weekly outflows. US small-cap stocks and US growth stocks face persistent outflows across weekly and monthly horizons.
+Across day, week, and month windows, broader flows remain mixed, while the risk tone is firmly risk-off. Size and style suffered sustained outflows across the day, week, and month, led by US small-cap stocks and US growth stocks. Conversely, metals, crypto, and real estate reflect improving flow trends from monthly outflow-led positions. Over the week, flows entered China equities proxy, US short-term Treasuries, and select Indian sector funds, while exiting Euro area equities proxy, US high-yield credit proxy, and multiple domestic cyclical sectors.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: risk-off over the last month and risk-off over the last week.
@@ -33,9 +33,9 @@ Risk tone, from a checklist of market groups: risk-off over the last month and r
 - **Treasurer:** Separate liquidity changes from asset-specific flows; review stale-series alerts.
 
 ## Watch next
-- US producer prices (PPI): 2026-12-15 (in 3 days). Date from FRED's release calendar.
-- US retail sales: 2026-12-16 (in 4 days). Date from FRED's release calendar.
-- US personal income and spending (PCE inflation): 2026-12-23 (in 11 days). Date from FRED's release calendar.
-- US economic growth (GDP): 2026-12-23 (in 11 days). Date from FRED's release calendar.
+- US producer prices (PPI): 2026-12-15 (in 2 days). Date from FRED's release calendar.
+- US retail sales: 2026-12-16 (in 3 days). Date from FRED's release calendar.
+- US personal income and spending (PCE inflation): 2026-12-23 (in 10 days). Date from FRED's release calendar.
+- US economic growth (GDP): 2026-12-23 (in 10 days). Date from FRED's release calendar.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-12T22:20:20.340012+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-13T01:30:24.692379+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
