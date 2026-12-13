@@ -1,6 +1,6 @@
 {
  "schema": "recent-1",
- "latest_session": "2026-12-11",
+ "latest_session": "2026-12-12",
  "notice": "Built from the dashboard's own dated daily snapshots. Words and counts only. It describes what already happened and is not a signal to buy or sell.",
  "buckets": [
   {
@@ -733,6 +733,52 @@
   },
   {
    "session": "2026-12-11",
+   "run_day": "2026-12-12",
+   "tone": {
+    "month": "risk_off",
+    "week": "risk_off"
+   },
+   "buckets": {
+    "markets": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "sectors": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "size_style": {
+     "week": "outflow_led",
+     "month": "outflow_led"
+    },
+    "bonds": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "currencies": {
+     "week": "not_applicable",
+     "month": "not_applicable"
+    },
+    "metals": {
+     "week": "mixed",
+     "month": "outflow_led"
+    },
+    "energy": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "crypto": {
+     "week": "mixed",
+     "month": "outflow_led"
+    },
+    "real_estate": {
+     "week": "mixed",
+     "month": "outflow_led"
+    }
+   }
+  },
+  {
+   "session": "2026-12-12",
    "run_day": "2026-12-13",
    "tone": {
     "month": "risk_off",
@@ -779,137 +825,21 @@
   }
  ],
  "changes": {
-  "since": "2026-12-10",
-  "tone": [
-   {
-    "window": "month",
-    "from": "mixed",
-    "to": "risk_off"
-   },
-   {
-    "window": "week",
-    "from": "mixed",
-    "to": "risk_off"
-   }
-  ],
-  "groups": [
-   {
-    "id": "size_style",
-    "name": "Size and style",
-    "window": "month",
-    "from": "mixed",
-    "to": "outflow_led"
-   }
-  ],
-  "week_turned_inflow": [
-   {
-    "id": "china",
-    "name": "China equities proxy",
-    "from": "outflow_fading",
-    "to": "inflow"
-   },
-   {
-    "id": "consumbees",
-    "name": "Nifty India Consumption ETF (CONSUMBEES)",
-    "from": "unclear",
-    "to": "inflow"
-   },
-   {
-    "id": "niftyit",
-    "name": "Nifty IT",
-    "from": "not_available",
-    "to": "inflow"
-   },
-   {
-    "id": "pharmabees",
-    "name": "Nifty Pharma ETF (PHARMABEES)",
-    "from": "unclear",
-    "to": "inflow"
-   },
-   {
-    "id": "us_communications",
-    "name": "US communications",
-    "from": "unclear",
-    "to": "inflow"
-   },
-   {
-    "id": "dollar_etf",
-    "name": "US dollar (ETF proxy)",
-    "from": "unclear",
-    "to": "inflow"
-   },
-   {
-    "id": "us_short_treasury",
-    "name": "US short-term Treasuries",
-    "from": "inflow_fading",
-    "to": "inflow"
-   }
-  ],
+  "since": "2026-12-11",
+  "tone": [],
+  "groups": [],
+  "week_turned_inflow": [],
   "week_turned_outflow": [
-   {
-    "id": "pound_etf",
-    "name": "British pound (ETF proxy)",
-    "from": "inflow",
-    "to": "outflow"
-   },
    {
     "id": "copper",
     "name": "Copper",
-    "from": "unclear",
-    "to": "outflow"
-   },
-   {
-    "id": "euro_etf",
-    "name": "Euro (ETF proxy)",
-    "from": "inflow",
-    "to": "outflow"
-   },
-   {
-    "id": "europe",
-    "name": "Euro area equities proxy",
-    "from": "unclear",
+    "from": "outflow_fading",
     "to": "outflow"
    },
    {
     "id": "silver",
     "name": "Silver",
-    "from": "inflow_fading",
-    "to": "outflow"
-   },
-   {
-    "id": "us_consumer",
-    "name": "US consumer discretionary",
     "from": "outflow_fading",
-    "to": "outflow"
-   },
-   {
-    "id": "us_energy",
-    "name": "US energy",
-    "from": "outflow_fading",
-    "to": "outflow"
-   },
-   {
-    "id": "us_highyield",
-    "name": "US high-yield credit proxy",
-    "from": "unclear",
-    "to": "outflow"
-   },
-   {
-    "id": "us_industrials",
-    "name": "US industrials",
-    "from": "unclear",
-    "to": "outflow"
-   },
-   {
-    "id": "us_materials",
-    "name": "US materials",
-    "from": "unclear",
-    "to": "outflow"
-   },
-   {
-    "id": "russell2000",
-    "name": "US small-cap stocks",
-    "from": "unclear",
     "to": "outflow"
    }
   ]
@@ -919,49 +849,49 @@
    "id": "energy",
    "name": "Energy commodities",
    "verdict": "mixed",
-   "sessions": 16
+   "sessions": 17
   },
   {
    "id": "bonds",
    "name": "Bonds and credit",
    "verdict": "mixed",
-   "sessions": 10
+   "sessions": 11
   },
   {
    "id": "sectors",
    "name": "Equity sectors and themes",
    "verdict": "mixed",
-   "sessions": 10
+   "sessions": 11
   },
   {
    "id": "metals",
    "name": "Metals",
    "verdict": "mixed",
-   "sessions": 10
+   "sessions": 11
   },
   {
    "id": "real_estate",
    "name": "Real estate (REITs)",
    "verdict": "mixed",
-   "sessions": 10
+   "sessions": 11
   },
   {
    "id": "markets",
    "name": "Country and regional markets",
    "verdict": "mixed",
-   "sessions": 9
+   "sessions": 10
   },
   {
    "id": "crypto",
    "name": "Crypto",
    "verdict": "mixed",
-   "sessions": 2
+   "sessions": 3
   },
   {
    "id": "size_style",
    "name": "Size and style",
    "verdict": "outflow_led",
-   "sessions": 2
+   "sessions": 3
   }
  ],
  "persistent": {
@@ -971,11 +901,11 @@
    {
     "id": "naturalgas",
     "name": "Natural gas",
-    "sessions": 7
+    "sessions": 8
    },
    {
-    "id": "uk",
-    "name": "UK equities",
+    "id": "dollar_etf",
+    "name": "US dollar (ETF proxy)",
     "sessions": 6
    }
   ],
@@ -983,12 +913,12 @@
    {
     "id": "brent",
     "name": "Brent crude",
-    "sessions": 7
+    "sessions": 8
    },
    {
     "id": "us_banks",
     "name": "US banks",
-    "sessions": 7
+    "sessions": 8
    }
   ]
  }
