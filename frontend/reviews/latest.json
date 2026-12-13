@@ -1,119 +1,25 @@
 {
   "schema_version": "1.0",
-  "run_day": "2026-12-06",
-  "coverage_start": "2026-11-30",
-  "coverage_end": "2026-12-06",
-  "label_days_found": 7,
-  "health_days_found": 7,
-  "last_label_day": "2026-12-06",
+  "run_day": "2026-12-14",
+  "coverage_start": "2026-12-08",
+  "coverage_end": "2026-12-14",
+  "label_days_found": 6,
+  "health_days_found": 6,
+  "last_label_day": "2026-12-13",
   "latest_label_counts": {
     "Bullish": 0,
-    "Neutral/Mixed": 66,
-    "Bearish": 7
+    "Neutral/Mixed": 56,
+    "Bearish": 17
   },
   "unstable_label_ids": {
-    "hongkong": {
+    "us_consumer": {
       "state": "unstable",
       "message": "More than two label transitions across five observations; review as Neutral/Mixed before use"
     }
   },
   "health": [
     {
-      "date": "2026-11-30",
-      "status": "degraded",
-      "current": 73,
-      "total": 73,
-      "missing": [],
-      "errors": [
-        {
-          "source": "macro_stale:DGS2",
-          "error": "Last observation 2026-11-25; permitted 2 weekday sessions (exchange holidays require review)"
-        },
-        {
-          "source": "macro_stale:DGS10",
-          "error": "Last observation 2026-11-25; permitted 2 weekday sessions (exchange holidays require review)"
-        },
-        {
-          "source": "institutional_flows",
-          "error": "Authorized NSE broker feed or final NSDL access unavailable"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "status": "degraded",
-      "current": 73,
-      "total": 73,
-      "missing": [],
-      "errors": [
-        {
-          "source": "institutional_flows",
-          "error": "Authorized NSE broker feed or final NSDL access unavailable"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "status": "degraded",
-      "current": 73,
-      "total": 73,
-      "missing": [],
-      "errors": [
-        {
-          "source": "us_treasury_par_curve",
-          "error": "HTTPError: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rate"
-        },
-        {
-          "source": "institutional_flows",
-          "error": "Authorized NSE broker feed or final NSDL access unavailable"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "status": "degraded",
-      "current": 73,
-      "total": 73,
-      "missing": [],
-      "errors": [
-        {
-          "source": "us_treasury_par_curve",
-          "error": "HTTPError: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rate"
-        },
-        {
-          "source": "institutional_flows",
-          "error": "Authorized NSE broker feed or final NSDL access unavailable"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "status": "degraded",
-      "current": 73,
-      "total": 73,
-      "missing": [],
-      "errors": [
-        {
-          "source": "institutional_flows",
-          "error": "Authorized NSE broker feed or final NSDL access unavailable"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "status": "degraded",
-      "current": 73,
-      "total": 73,
-      "missing": [],
-      "errors": [
-        {
-          "source": "institutional_flows",
-          "error": "Authorized NSE broker feed or final NSDL access unavailable"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-06",
+      "date": "2026-12-08",
       "status": "degraded",
       "current": 73,
       "total": 73,
@@ -128,11 +34,104 @@
           "error": "Authorized NSE broker feed or final NSDL access unavailable"
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "status": "degraded",
+      "current": 73,
+      "total": 73,
+      "missing": [],
+      "errors": [
+        {
+          "source": "institutional_flows",
+          "error": "Authorized NSE broker feed or final NSDL access unavailable"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "status": "degraded",
+      "current": 73,
+      "total": 73,
+      "missing": [],
+      "errors": [
+        {
+          "source": "institutional_flows",
+          "error": "Authorized NSE broker feed or final NSDL access unavailable"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "status": "degraded",
+      "current": 73,
+      "total": 73,
+      "missing": [],
+      "errors": [
+        {
+          "source": "institutional_flows",
+          "error": "Authorized NSE broker feed or final NSDL access unavailable"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "status": "degraded",
+      "current": 73,
+      "total": 73,
+      "missing": [],
+      "errors": [
+        {
+          "source": "institutional_flows",
+          "error": "Authorized NSE broker feed or final NSDL access unavailable"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "status": "degraded",
+      "current": 73,
+      "total": 73,
+      "missing": [],
+      "errors": [
+        {
+          "source": "institutional_flows",
+          "error": "Authorized NSE broker feed or final NSDL access unavailable"
+        }
+      ]
     }
   ],
   "warnings": [],
   "research_only": true,
   "sample_news_for_human_review": [
+    {
+      "headline_id": "b9b90917810b54ff",
+      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "52088ca838bc258b",
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "ea5fb0c1a4f5f3b5",
+      "title": "Federal Reserve issues FOMC statement",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "80998e9245750b6a",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
     {
       "headline_id": "2c305426071c0833",
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
@@ -207,35 +206,28 @@
       "headline_id": "697d000e72a48d8d",
       "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
       "source": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "b70c3866545b8828",
+      "title": "Frank Elderson: Interview with Milano Finanza",
+      "source": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
       "classifier": "deterministic_rules_NOT_AI",
       "human_review_status": "pending"
     },
     {
-      "headline_id": "8780e9f08f2f30f4",
-      "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+      "headline_id": "7c94aab51462d945",
+      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+      "source": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
       "classifier": "deterministic_rules_NOT_AI",
       "human_review_status": "pending"
     },
     {
-      "headline_id": "f6a5d6fe91ea2450",
-      "title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
-      "source": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
-      "classifier": "validated_model_json",
-      "human_review_status": "pending"
-    },
-    {
-      "headline_id": "83a40e1376ed5923",
-      "title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
-      "source": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
-      "classifier": "validated_model_json",
-      "human_review_status": "pending"
-    },
-    {
-      "headline_id": "451bf10485d71230",
-      "title": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
-      "source": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
-      "classifier": "validated_model_json",
+      "headline_id": "980b7fd1d97631fc",
+      "title": "Philip R. Lane: Interview with Le Monde",
+      "source": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+      "classifier": "deterministic_rules_NOT_AI",
       "human_review_status": "pending"
     },
     {
@@ -249,27 +241,6 @@
       "headline_id": "3371a38dfc9d9293",
       "title": "Boris Vuj\u010di\u0107: The AI opportunity for the euro area and the ECB",
       "source": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-      "classifier": "deterministic_rules_NOT_AI",
-      "human_review_status": "pending"
-    },
-    {
-      "headline_id": "04d77f787450ffd0",
-      "title": "Boris Vuj\u010di\u0107: Effective macroprudential policy in an uncertain world",
-      "source": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
-      "classifier": "deterministic_rules_NOT_AI",
-      "human_review_status": "pending"
-    },
-    {
-      "headline_id": "f9467df0f3c8620c",
-      "title": "Philip R. Lane: Interview with Die Zeit",
-      "source": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
-      "classifier": "deterministic_rules_NOT_AI",
-      "human_review_status": "pending"
-    },
-    {
-      "headline_id": "d3f6da51c7e7a7cf",
-      "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
-      "source": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
       "classifier": "deterministic_rules_NOT_AI",
       "human_review_status": "pending"
     }

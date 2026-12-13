@@ -1,0 +1,250 @@
+{
+  "schema_version": "1.0",
+  "run_day": "2026-12-14",
+  "coverage_start": "2026-12-08",
+  "coverage_end": "2026-12-14",
+  "label_days_found": 6,
+  "health_days_found": 6,
+  "last_label_day": "2026-12-13",
+  "latest_label_counts": {
+    "Bullish": 0,
+    "Neutral/Mixed": 56,
+    "Bearish": 17
+  },
+  "unstable_label_ids": {
+    "us_consumer": {
+      "state": "unstable",
+      "message": "More than two label transitions across five observations; review as Neutral/Mixed before use"
+    }
+  },
+  "health": [
+    {
+      "date": "2026-12-08",
+      "status": "degraded",
+      "current": 73,
+      "total": 73,
+      "missing": [],
+      "errors": [
+        {
+          "source": "macro_stale:DEXINUS",
+          "error": "Last observation 2026-11-23; permitted 12 calendar days"
+        },
+        {
+          "source": "institutional_flows",
+          "error": "Authorized NSE broker feed or final NSDL access unavailable"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "status": "degraded",
+      "current": 73,
+      "total": 73,
+      "missing": [],
+      "errors": [
+        {
+          "source": "institutional_flows",
+          "error": "Authorized NSE broker feed or final NSDL access unavailable"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "status": "degraded",
+      "current": 73,
+      "total": 73,
+      "missing": [],
+      "errors": [
+        {
+          "source": "institutional_flows",
+          "error": "Authorized NSE broker feed or final NSDL access unavailable"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "status": "degraded",
+      "current": 73,
+      "total": 73,
+      "missing": [],
+      "errors": [
+        {
+          "source": "institutional_flows",
+          "error": "Authorized NSE broker feed or final NSDL access unavailable"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "status": "degraded",
+      "current": 73,
+      "total": 73,
+      "missing": [],
+      "errors": [
+        {
+          "source": "institutional_flows",
+          "error": "Authorized NSE broker feed or final NSDL access unavailable"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "status": "degraded",
+      "current": 73,
+      "total": 73,
+      "missing": [],
+      "errors": [
+        {
+          "source": "institutional_flows",
+          "error": "Authorized NSE broker feed or final NSDL access unavailable"
+        }
+      ]
+    }
+  ],
+  "warnings": [],
+  "research_only": true,
+  "sample_news_for_human_review": [
+    {
+      "headline_id": "b9b90917810b54ff",
+      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "52088ca838bc258b",
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "ea5fb0c1a4f5f3b5",
+      "title": "Federal Reserve issues FOMC statement",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "80998e9245750b6a",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "2c305426071c0833",
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "ebe7668cd9517814",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "60acfb163cb6d8f2",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "66c5879ed47432f1",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "f5859676338445cf",
+      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "2ac9b0f860cb1108",
+      "title": "Federal Reserve announces College Fed Challenge winners",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "82acfac704767e41",
+      "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "dd74b69dec10c4fd",
+      "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "a34973bc4d957dc2",
+      "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "bbea3780f69cefa3",
+      "title": "Agencies extend comment period for proposed third-party risk management guidance",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "697d000e72a48d8d",
+      "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "b70c3866545b8828",
+      "title": "Frank Elderson: Interview with Milano Finanza",
+      "source": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+      "classifier": "deterministic_rules_NOT_AI",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "7c94aab51462d945",
+      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+      "source": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+      "classifier": "deterministic_rules_NOT_AI",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "980b7fd1d97631fc",
+      "title": "Philip R. Lane: Interview with Le Monde",
+      "source": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+      "classifier": "deterministic_rules_NOT_AI",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "42f7f096e2c5e60a",
+      "title": "Philip R. Lane: The next decade of the EU\u2019s economic governance framework: the role of independent fiscal institutions (IFIs)",
+      "source": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+      "classifier": "deterministic_rules_NOT_AI",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "3371a38dfc9d9293",
+      "title": "Boris Vuj\u010di\u0107: The AI opportunity for the euro area and the ECB",
+      "source": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "classifier": "deterministic_rules_NOT_AI",
+      "human_review_status": "pending"
+    }
+  ],
+  "news_review_completed": false,
+  "no_predictive_claim": true
+}
