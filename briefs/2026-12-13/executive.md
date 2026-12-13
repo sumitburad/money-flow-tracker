@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-13T01:30:24.692379+05:30
+# Global Money-Flow Brief | 2026-12-13T10:52:05.636997+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Money flows show persistent defensiveness as size and style face outflows across periods, while commodities and real estate demonstrate improving trends despite broad risk-off tone.
+Risk-off sentiment dominates money flows as size and style face steady outflows, while commodities remain mixed and sovereign yields move lower.
 
-Across day, week, and month windows, broader flows remain mixed, while the risk tone is firmly risk-off. Size and style suffered sustained outflows across the day, week, and month, led by US small-cap stocks and US growth stocks. Conversely, metals, crypto, and real estate reflect improving flow trends from monthly outflow-led positions. Over the week, flows entered China equities proxy, US short-term Treasuries, and select Indian sector funds, while exiting Euro area equities proxy, US high-yield credit proxy, and multiple domestic cyclical sectors.
+The risk tone across both the month and the week is risk-off. Size and style experienced steady net outflows across daily, weekly, and monthly periods, with money moving out of US small-cap stocks, US growth stocks, and US value stocks. In contrast, real estate improved to lead day inflows. The weekly picture shows selective inflows into China equities proxy, US short-term Treasuries, and US dollar (ETF proxy), while money left Euro area equities proxy, US high-yield credit proxy, Brent crude, Silver, and Copper.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: risk-off over the last month and risk-off over the last week.
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: risk-off over the last month and r
 - US personal income and spending (PCE inflation): 2026-12-23 (in 10 days). Date from FRED's release calendar.
 - US economic growth (GDP): 2026-12-23 (in 10 days). Date from FRED's release calendar.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-13T01:30:24.692379+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-13T10:52:05.636997+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
