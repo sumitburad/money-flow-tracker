@@ -1,22 +1,22 @@
-# Global Money-Flow Brief | 2026-12-14T00:57:18.194560+05:30
+# Global Money-Flow Brief | 2026-12-14T10:04:19.348503+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Money flows show persistent pressure in equities and size styles alongside defensive dollar demand, while broader asset classes display mixed patterns despite isolated pockets of interest.
+Money flows show mixed broad patterns, with monthly outflows across size and style categories, metals, and crypto, while real estate and metals show improving short-term trends alongside retreating Treasury yields.
 
-The overall risk tone is risk-off across both the month and week windows. Size and style remains outflow-led across all horizons, with selling observed in US small-cap stocks and US growth stocks. Real estate (REITs) and metals show improving trends, though metals faced monthly outflows across Gold, Silver, and Copper. Weekly inflows favored the US dollar (ETF proxy) and defensive Indian sectoral proxies like PSU Bank ETF (PSUBNKBEES), whereas US financials, US banks, and Euro area equities proxy saw participation weaken.
+The monthly risk tone is risk-off while the weekly risk tone is mixed, reflecting an improving shift. Size and style remains outflow-led across day, week, and month windows, with persistent departures from US small-cap stocks and US growth stocks. Metals, crypto, and real estate are improving after monthly outflow-led conditions, with real estate leading day inflows. Weekly money movement favored China equities proxy, natural gas, US communications, and select Indian sector funds, while US financials, US banks, and US high-yield credit recorded weekly outflows.
 
 ## Risk tone
-Risk tone, from a checklist of market groups: risk-off over the last month and risk-off over the last week.
+Risk tone, from a checklist of market groups: risk-off over the last month and mixed over the last week (the short-term picture is improving).
 
 ## Where money is flowing
 **Data — supportive evidence:**
 - No qualifying directional signal; data may be incomplete.
 **Data — opposing evidence:**
 - China equities proxy: Bearish (Steady); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FXI/history/)
-- Hong Kong equities: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/%5EHSI/history/)
 - Emerging markets: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/EEM/history/)
+- US small-cap stocks: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/IWM/history/)
 
 ## What is driving it
 - Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank — unconfirmed; [source](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm)
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: risk-off over the last month and r
 - US personal income and spending (PCE inflation): 2026-12-23 (in 9 days). Date from FRED's release calendar.
 - US economic growth (GDP): 2026-12-23 (in 9 days). Date from FRED's release calendar.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-14T00:57:18.194560+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-14T10:04:19.348503+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
