@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-14T11:52:37.763605+05:30
+# Global Money-Flow Brief | 2026-12-14T22:46:08.944463+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Risk-off sentiment persists across monthly and weekly horizons as outflows dominate US size and style segments, while sovereign bond yields move lower alongside contractions in major central bank balance sheets.
+Mixed flows persist across horizons; risk-off tone holds; real estate draws day inflows while sectors, small caps, metals, crypto see monthly outflows
 
-The prevailing risk tone is risk-off across both the week and month. Size and style remains outflow-led over all measured windows, with US small-cap stocks, US growth stocks, and US value stocks shedding participation over the week. Broad regional markets show steady trends, though Euro area equities proxy saw weekly outflows while China equities proxy registered inflows. Equity sectors display mixed activity: Indian thematic funds and US communications saw weekly inflows, whereas US financials, US banks, and US industrials experienced outflows. Metals, crypto, and real estate show improving trends.
+Day shows real estate attracting participation. Week reflects outflows from equity sectors and themes plus size and style, while China equities see inflows and euro area equities see outflows. Month shows persistent outflows from size and style, metals, crypto and global real estate, with Nasdaq one hundred, Taiwan and emerging markets also pressured. US dollar gains across week and month against euro and pound. Natural gas draws inflows weekly and monthly. Risk tone remains risk-off for both month and week with no shift.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: risk-off over the last month and risk-off over the last week.
@@ -15,8 +15,8 @@ Risk tone, from a checklist of market groups: risk-off over the last month and r
 - No qualifying directional signal; data may be incomplete.
 **Data — opposing evidence:**
 - China equities proxy: Bearish (Steady); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FXI/history/)
-- Emerging markets: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/EEM/history/)
-- US small-cap stocks: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/IWM/history/)
+- Hong Kong equities: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/%5EHSI/history/)
+- Euro area equities proxy: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FEZ/history/)
 
 ## What is driving it
 - Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank — unconfirmed; [source](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm)
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: risk-off over the last month and r
 - US personal income and spending (PCE inflation): 2026-12-23 (in 9 days). Date from FRED's release calendar.
 - US economic growth (GDP): 2026-12-23 (in 9 days). Date from FRED's release calendar.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-14T11:52:37.763605+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-14T22:46:08.944463+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._

@@ -1,6 +1,6 @@
 {
  "schema": "recent-1",
- "latest_session": "2026-12-12",
+ "latest_session": "2026-12-14",
  "notice": "Built from the dashboard's own dated daily snapshots. Words and counts only. It describes what already happened and is not a signal to buy or sell.",
  "buckets": [
   {
@@ -779,7 +779,7 @@
   },
   {
    "session": "2026-12-12",
-   "run_day": "2026-12-14",
+   "run_day": "2026-12-13",
    "tone": {
     "month": "risk_off",
     "week": "risk_off"
@@ -822,63 +822,124 @@
      "month": "outflow_led"
     }
    }
+  },
+  {
+   "session": "2026-12-14",
+   "run_day": "2026-12-14",
+   "tone": {
+    "month": "risk_off",
+    "week": "risk_off"
+   },
+   "buckets": {
+    "markets": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "sectors": {
+     "week": "outflow_led",
+     "month": "mixed"
+    },
+    "size_style": {
+     "week": "outflow_led",
+     "month": "outflow_led"
+    },
+    "bonds": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "currencies": {
+     "week": "not_applicable",
+     "month": "not_applicable"
+    },
+    "metals": {
+     "week": "mixed",
+     "month": "outflow_led"
+    },
+    "energy": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "crypto": {
+     "week": "mixed",
+     "month": "outflow_led"
+    },
+    "real_estate": {
+     "week": "mixed",
+     "month": "outflow_led"
+    }
+   }
   }
  ],
  "changes": {
-  "since": "2026-12-11",
+  "since": "2026-12-12",
   "tone": [],
-  "groups": [],
+  "groups": [
+   {
+    "id": "sectors",
+    "name": "Equity sectors and themes",
+    "window": "week",
+    "from": "mixed",
+    "to": "outflow_led"
+   }
+  ],
   "week_turned_inflow": [],
-  "week_turned_outflow": []
+  "week_turned_outflow": [
+   {
+    "id": "psubnkbees",
+    "name": "PSU Bank ETF (PSUBNKBEES)",
+    "from": "inflow",
+    "to": "outflow"
+   }
+  ]
  },
  "streaks": [
   {
    "id": "energy",
    "name": "Energy commodities",
    "verdict": "mixed",
-   "sessions": 17
+   "sessions": 18
   },
   {
    "id": "bonds",
    "name": "Bonds and credit",
    "verdict": "mixed",
-   "sessions": 11
-  },
-  {
-   "id": "sectors",
-   "name": "Equity sectors and themes",
-   "verdict": "mixed",
-   "sessions": 11
+   "sessions": 12
   },
   {
    "id": "metals",
    "name": "Metals",
    "verdict": "mixed",
-   "sessions": 11
+   "sessions": 12
   },
   {
    "id": "real_estate",
    "name": "Real estate (REITs)",
    "verdict": "mixed",
-   "sessions": 11
+   "sessions": 12
   },
   {
    "id": "markets",
    "name": "Country and regional markets",
    "verdict": "mixed",
-   "sessions": 10
+   "sessions": 11
   },
   {
    "id": "crypto",
    "name": "Crypto",
    "verdict": "mixed",
-   "sessions": 3
+   "sessions": 4
   },
   {
    "id": "size_style",
    "name": "Size and style",
    "verdict": "outflow_led",
-   "sessions": 3
+   "sessions": 4
+  },
+  {
+   "id": "sectors",
+   "name": "Equity sectors and themes",
+   "verdict": "outflow_led",
+   "sessions": 1
   }
  ],
  "persistent": {
@@ -888,24 +949,24 @@
    {
     "id": "naturalgas",
     "name": "Natural gas",
-    "sessions": 8
+    "sessions": 9
    },
    {
     "id": "dollar_etf",
     "name": "US dollar (ETF proxy)",
-    "sessions": 6
+    "sessions": 7
    }
   ],
   "outflow": [
    {
     "id": "brent",
     "name": "Brent crude",
-    "sessions": 8
+    "sessions": 9
    },
    {
     "id": "us_banks",
     "name": "US banks",
-    "sessions": 8
+    "sessions": 9
    }
   ]
  }
