@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2026-12-14T10:04:19.348503+05:30",
-  "run_slot": "primary",
-  "completed_at_utc": "2026-12-14T04:35:22.972677+00:00",
+  "as_of_ist": "2026-12-14T11:52:37.763605+05:30",
+  "run_slot": "backup",
+  "completed_at_utc": "2026-12-14T06:25:24.496785+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
   "status": "degraded",
@@ -60,31 +60,22 @@
   "institutional_flow_status": "not_configured",
   "ai_classification": {
     "model_configured": true,
-    "model_calls": 4,
+    "model_calls": 3,
     "model_classified": 15,
     "rule_fallback": 15,
-    "rejected_model_responses": 1,
+    "rejected_model_responses": 0,
     "providers_used": [
       "gemini"
     ],
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-flash-latest",
-      "gemini-3.5-flash"
+      "gemini-flash-latest"
     ],
-    "failure_reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-    ],
+    "failure_reasons": [],
     "model_results": [
       {
         "model": "gemini-flash-latest",
-        "accepted": 10,
-        "rejected": 0,
-        "empty": 0
-      },
-      {
-        "model": "gemini-3.5-flash",
-        "accepted": 5,
+        "accepted": 15,
         "rejected": 0,
         "empty": 0
       }
@@ -108,7 +99,7 @@
   "regime": {
     "status": "ok",
     "label": "risk_off",
-    "short_term_label": "mixed",
+    "short_term_label": "risk_off",
     "checks_with_data": {
       "week": 8,
       "month": 8
@@ -149,7 +140,7 @@
     "from_listed_publishers": 400,
     "kept": 36,
     "company_stories": 14,
-    "seconds": 9.3,
+    "seconds": 9.2,
     "slowest_answer_seconds": 0.2,
     "errors": [],
     "advisories": [],
@@ -176,7 +167,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 15
+          "usable": 14
         },
         {
           "id": "cnbc_economy",
@@ -196,7 +187,7 @@
           "id": "wsj_markets",
           "publisher": "The Wall Street Journal",
           "status": "ok",
-          "items": 61,
+          "items": 60,
           "usable": 30
         },
         {
@@ -232,7 +223,7 @@
           "publisher": "The Economic Times",
           "status": "ok",
           "items": 50,
-          "usable": 28
+          "usable": 29
         },
         {
           "id": "businessline",
@@ -278,13 +269,7 @@
     "model_results": [
       {
         "model": "gemini-flash-latest",
-        "accepted": 11,
-        "rejected": 0,
-        "empty": 0
-      },
-      {
-        "model": "gemini-3.5-flash",
-        "accepted": 5,
+        "accepted": 16,
         "rejected": 0,
         "empty": 0
       }
