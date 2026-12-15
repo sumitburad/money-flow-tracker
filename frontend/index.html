@@ -226,20 +226,21 @@ abbr[title]{text-decoration:underline dotted #8aa0b2;text-underline-offset:3px;c
 </header>
 <main>
   <div id="freshness" class="fresh" role="status" aria-live="polite">Checking when the data was last refreshed…</div>
-  <div id="regime" class="regime" role="region" aria-label="Risk tone: risk-on or risk-off" hidden></div>
   <div class="disclaimer"><strong>Information only, not financial advice.</strong> This page describes what markets have already done, using public data. It never tells you what to buy or sell. Talk to a registered adviser before you invest.</div>
   <div id="status" class="status" role="status">Loading the latest data…</div>
   <nav aria-label="Dashboard sections">
     <div class="navgroup"><span class="label">Start here</span>
-      <a href="#today">Today at a glance</a>
+      <a href="#today">Summary</a>
+      <a href="#changes">What changed</a>
       <a href="#watch-h">Smart money watchlist</a>
       <a href="#fii-h">Early signs for foreign money</a>
+      <a href="#rest-h">Every other asset</a>
       <a href="#companies-h">Companies in the news</a>
-      <a href="#changes">What changed</a>
-      <a href="#summary">Written summary</a>
       <a href="#events">Coming dates</a>
     </div>
     <div class="navgroup deep"><span class="label">Go deeper</span>
+      <a href="#regime">Market mood checks</a>
+      <a href="#summary">Longer written summary</a>
       <a href="#markets">Evidence for each asset</a>
       <a href="#rotation">Head-to-head</a>
       <a href="#drivers">Central bank news</a>
@@ -254,11 +255,18 @@ abbr[title]{text-decoration:underline dotted #8aa0b2;text-underline-offset:3px;c
     </div>
   </nav>
   <section id="today"><h2>Today at a glance</h2>
-    <p class="note">The short version: the mood of the markets, where money is going, and the dates to watch. Read this first; everything below is the detail behind it.</p>
+    <p class="note">The short version first: a summary, what to know, the dates to watch and what changed. Then every asset, one row each. Everything further down is the detail behind it.</p>
+    <div id="bottomline" class="bottom" hidden></div>
     <div class="today">
       <div class="card"><h3>What to know today</h3><ul id="know" class="know"><li>Loading…</li></ul></div>
       <div class="card"><h3>Dates to watch in the next 7 days</h3><ul id="weeklist" class="weeklist"><li>Loading…</li></ul></div>
     </div>
+  </section>
+  <section id="changes" hidden><h2>What changed since the last trading day</h2>
+    <p class="note">Which assets turned, and which keep repeating, day after day, in the same names and order as the asset list below. Built from this page's own daily records. It describes what already happened; it is not a signal to buy or sell.</p>
+    <div id="changes-body"></div>
+  </section>
+  <section id="assets"><h2>Where money is going, asset by asset</h2>
     <h3 id="watch-h" class="th3">Smart money watchlist: the assets big funds move first</h3>
     <p class="note">One row per asset, no groups. These are the markets where large global funds show their hand first, in a fixed reading order: world first, then India. The order shows importance for reading money flow; it is not a score and not a buy or sell list. <strong>▲ Inflow</strong> = price up while trading gets busier (money seems to be coming in). <strong>▼ Outflow</strong> = price down while trading gets busier (money seems to be leaving). A hollow arrow (△ ▽) means the move happened on quieter trading, so the push is fading. Where one asset is tracked two ways (for example gold futures and a gold fund), it appears once.</p>
     <div id="watch" class="scroller"></div>
@@ -271,14 +279,6 @@ abbr[title]{text-decoration:underline dotted #8aa0b2;text-underline-offset:3px;c
     <h3 id="companies-h" class="th3">Companies in the news</h3>
     <p class="note">Big companies named in recent headlines from the listed publishers, most mentioned first, with the latest headline for each. A mention is not a signal on the share.</p>
     <div id="companies"></div>
-    <div id="bottomline" class="bottom" hidden></div>
-  </section>
-  <section id="changes" hidden><h2>What changed since the last trading day</h2>
-    <p class="note">What turned, and what keeps repeating, day after day. Built from this page's own daily records. It describes what already happened; it is not a signal to buy or sell.</p>
-    <div id="changes-body"></div>
-  </section>
-  <section id="summary"><h2>Written summary</h2>
-    <div id="summary-box" class="summary">Loading the summary…</div>
   </section>
   <section id="events"><h2>Coming dates that can move markets</h2>
     <p class="note">Reports and meetings that often move prices, such as US <abbr title="Consumer Price Index: how fast prices in shops are rising (inflation).">inflation (CPI)</abbr> and the <abbr title="The US central bank. It sets the main interest rate at its FOMC meetings, eight times a year.">Fed's</abbr> interest-rate decisions. Only dates are shown, never a guess at the result. Dates can change, so confirm on the official site before relying on one.</p>
@@ -286,6 +286,11 @@ abbr[title]{text-decoration:underline dotted #8aa0b2;text-underline-offset:3px;c
     <div id="events-notes"></div>
   </section>
   <div class="deep-divider">Go deeper: the detail behind the summary</div>
+  <div id="regime" class="regime" role="region" aria-label="Risk tone: risk-on or risk-off" hidden></div>
+  <section id="summary"><h2>Longer written summary</h2>
+    <p class="note">Written each refresh by the AI or, when no AI answers, by fixed rules. Its paragraph on asset groups is left out here because the page now reads asset by asset.</p>
+    <div id="summary-box" class="summary">Loading the summary…</div>
+  </section>
   <section id="markets"><h2>Evidence for each asset</h2>
     <p class="note">One card per asset, in the same order as the watchlist and the list after it. Each card is one market, sector or asset. “Leaning up” or “leaning down” appears only when several independent checks agree. D, W and M show the day, week and month money-flow clue. Open a card to see the evidence and its source.</p>
     <div id="grouped"></div>
@@ -526,11 +531,10 @@ function renderSummary(feed){
   const plain=t=>String(t||"").replace(/outflow-led/g,"mostly money leaving").replace(/inflow-led/g,"mostly money coming in")
     .replace(/risk-off/g,"risk-off (playing safe)").replace(/risk-on/g,"risk-on (taking risk)");
   add(box,"h3",plain(s.headline));
-  add(box,"p",plain(s.rotation_view));
   add(box,"p",plain(s.drivers_view));
   if(Array.isArray(s.watch)&&s.watch.length){
     add(box,"strong","Watch next");
-    const list=add(box,"ul");s.watch.forEach(w=>add(list,"li",w));
+    const list=add(box,"ul");s.watch.filter(w=>!/rotation is not confirmed/i.test(String(w))).forEach(w=>add(list,"li",w));
   }
   add(box,"div",(s.notice||"")+" Human review is required before sharing.","foot");
 }
@@ -1330,74 +1334,41 @@ function renderChanges(rec){
   const grid=add(body,"div",undefined,"chgrid");
 
   const tone=add(grid,"div",undefined,"card");
-  add(tone,"div","Risk tone since "+fmtDay(c.since,true),"k");
+  add(tone,"div","Market mood since "+fmtDay(c.since,true),"k");
   changeList(tone,(c.tone||[]).map(t=>li=>{
     add(li,"span",t.window==="month"?"This month:":"This week:");
     chip(REGIME_LABEL,t.from,li);add(li,"span","→","arrow");chip(REGIME_LABEL,t.to,li);
   }),"No change: "+(REGIME_LABEL[last.tone.month]||["",""])[1]+" this month, "+
     (REGIME_LABEL[last.tone.week]||["",""])[1]+" this week.");
 
-  const groups=add(grid,"div",undefined,"card");
-  add(groups,"div","Group verdicts that changed","k");
-  changeList(groups,(c.groups||[]).map(g=>li=>{
-    add(li,"strong",g.name);add(li,"small","("+(g.window==="week"?"week":"month")+")");
-    chip(VERDICT,g.from,li,undefined,"sig sm");add(li,"span","→","arrow");chip(VERDICT,g.to,li,undefined,"sig sm");
-  }),"No group changed its week or month verdict.");
-
+  const order={};buildRows(LAST_ITEMS).forEach((r,i)=>r.ids.forEach(id=>{order[id]=i}));
+  const nm=x=>ROW_NAME[x.id]||x.name,ord=x=>x.id in order?order[x.id]:999;
   const items=add(grid,"div",undefined,"card");
-  add(items,"div","Items that turned this week","k");
-  const turned=[...(c.week_turned_inflow||[]),...(c.week_turned_outflow||[])];
+  add(items,"div","Assets that turned this week","k");
+  const turned=[...(c.week_turned_inflow||[]),...(c.week_turned_outflow||[])].sort((x,y)=>ord(x)-ord(y));
   changeList(items,turned.map(t=>li=>{
-    add(li,"span",t.name);chip(SIG,t.from,li,undefined,"sig sm");add(li,"span","→","arrow");chip(SIG,t.to,li,undefined,"sig sm");
-  }),"No item newly turned to inflow or outflow over the week.");
-
-  const held=add(grid,"div",undefined,"card");
-  add(held,"div","Holding the same week verdict","k");
-  const streaks=(rec.streaks||[]).filter(s=>s.verdict!=="mixed"||s.sessions>=5).slice(0,6);
-  changeList(held,streaks.map(s=>li=>{
-    add(li,"span",s.name);chip(VERDICT,s.verdict,li,undefined,"sig sm");
-    add(li,"small",s.sessions+(s.sessions===1?" session":" sessions in a row"));
-  }),"No group has held one verdict for long.");
+    add(li,"span",nm(t));chip(SIG,t.from,li,undefined,"sig sm");add(li,"span","→","arrow");chip(SIG,t.to,li,undefined,"sig sm");
+  }),"No asset newly turned to money coming in or leaving over the week.");
 
   const p=rec.persistent||{};
   if(p.look_back_sessions>=10&&((p.inflow||[]).length||(p.outflow||[]).length)){
     const per=add(grid,"div",undefined,"card");
-    add(per,"div","Repeated week signals (at least "+p.at_least+" of the last "+p.look_back_sessions+" sessions)","k");
-    changeList(per,[...(p.inflow||[]).map(x=>["inflow",x]),...(p.outflow||[]).map(x=>["outflow",x])].map(([k,x])=>li=>{
-      add(li,"span",x.name);chip(SIG,k,li,undefined,"sig sm");add(li,"small",x.sessions+" of "+p.look_back_sessions);
+    add(per,"div","Same direction again and again (at least "+p.at_least+" of the last "+p.look_back_sessions+" sessions)","k");
+    changeList(per,[...(p.inflow||[]).map(x=>["inflow",x]),...(p.outflow||[]).map(x=>["outflow",x])].sort((x,y)=>ord(x[1])-ord(y[1])).map(([k,x])=>li=>{
+      add(li,"span",nm(x));chip(SIG,k,li,undefined,"sig sm");add(li,"small",x.sessions+" of "+p.look_back_sessions);
     }),"");
   }
 
-  add(body,"h3","Session by session");
-  const filters=add(body,"div",undefined,"filters");
-  add(filters,"span","Group verdicts over the","label");
+  add(body,"h3","Market mood, session by session");
   const host=add(body,"div",undefined,"strip");
-  let windowName="week";
-  const draw=()=>{
-    host.textContent="";
-    const t=add(host,"table"),hr=add(add(t,"thead"),"tr");
-    add(hr,"th","","rowh");
-    sessions.forEach(s=>{const th=add(hr,"th",shortDay(s.session));th.title=fmtDay(s.session,true)});
-    const tb=add(t,"tbody");
-    const toneRow=(label,key)=>{
-      const tr=add(tb,"tr");add(tr,"th",label,"rowh");
-      sessions.forEach((s,i)=>cellChip(REGIME_LABEL,s.tone[key],add(tr,"td",undefined,"cell"),
-        fmtDay(s.session,true)+" · "+label,i===sessions.length-1));
-    };
-    toneRow("Risk tone, month","month");toneRow("Risk tone, week","week");
-    for(const b of rec.buckets||[]){
-      const tr=add(tb,"tr");add(tr,"th",b.name,"rowh");
-      sessions.forEach((s,i)=>{
-        const v=((s.buckets||{})[b.id]||{})[windowName]||"not_enough_data";
-        cellChip(VERDICT,v,add(tr,"td",undefined,"cell"),fmtDay(s.session,true)+" · "+b.name,i===sessions.length-1);
-      });
-    }
-  };
-  [["week","week (5 sessions)"],["month","month (20 sessions)"]].forEach(([w,text])=>{
-    const btn=add(filters,"button",text);btn.type="button";btn.setAttribute("aria-pressed",String(w===windowName));
-    btn.addEventListener("click",()=>{windowName=w;filters.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===btn)));draw()});
+  const t=add(host,"table"),hr=add(add(t,"thead"),"tr");
+  add(hr,"th","","rowh");
+  sessions.forEach(s=>{const th=add(hr,"th",shortDay(s.session));th.title=fmtDay(s.session,true)});
+  const tb=add(t,"tbody");
+  [["Mood over the month","month"],["Mood over the week","week"]].forEach(([label,key])=>{
+    const tr=add(tb,"tr");add(tr,"th",label,"rowh");
+    sessions.forEach((s,i)=>cellChip(REGIME_LABEL,s.tone[key],add(tr,"td",undefined,"cell"),fmtDay(s.session,true)+" · "+label,i===sessions.length-1));
   });
-  draw();
   add(body,"p","Each column is one market session (weekend and holiday runs repeat the last session and are shown once). The outlined square is the latest. Hover or tap a square for its date and word. "+(rec.notice||""),"note");
 }
 /* ---------- today at a glance: plain words built only from the feed's own labels ---------- */
@@ -1476,7 +1447,7 @@ function renderBottomLine(feed,ev){
   const box=$("bottomline"),r=feed.regime;box.textContent="";
   if(!r||!Array.isArray(feed.items)){box.hidden=true;return}
   box.hidden=false;
-  add(box,"h3","📌 Bottom line");
+  add(box,"h3","📌 Summary");
   const mood=MOOD[r.label]||MOOD.not_enough_data;
   const top=buildRows(feed.items).filter(x=>x.tier);
   const wk=r=>(r.sigItem&&r.sigItem.flow_windows.week.signal)||"";
@@ -1560,7 +1531,7 @@ function buildRows(items){
   rest.sort((a,b)=>pos(a)-pos(b)||order[a.ids[0]]-order[b.ids[0]]);
   return rows.concat(rest);
 }
-const ROW_NAME={};
+const ROW_NAME={};let LAST_ITEMS=[];
 const SW={inflow:"in",inflow_fading:"in",outflow:"out",outflow_fading:"out",unclear:"flat",not_available:"na"};
 const PW={up:"up",down:"down",flat:"flat",not_available:"not available"};
 function rowMeaning(r){
@@ -1778,6 +1749,7 @@ async function start(){
     $("status").textContent="Data as of "+(isNaN(asOf.getTime())?feed.as_of_ist:fmtIst(asOf)+" IST")+" · "+feed.items.length+
       " markets and assets tracked · data check: "+({ok:"all sources read",degraded:"some sources missing, see Data quality"}[feed.health.status]||feed.health.status)+
       ". Figures can lag by a trading day. Trading volume is a clue to money moving, not an exact count.";
+    LAST_ITEMS=feed.items;
     renderToday(feed);
     renderRegime(feed);
     renderSummary(feed);

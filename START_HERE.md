@@ -47,6 +47,7 @@ You do not need to read or write any code. This page lists every step that needs
 - **Early signs for foreign money in India**: US rates, the dollar, the rupee, oil, fear gauges, emerging-market and India fund flows, risk appetite, fund managers' dollar bets and US central bank money, each marked as a tailwind or headwind. Four more signs that need new data sources are listed as not measured yet.
 - **Companies in the news**: the tracked companies named in recent headlines, with the latest story for each.
 - The old "money flow by group" section was removed, and the evidence cards now follow the same order without group headings.
+- The page now opens with a **Summary**, then what to know today, the dates to watch and **What changed**. "What changed" lists assets, not groups, in the same names and order as the asset list. The market mood checks and the longer written summary moved down to "Go deeper".
 
 ## One-time setup (about 10 minutes)
 
