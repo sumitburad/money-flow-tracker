@@ -166,79 +166,162 @@ footer{color:#718394;font-size:12px;margin-top:30px;border-top:1px solid #dbe6ec
 .strip td.cell span{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:5px;font-size:11px;font-weight:700;border:1px solid transparent}
 .strip thead th{font-size:10.5px;color:var(--ink-muted);font-weight:500;text-align:center}
 .strip td.cell span.latest{outline:2px solid #145c90;outline-offset:1px}
+/* --- plain-language "start here" block (every colour also has a symbol and a word) --- */
+.disclaimer{background:#fff8e6;border:1px solid #f0d9a0;border-radius:10px;padding:10px 14px;font-size:13px;color:#5a4410;margin-bottom:14px;line-height:1.55}
+.disclaimer strong{color:#3d2e08}
+.navgroup{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0}
+.navgroup .label{font-size:12px;font-weight:700;color:var(--ink-muted);text-transform:uppercase;letter-spacing:.04em;margin-right:4px;min-width:84px}
+nav{flex-direction:column;flex-wrap:nowrap;gap:4px}
+.navgroup.deep a{background:#f7fafc}
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px;align-items:start}
+.today .card{padding:16px 18px}
+.today h3{font-size:16px;margin:0 0 10px}
+.know{margin:0;padding:0;list-style:none}
+.know li{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid #edf1f4;font-size:14px;line-height:1.55;color:#25384a}
+.know li:last-child{border-bottom:0}
+.know .ic{flex:none;width:26px;height:26px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-size:14px;background:#eef3f7}
+.mmap td,.mmap th{vertical-align:top}
+.mmap td.plain{font-size:13px;color:#25384a;line-height:1.5;min-width:240px}
+.mmap small{display:block;margin-top:3px;font-size:11.5px;color:var(--ink-muted);line-height:1.4}
+.weeklist{margin:0;padding:0;list-style:none}
+.weeklist li{padding:8px 0;border-bottom:1px solid #edf1f4;font-size:13.5px;line-height:1.5;color:#25384a}
+.weeklist li:last-child{border-bottom:0}
+.weeklist .d{display:inline-block;min-width:92px;font-weight:700;color:var(--ink)}
+.bottom{background:#112e42;color:#fff;border-radius:12px;padding:18px 20px;margin-top:14px}
+.bottom h3{margin:0 0 8px;font-size:16px;color:#fff}
+.bottom p{margin:6px 0;line-height:1.65;font-size:14.5px;color:#e3edf4}
+.bottom small{color:#b9cddb;display:block;margin-top:8px}
+.moodword{font-size:22px;font-weight:750;letter-spacing:-.015em;color:var(--ink)}
+.regime .rplain{font-size:15px;color:#25384a;margin:4px 0 0}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
+.gloss div{background:#fff;border:1px solid #dae4e9;border-radius:10px;padding:10px 13px;font-size:13px;line-height:1.55;color:#25384a}
+.gloss strong{display:block;color:var(--ink);font-size:13.5px;margin-bottom:2px}
+abbr[title]{text-decoration:underline dotted #8aa0b2;text-underline-offset:3px;cursor:help}
+.deep-divider{margin:40px 0 4px;padding-top:18px;border-top:2px solid #d8e2ea;font-size:13px;font-weight:700;color:var(--ink-muted);text-transform:uppercase;letter-spacing:.05em}
+.th3{margin:22px 0 8px;font-size:16px}
+.watch td,.watch th{vertical-align:top}
+.watch td.rk{font-weight:700;color:var(--ink-muted);width:26px}
+.watch td.nm{min-width:220px}
+.watch td.nm small{display:block;margin-top:3px;font-size:11.5px;color:var(--ink-muted);line-height:1.45}
+.watch td.nm .why{color:#3b4d5e;font-size:12.5px}
+.watch td.plain{font-size:13px;color:#25384a;line-height:1.5;min-width:230px}
+.watch tr.tier td{background:#f3f7fa;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--ink-muted)}
+.watch .px{white-space:nowrap;font-size:13px}
+.fii .tally{font-size:14px;margin:4px 0 10px;color:#25384a}
+.fii td{vertical-align:top;font-size:13px;line-height:1.5}
+.fii td small{display:block;color:var(--ink-muted);font-size:11.5px;margin-top:2px}
+.wind{display:inline-block;border-radius:6px;font-size:12px;font-weight:700;padding:3px 8px;white-space:nowrap}
+.wind.tail{background:#dff4e9;color:#0b4d2f}.wind.head{background:#ffe6dc;color:#7e2a17}
+.wind.flat{background:#edf0f3;color:#3b4d5e}.wind.na{background:#fff;color:#637484;border:1px dashed #c3ccd4}
+.colist{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px}
+.colist .card{padding:12px 14px}
+.colist .co{font-weight:700}.colist .n{color:var(--ink-muted);font-size:12px;margin-left:6px}
+.colist a,.colist .hl{display:block;font-size:13px;margin-top:4px;line-height:1.45}
 </style>
 </head>
 <body>
 <header>
   <h1>Global Money-Flow Monitor</h1>
-  <p>Institutional research view • evidence before interpretation • no scores or rankings</p>
+  <p>Where money is moving around the world, in plain words • updated twice a day • facts first, no buy or sell calls</p>
 </header>
 <main>
   <div id="freshness" class="fresh" role="status" aria-live="polite">Checking when the data was last refreshed…</div>
-  <div id="regime" class="regime" role="region" aria-label="Risk tone: risk-on or risk-off" hidden></div>
-  <div id="status" class="status" role="status">Loading source-checked observations…</div>
+  <div class="disclaimer"><strong>Information only, not financial advice.</strong> This page describes what markets have already done, using public data. It never tells you what to buy or sell. Talk to a registered adviser before you invest.</div>
+  <div id="status" class="status" role="status">Loading the latest data…</div>
   <nav aria-label="Dashboard sections">
-    <a href="#changes">What changed</a>
-    <a href="#summary">Executive summary</a>
-    <a href="#events">Coming events</a>
-    <a href="#flow">Money-flow windows</a>
-    <a href="#markets">Markets and sectors</a>
-    <a href="#rotation">Rotation checks</a>
-    <a href="#drivers">Policy drivers</a>
-    <a href="#marketnews">Market news</a>
-    <a href="#liquidity">Liquidity</a>
-    <a href="#institutions">Institutional flows</a>
-    <a href="#positioning">CFTC positioning</a>
-    <a href="#breadth">Breadth</a>
-    <a href="#history">Official history</a>
-    <a href="#health">Data quality</a>
+    <div class="navgroup"><span class="label">Start here</span>
+      <a href="#today">Summary</a>
+      <a href="#changes">What changed</a>
+      <a href="#watch-h">Smart money watchlist</a>
+      <a href="#fii-h">Early signs for foreign money</a>
+      <a href="#rest-h">Every other asset</a>
+      <a href="#companies-h">Companies in the news</a>
+      <a href="#events">Coming dates</a>
+    </div>
+    <div class="navgroup deep"><span class="label">Go deeper</span>
+      <a href="#regime">Market mood checks</a>
+      <a href="#summary">Longer written summary</a>
+      <a href="#markets">Evidence for each asset</a>
+      <a href="#rotation">Head-to-head</a>
+      <a href="#drivers">Central bank news</a>
+      <a href="#marketnews">Market news</a>
+      <a href="#liquidity">Rates and central bank money</a>
+      <a href="#institutions">India big-investor flows</a>
+      <a href="#positioning">Fund managers' futures</a>
+      <a href="#breadth">Many shares or a few?</a>
+      <a href="#history">Official history</a>
+      <a href="#glossary">Words explained</a>
+      <a href="#health">Data quality</a>
+    </div>
   </nav>
-  <section id="changes" hidden><h2>What changed and what is persisting</h2>
-    <p class="note">How the risk tone and each group's flow verdict have moved session by session, read from this dashboard's own dated daily snapshots. Words and counts only; it describes what already happened and is not a signal to buy or sell.</p>
+  <section id="today"><h2>Today at a glance</h2>
+    <p class="note">The short version first: a summary, what to know, the dates to watch and what changed. Then every asset, one row each. Everything further down is the detail behind it.</p>
+    <div id="bottomline" class="bottom" hidden></div>
+    <div class="today">
+      <div class="card"><h3>What to know today</h3><ul id="know" class="know"><li>Loading…</li></ul></div>
+      <div class="card"><h3>Dates to watch in the next 7 days</h3><ul id="weeklist" class="weeklist"><li>Loading…</li></ul></div>
+    </div>
+  </section>
+  <section id="changes" hidden><h2>What changed since the last trading day</h2>
+    <p class="note">Which assets turned, and which keep repeating, day after day, in the same names and order as the asset list below. Built from this page's own daily records. It describes what already happened; it is not a signal to buy or sell.</p>
     <div id="changes-body"></div>
   </section>
-  <section id="summary"><h2>Executive summary</h2>
-    <div id="summary-box" class="summary">Loading the summary…</div>
+  <section id="assets"><h2>Where money is going, asset by asset</h2>
+    <h3 id="watch-h" class="th3">Smart money watchlist: the assets big funds move first</h3>
+    <p class="note">One row per asset, no groups. These are the markets where large global funds show their hand first, in a fixed reading order: world first, then India. The order shows importance for reading money flow; it is not a score and not a buy or sell list. <strong>▲ Inflow</strong> = price up while trading gets busier (money seems to be coming in). <strong>▼ Outflow</strong> = price down while trading gets busier (money seems to be leaving). A hollow arrow (△ ▽) means the move happened on quieter trading, so the push is fading. Where one asset is tracked two ways (for example gold futures and a gold fund), it appears once.</p>
+    <div id="watch" class="scroller"></div>
+    <h3 id="fii-h" class="th3">Early signs for foreign money in India (FII flows)</h3>
+    <p class="note">Foreign investors (FIIs, also called FPIs) usually react to a few outside forces <em>before</em> their buying or selling shows up in the official numbers. Each row reads one of those forces from this page's own data and says whether it currently helps (<strong>tailwind</strong>) or works against (<strong>headwind</strong>) foreign buying of Indian shares. These are tendencies seen in past cycles, not a forecast.</p>
+    <div id="fii"></div>
+    <h3 id="rest-h" class="th3">Every other asset, one row each</h3>
+    <p class="note">The rest of what this page tracks, across all asset classes, after the watchlist. No asset is repeated.</p>
+    <div id="rest" class="scroller"></div>
+    <h3 id="companies-h" class="th3">Companies in the news</h3>
+    <p class="note">Big companies named in recent headlines from the listed publishers, most mentioned first, with the latest headline for each. A mention is not a signal on the share.</p>
+    <div id="companies"></div>
   </section>
-  <section id="events"><h2>Coming events</h2>
-    <p class="note">Dates of releases and meetings that often move markets (inflation data, the Fed). Only dates are shown, never a forecast of the result. Dates can change, so confirm on the official site before relying on one.</p>
+  <section id="events"><h2>Coming dates that can move markets</h2>
+    <p class="note">Reports and meetings that often move prices, such as US <abbr title="Consumer Price Index: how fast prices in shops are rising (inflation).">inflation (CPI)</abbr> and the <abbr title="The US central bank. It sets the main interest rate at its FOMC meetings, eight times a year.">Fed's</abbr> interest-rate decisions. Only dates are shown, never a guess at the result. Dates can change, so confirm on the official site before relying on one.</p>
     <div id="events-body" class="evgrid">Loading the calendar…</div>
     <div id="events-notes"></div>
   </section>
-  <section id="flow"><h2>Money-flow windows and rotation</h2>
-    <p class="note">The rule: <strong>price up on rising volume = inflow</strong> (money appears to be coming in); price down on rising volume = outflow. A move on thinning volume is marked “fading”. Each item is checked for the latest day, the week (5 sessions against the 5 before) and the month (20 against the 20 before), then rolled up by asset class and sector to show where money is rotating. Volume is a trading-activity proxy, not a measured fund flow. Only categories are shown, because the free price source cannot be republished.</p>
-    <div id="flow-body">Loading flow windows…</div>
+  <div class="deep-divider">Go deeper: the detail behind the summary</div>
+  <div id="regime" class="regime" role="region" aria-label="Risk tone: risk-on or risk-off" hidden></div>
+  <section id="summary"><h2>Longer written summary</h2>
+    <p class="note">Written each refresh by the AI or, when no AI answers, by fixed rules. Its paragraph on asset groups is left out here because the page now reads asset by asset.</p>
+    <div id="summary-box" class="summary">Loading the summary…</div>
   </section>
-  <section id="markets"><h2>Asset and market flow map</h2>
-    <p class="note">A direction label requires written rule agreement. Volume participation is a proxy, not a measure of institutional net inflow. Expand each entry to inspect Data and Reading.</p>
+  <section id="markets"><h2>Evidence for each asset</h2>
+    <p class="note">One card per asset, in the same order as the watchlist and the list after it. Each card is one market, sector or asset. “Leaning up” or “leaning down” appears only when several independent checks agree. D, W and M show the day, week and month money-flow clue. Open a card to see the evidence and its source.</p>
     <div id="grouped"></div>
   </section>
-  <section id="rotation"><h2>Cross-market rotation checks</h2>
+  <section id="rotation"><h2>Head-to-head: which side looks stronger?</h2>
     <div class="grid" id="rotations"></div>
-    <p class="note">These are label comparisons, not claims that one market funded another.</p>
+    <p class="note">Each pair compares two places money could go. It shows how each side looks, not proof that money moved from one to the other.</p>
   </section>
-  <section id="drivers"><h2>Headline and policy drivers</h2>
+  <section id="drivers"><h2>Central bank news (US Fed and European Central Bank)</h2>
     <div class="grid" id="news"></div>
-    <p class="note">Headlines are observations. Market impact remains unconfirmed until independently checked against subsequent price observations.</p>
+    <p class="note">Official announcements from the central banks. A headline is news, not proof that it moved prices.</p>
   </section>
   <section id="marketnews"><h2>Market and company news</h2>
     <p class="note">Headlines from major business publishers' own news feeds, shown as published with a link to the publisher. They explain what is in the news, such as a company's results. A headline is not proof that it moved a price, and nothing here is advice.</p>
     <div id="mnews-body">Loading headlines…</div>
     <div id="mnews-notes"></div>
   </section>
-  <section id="liquidity"><h2>Official macro and liquidity observations</h2>
+  <section id="liquidity"><h2>Interest rates and central bank money</h2>
+    <p class="note">Official figures that shape how easy money is to borrow. Higher <abbr title="The interest rate a government bond pays. When it rises, borrowing gets dearer across the economy.">bond yields</abbr> usually make borrowing dearer. A growing central bank <abbr title="Everything a central bank owns. When it grows, the bank is adding money to the system; when it shrinks, it is taking money out.">balance sheet</abbr> usually means more money in the system.</p>
     <div id="macro" class="scroller"></div>
   </section>
-  <section id="institutions"><h2>Institutional cash flows — permissioned data only</h2>
-    <p class="note">NSE provisional trading activity is not final NSDL FPI investment flow. Unknown access or license means data unavailable, never estimated.</p>
+  <section id="institutions"><h2>India big-investor flows (FPI and DII)</h2>
+    <p class="note">How much foreign funds (<abbr title="Foreign Portfolio Investors: overseas funds that buy Indian shares and bonds.">FPI</abbr>) and Indian institutions (<abbr title="Domestic Institutional Investors: Indian mutual funds, insurers and banks.">DII</abbr>) bought or sold. Shown only when an authorised source is connected; nothing is estimated. Below these are the central bank money checks for each region.</p>
     <div class="grid" id="institutional-records"></div>
   </section>
-  <section id="positioning"><h2>CFTC futures positioning</h2>
-    <p class="note">Weekly U.S. futures asset-manager positioning; not equity cash flows or stock recommendations.</p>
+  <section id="positioning"><h2>What big fund managers hold in futures</h2>
+    <p class="note">Every week the US regulator (<abbr title="Commodity Futures Trading Commission: the US regulator that publishes who holds futures contracts.">CFTC</abbr>) publishes whether large fund managers added or cut their bets in futures. “Supportive” means their bets grew in the same direction as the market; “opposing” means they cut them. It does not say why they did it.</p>
     <div id="cftc-records" class="grid"></div>
   </section>
-  <section id="breadth"><h2>Market breadth proxies</h2>
-    <p class="note">Relative equal-weight ETF performance is not the share of individual constituents advancing.</p>
+  <section id="breadth"><h2>Are many shares rising, or just a few big ones?</h2>
+    <p class="note">This compares a fund that holds every company in equal amounts with the normal index, where giants like Apple weigh most. If the equal-weight fund does better, the rise is broad (healthy); if it lags, a few big names are doing the lifting. It is an <abbr title="Exchange-traded fund: a fund that holds a basket of shares and trades on the stock market like one share.">ETF</abbr> comparison, not a count of every share.</p>
     <div id="breadth-records" class="grid"></div>
   </section>
   <section id="history"><h2>Official history</h2>
@@ -246,8 +329,12 @@ footer{color:#718394;font-size:12px;margin-top:30px;border-top:1px solid #dbe6ec
     <div class="filters" id="history-filters" hidden></div>
     <div id="history-body"></div>
   </section>
-  <section id="health"><h2>Data health and provenance</h2><div id="healthbox" class="status"></div></section>
-  <footer>Public research information only, not an instruction to transact. Human approval required for publication under a personal or company identity. The underlying daily data feed is versioned at <a href="feed/v1/latest.json">feed/v1/latest.json</a>.</footer>
+  <section id="glossary"><h2>Words explained</h2>
+    <p class="note">Plain meanings of the terms on this page and in market news.</p>
+    <div id="gloss" class="gloss"></div>
+  </section>
+  <section id="health"><h2>Data quality and sources</h2><div id="healthbox" class="status"></div></section>
+  <footer><strong>Not financial advice.</strong> Public research information only, for learning. It is not a recommendation or an instruction to buy or sell anything. Markets can fall as well as rise. Human approval is required before anything here is published under a personal or company name. The underlying daily data feed is versioned at <a href="feed/v1/latest.json">feed/v1/latest.json</a>.</footer>
 </main>
 <script>
 "use strict";
@@ -263,20 +350,23 @@ function href(parent,url,text){
   const a=add(parent,"a",text||"Source");
   a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a;
 }
+const PLAIN_LABEL={Bullish:"▲ Leaning up",Bearish:"▼ Leaning down"};
 function statePill(value){
   const cls=value==="Bullish"?"bullish":value==="Bearish"?"bearish":"mixed";
-  const e=document.createElement("span");e.className="pill "+cls;e.textContent=value;return e;
+  const e=document.createElement("span");e.className="pill "+cls;
+  e.textContent=PLAIN_LABEL[value]||"◆ No clear lean";e.title="Rule label: "+value;return e;
 }
+const PLAIN_TAG={Strengthening:"getting stronger",Weakening:"getting weaker",Steady:"steady"};
 function renderRecord(item,parent){
   const card=add(parent,"article",undefined,"card");
   add(card,"h3",item.item);
-  add(card,"div",[item.region,item.group,item.symbol].join(" · "),"meta");
+  add(card,"div",[item.region,String(item.group).replaceAll("_"," "),item.symbol].join(" · "),"meta");
   const line=add(card,"div",undefined,"badge-line");
   line.append(statePill(item.label));
-  add(line,"span",item.tag+" · "+item.agreement+" agreement","tag");
+  add(line,"span",(PLAIN_TAG[item.tag]||item.tag)+" · checks agree: "+item.agreement,"tag");
   flowMini(item,card);
   const details=add(card,"details");
-  add(details,"summary","Inspect evidence and source dates");
+  add(details,"summary","See the evidence and where it came from");
   for(const [family,entry] of Object.entries(item.families||{})){
     const row=add(details,"div",undefined,"family");
     add(row,"strong",family.replaceAll("_"," ")+" — "+entry.state);
@@ -284,16 +374,14 @@ function renderRecord(item,parent){
     if(entry.observed_at)add(row,"small","Observed: "+entry.observed_at);
     if(entry.source)href(row,entry.source," Open source");
   }
-  add(details,"p","Reading: "+item.label+" by predefined rules; not a trading recommendation.");
+  add(details,"p","Reading: "+(PLAIN_LABEL[item.label]||"no clear lean").replace(/^\S+ /,"")+", set by fixed rules. Not a trading recommendation.");
 }
 function renderGroups(items){
-  const groups={};
-  for(const item of items){(groups[item.group]??=[]).push(item)}
-  for(const [name,entries] of Object.entries(groups)){
-    add($("grouped"),"h2",name.replaceAll("_"," "));
-    const grid=add($("grouped"),"div",undefined,"grid");
-    entries.forEach(x=>renderRecord(x,grid));
-  }
+  const host=$("grouped");host.textContent="";
+  const grid=add(host,"div",undefined,"grid");
+  const seen=new Set();
+  buildRows(items).forEach(r=>r.ids.forEach(id=>{const it=items.find(x=>x.id===id);if(it&&!seen.has(id)){seen.add(id);renderRecord(it,grid)}}));
+  items.filter(x=>!seen.has(x.id)).forEach(x=>renderRecord(x,grid));
 }
 function renderRotation(items){
   const byId=Object.fromEntries(items.map(x=>[x.id,x]));
@@ -311,9 +399,8 @@ function renderRotation(items){
     add(card,"h3",title);
     const first=byId[a],second=byId[b];
     if(!first||!second){add(card,"p","Data unavailable");continue;}
-    add(card,"p",first.item+": "+first.label);
-    add(card,"p",second.item+": "+second.label);
-    add(card,"small","Reading: directional confirmation must be reviewed independently.");
+    for(const x of [first,second]){const p=add(card,"p");p.append(x.item+": ");p.append(statePill(x.label))}
+    add(card,"small","Shows how each side looks today; it does not prove money moved between them.");
   }
 }
 function renderNews(drivers){
@@ -325,18 +412,31 @@ function renderNews(drivers){
     href(c,n.url,"Original release");
   }
 }
+const MACRO_PLAIN={
+  DGS2:["US 2-year government bond rate","What markets expect from Fed rates over the next two years."],
+  DGS10:["US 10-year government bond rate","Sets the tone for home loans and company borrowing worldwide."],
+  UST_PAR_2Y:["US 2-year rate (Treasury's own figure)","Same idea as above, from the US Treasury."],
+  UST_PAR_10Y:["US 10-year rate (Treasury's own figure)","Same idea as above, from the US Treasury."],
+  WALCL:["US Fed balance sheet ($ millions)","Growing means the Fed is adding money to the system."],
+  WTREGEN:["US government's cash account ($ millions)","When it rises, cash is drained from banks and markets."],
+  RRPONTSYD:["Cash parked at the Fed overnight ($ billions)","Spare cash in the system with nowhere better to go."],
+  M2SL:["US money supply, M2 ($ billions)","Cash plus bank deposits; more of it can push up prices."],
+  DEXINUS:["Rupees per US dollar","Higher means a weaker rupee."],
+  ECB_ILM_TOTAL_ASSETS:["European Central Bank balance sheet (€ millions)","Growing means more money in Europe's system."],
+  BOJ_TOTAL_ASSETS:["Bank of Japan balance sheet (¥100 millions)","Growing means more money in Japan's system."]};
 function renderMacro(macro){
   const table=add($("macro"),"table");
   const head=add(table,"thead");const tr=add(head,"tr");
-  ["Official series","Observed value","Unit","Observation date","Freshness","Source"].forEach(t=>add(tr,"th",t));
+  ["What it is","Latest value","Unit","Date of the figure","Is it current?","Source"].forEach(t=>add(tr,"th",t));
   const body=add(table,"tbody");
   for(const [id,s] of Object.entries(macro||{})){
     const row=add(body,"tr");
-    add(row,"td",id);
+    const name=add(row,"td"),pm=MACRO_PLAIN[id];
+    add(name,"strong",pm?pm[0]:id);add(name,"small",pm?pm[1]+" ("+id+")":"");
     add(row,"td",s.latest?.value ?? "Data unavailable");
-    add(row,"td",s.unit==="percent_per_annum"?"% per annum":"See source");
+    add(row,"td",s.unit==="percent_per_annum"||/^(DGS|UST_PAR)/.test(id)?"% a year":"as named");
     add(row,"td",s.latest?.observation_date ?? "Data unavailable");
-    add(row,"td",s.freshness==="current"?"Current":"Stale — not for live decisions",s.freshness==="stale"?"warn":"");
+    add(row,"td",s.freshness==="current"?"✓ Current":"! Old figure, do not rely on it for today",s.freshness==="stale"?"warn":"");
     const cell=add(row,"td");href(cell,s.source,s.mirror?"Fed (via DBnomics)":"Official source");
   }
   if(!Object.keys(macro||{}).length)add($("macro"),"p","Official macro data unavailable.");
@@ -397,9 +497,9 @@ function renderAdvanced(feed){
 const SIG={inflow:["▲","Inflow","sig-in"],inflow_fading:["△","Inflow fading","sig-in2"],
   outflow:["▼","Outflow","sig-out"],outflow_fading:["▽","Outflow fading","sig-out2"],
   unclear:["◇","Unclear","sig-flat"],not_available:["–","No volume","sig-na"]};
-const VERDICT={inflow_led:["▲","Inflow-led","sig-in"],outflow_led:["▼","Outflow-led","sig-out"],
+const VERDICT={inflow_led:["▲","Mostly in","sig-in"],outflow_led:["▼","Mostly out","sig-out"],
   mixed:["◆","Mixed","sig-flat"],not_enough_data:["–","Not enough data","sig-na"],
-  not_applicable:["•","Read each member","sig-na"]};
+  not_applicable:["•","See each one","sig-na"]};
 const TREND={improving:["↗","Improving","t-up"],weakening:["↘","Weakening","t-down"],
   steady:["→","Steady","t-flat"],mixed:["↔","Mixed","t-flat"],not_available:["–","Not measurable","t-na"]};
 const WINDOWS=["day","week","month"];
@@ -428,17 +528,18 @@ function renderSummary(feed){
   else add(top,"span","• Rule-based summary · no AI was used in this refresh","badge rules");
   const when=s.generated_at_utc?new Date(s.generated_at_utc):null;
   if(when&&!isNaN(when.getTime()))add(top,"small","Written "+fmtIst(when)+" IST");
-  add(box,"h3",s.headline);
-  add(box,"p",s.rotation_view);
-  add(box,"p",s.drivers_view);
+  const plain=t=>String(t||"").replace(/outflow-led/g,"mostly money leaving").replace(/inflow-led/g,"mostly money coming in")
+    .replace(/risk-off/g,"risk-off (playing safe)").replace(/risk-on/g,"risk-on (taking risk)");
+  add(box,"h3",plain(s.headline));
+  add(box,"p",plain(s.drivers_view));
   if(Array.isArray(s.watch)&&s.watch.length){
     add(box,"strong","Watch next");
-    const list=add(box,"ul");s.watch.forEach(w=>add(list,"li",w));
+    const list=add(box,"ul");s.watch.filter(w=>!/rotation is not confirmed/i.test(String(w))).forEach(w=>add(list,"li",w));
   }
   add(box,"div",(s.notice||"")+" Human review is required before sharing.","foot");
 }
 function renderFlow(feed){
-  const body=$("flow-body");body.textContent="";
+  const body=$("flow-body");if(!body)return;body.textContent="";
   const r=feed.rotation;
   if(!r){
     add(body,"p","Day, week and month flow signals appear after the next refresh, which needs the updated engine to run once.","note");
@@ -576,6 +677,8 @@ const REGIME_LABEL={risk_on:["▲","Risk-on","sig-in"],risk_off:["▼","Risk-off
   mixed:["◆","Mixed","sig-flat"],not_enough_data:["–","Not enough data","sig-na"]};
 const REGIME_VOTE={risk_on:["▲","Risk-on","sig-in"],risk_off:["▼","Risk-off","sig-out"],
   neutral:["◇","Neutral","sig-flat"],not_available:["–","No data","sig-na"]};
+const MOOD={risk_on:["Confident","investors are taking more risk"],risk_off:["Cautious","investors are playing safe"],
+  mixed:["Undecided","no clear mood"],not_enough_data:["Not clear yet","too little data"]};
 const REGIME_MEANING={
   risk_on:"investors look comfortable owning riskier things such as shares and crypto",
   risk_off:"investors look defensive and are favouring safer things such as government bonds, gold and the US dollar",
@@ -600,6 +703,11 @@ function renderRegime(feed){
   const r=feed.regime;
   if(!r||!r.windows||!r.windows.week||!r.windows.month||!Array.isArray(r.checks)){box.hidden=true;return}
   box.hidden=false;box.className="regime "+(REGIME_LABEL[r.label]?r.label:"not_enough_data");
+  const mood=MOOD[r.label]||MOOD.not_enough_data;
+  const top=add(box,"div");
+  add(top,"span","Market mood: ","rtitle");add(top,"span",mood[0],"moodword");
+  add(box,"p","This month "+mood[1]+(r.short_term_label===r.label?", and this week agrees.":
+    "; this week the reading is "+(MOOD[r.short_term_label]||MOOD.not_enough_data)[0].toLowerCase()+"."),"rplain");
   const head=add(box,"div",undefined,"rhead");
   add(head,"span","Risk tone","rtitle");
   const month=add(head,"span",undefined,"rpair");
@@ -616,7 +724,7 @@ function renderRegime(feed){
     votesText(r.windows.week.tally,r.checks.length)+". The month reading means "+(REGIME_MEANING[r.label]||REGIME_MEANING.not_enough_data)+
     ". Risk-on is not a signal to buy and risk-off is not a signal to sell; it only describes how markets behaved.");
   const details=add(box,"details");
-  add(details,"summary","See the "+r.checks.length+" checks behind this");
+  add(details,"summary","See the "+r.checks.length+" simple checks behind the mood");
   const wrap=add(details,"div",undefined,"scroller");
   const table=add(wrap,"table",undefined,"rtable");
   const hr=add(add(table,"thead"),"tr");
@@ -692,10 +800,7 @@ function renderMarketNews(feed){
   const counts={};
   m.stories.forEach(s=>(s.companies||[]).forEach(c=>{counts[c]=(counts[c]||0)+1}));
   const names=Object.keys(counts).sort((a,b)=>counts[b]-counts[a]||a.localeCompare(b));
-  if(names.length){
-    const bar=add(body,"div",undefined,"cobar");add(bar,"strong","Companies in the news");
-    names.forEach(n=>add(bar,"span",n+" · "+counts[n],"sig sig-flat"));
-  }
+  if(names.length)add(body,"p","Companies named in these headlines are listed with their latest story under “Companies in the news” at the top of the page.","note");
   [["Company stories",m.stories.filter(s=>(s.companies||[]).length)],
    ["Market stories",m.stories.filter(s=>!(s.companies||[]).length)]].forEach(([title,list])=>{
     if(!list.length)return;
@@ -1229,75 +1334,408 @@ function renderChanges(rec){
   const grid=add(body,"div",undefined,"chgrid");
 
   const tone=add(grid,"div",undefined,"card");
-  add(tone,"div","Risk tone since "+fmtDay(c.since,true),"k");
+  add(tone,"div","Market mood since "+fmtDay(c.since,true),"k");
   changeList(tone,(c.tone||[]).map(t=>li=>{
     add(li,"span",t.window==="month"?"This month:":"This week:");
     chip(REGIME_LABEL,t.from,li);add(li,"span","→","arrow");chip(REGIME_LABEL,t.to,li);
   }),"No change: "+(REGIME_LABEL[last.tone.month]||["",""])[1]+" this month, "+
     (REGIME_LABEL[last.tone.week]||["",""])[1]+" this week.");
 
-  const groups=add(grid,"div",undefined,"card");
-  add(groups,"div","Group verdicts that changed","k");
-  changeList(groups,(c.groups||[]).map(g=>li=>{
-    add(li,"strong",g.name);add(li,"small","("+(g.window==="week"?"week":"month")+")");
-    chip(VERDICT,g.from,li,undefined,"sig sm");add(li,"span","→","arrow");chip(VERDICT,g.to,li,undefined,"sig sm");
-  }),"No group changed its week or month verdict.");
-
+  const order={};buildRows(LAST_ITEMS).forEach((r,i)=>r.ids.forEach(id=>{order[id]=i}));
+  const nm=x=>ROW_NAME[x.id]||x.name,ord=x=>x.id in order?order[x.id]:999;
   const items=add(grid,"div",undefined,"card");
-  add(items,"div","Items that turned this week","k");
-  const turned=[...(c.week_turned_inflow||[]),...(c.week_turned_outflow||[])];
+  add(items,"div","Assets that turned this week","k");
+  const turned=[...(c.week_turned_inflow||[]),...(c.week_turned_outflow||[])].sort((x,y)=>ord(x)-ord(y));
   changeList(items,turned.map(t=>li=>{
-    add(li,"span",t.name);chip(SIG,t.from,li,undefined,"sig sm");add(li,"span","→","arrow");chip(SIG,t.to,li,undefined,"sig sm");
-  }),"No item newly turned to inflow or outflow over the week.");
-
-  const held=add(grid,"div",undefined,"card");
-  add(held,"div","Holding the same week verdict","k");
-  const streaks=(rec.streaks||[]).filter(s=>s.verdict!=="mixed"||s.sessions>=5).slice(0,6);
-  changeList(held,streaks.map(s=>li=>{
-    add(li,"span",s.name);chip(VERDICT,s.verdict,li,undefined,"sig sm");
-    add(li,"small",s.sessions+(s.sessions===1?" session":" sessions in a row"));
-  }),"No group has held one verdict for long.");
+    add(li,"span",nm(t));chip(SIG,t.from,li,undefined,"sig sm");add(li,"span","→","arrow");chip(SIG,t.to,li,undefined,"sig sm");
+  }),"No asset newly turned to money coming in or leaving over the week.");
 
   const p=rec.persistent||{};
   if(p.look_back_sessions>=10&&((p.inflow||[]).length||(p.outflow||[]).length)){
     const per=add(grid,"div",undefined,"card");
-    add(per,"div","Repeated week signals (at least "+p.at_least+" of the last "+p.look_back_sessions+" sessions)","k");
-    changeList(per,[...(p.inflow||[]).map(x=>["inflow",x]),...(p.outflow||[]).map(x=>["outflow",x])].map(([k,x])=>li=>{
-      add(li,"span",x.name);chip(SIG,k,li,undefined,"sig sm");add(li,"small",x.sessions+" of "+p.look_back_sessions);
+    add(per,"div","Same direction again and again (at least "+p.at_least+" of the last "+p.look_back_sessions+" sessions)","k");
+    changeList(per,[...(p.inflow||[]).map(x=>["inflow",x]),...(p.outflow||[]).map(x=>["outflow",x])].sort((x,y)=>ord(x[1])-ord(y[1])).map(([k,x])=>li=>{
+      add(li,"span",nm(x));chip(SIG,k,li,undefined,"sig sm");add(li,"small",x.sessions+" of "+p.look_back_sessions);
     }),"");
   }
 
-  add(body,"h3","Session by session");
-  const filters=add(body,"div",undefined,"filters");
-  add(filters,"span","Group verdicts over the","label");
+  add(body,"h3","Market mood, session by session");
   const host=add(body,"div",undefined,"strip");
-  let windowName="week";
-  const draw=()=>{
-    host.textContent="";
-    const t=add(host,"table"),hr=add(add(t,"thead"),"tr");
-    add(hr,"th","","rowh");
-    sessions.forEach(s=>{const th=add(hr,"th",shortDay(s.session));th.title=fmtDay(s.session,true)});
-    const tb=add(t,"tbody");
-    const toneRow=(label,key)=>{
-      const tr=add(tb,"tr");add(tr,"th",label,"rowh");
-      sessions.forEach((s,i)=>cellChip(REGIME_LABEL,s.tone[key],add(tr,"td",undefined,"cell"),
-        fmtDay(s.session,true)+" · "+label,i===sessions.length-1));
-    };
-    toneRow("Risk tone, month","month");toneRow("Risk tone, week","week");
-    for(const b of rec.buckets||[]){
-      const tr=add(tb,"tr");add(tr,"th",b.name,"rowh");
-      sessions.forEach((s,i)=>{
-        const v=((s.buckets||{})[b.id]||{})[windowName]||"not_enough_data";
-        cellChip(VERDICT,v,add(tr,"td",undefined,"cell"),fmtDay(s.session,true)+" · "+b.name,i===sessions.length-1);
-      });
-    }
-  };
-  [["week","week (5 sessions)"],["month","month (20 sessions)"]].forEach(([w,text])=>{
-    const btn=add(filters,"button",text);btn.type="button";btn.setAttribute("aria-pressed",String(w===windowName));
-    btn.addEventListener("click",()=>{windowName=w;filters.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===btn)));draw()});
+  const t=add(host,"table"),hr=add(add(t,"thead"),"tr");
+  add(hr,"th","","rowh");
+  sessions.forEach(s=>{const th=add(hr,"th",shortDay(s.session));th.title=fmtDay(s.session,true)});
+  const tb=add(t,"tbody");
+  [["Mood over the month","month"],["Mood over the week","week"]].forEach(([label,key])=>{
+    const tr=add(tb,"tr");add(tr,"th",label,"rowh");
+    sessions.forEach((s,i)=>cellChip(REGIME_LABEL,s.tone[key],add(tr,"td",undefined,"cell"),fmtDay(s.session,true)+" · "+label,i===sessions.length-1));
   });
-  draw();
   add(body,"p","Each column is one market session (weekend and holiday runs repeat the last session and are shown once). The outlined square is the latest. Hover or tap a square for its date and word. "+(rec.notice||""),"note");
+}
+/* ---------- today at a glance: plain words built only from the feed's own labels ---------- */
+const GROUP_PLAIN={markets:"Whole stock markets: US, India, China, Europe and others",
+  sectors:"Industries such as banks, technology and energy",
+  size_style:"Big versus small companies, fast-growing versus steady",
+  bonds:"Loans to governments and companies (bonds)",
+  currencies:"Dollar, rupee, euro, yen and pound",
+  metals:"Gold, silver and copper",energy:"Oil and natural gas",crypto:"Bitcoin and Ether",
+  real_estate:"Property companies (REITs)"};
+const SHORT_NAME={markets:"country stock markets",sectors:"industry sectors",size_style:"small companies and style funds",
+  bonds:"bonds",currencies:"currencies",metals:"metals",energy:"oil and gas",crypto:"crypto",real_estate:"property (REITs)"};
+const DIR={inflow_led:"in",outflow_led:"out",mixed:"mixed",not_enough_data:"na",not_applicable:"na"};
+function plainMeaning(b){
+  const w=DIR[b.windows.week.verdict],m=DIR[b.windows.month.verdict];
+  if(b.windows.week.verdict==="not_applicable")return "Currency data has no trading volume, so no in or out reading. See each currency under “Money flow by group”.";
+  let t;
+  if(w==="na"||m==="na")t="Not enough data yet for a clear reading.";
+  else if(w==="out"&&m==="out")t="Money has been leaving for the past month and is still leaving this week.";
+  else if(w==="in"&&m==="in")t="Money has been coming in for the past month and is still coming in this week.";
+  else if(m==="out"&&w==="in")t="Money left over the month but came back this week. A possible turn, not yet confirmed.";
+  else if(m==="in"&&w==="out")t="Money came in over the month but left this week. A possible turn, not yet confirmed.";
+  else if(m==="out")t="Money left over the month; this week the picture is mixed.";
+  else if(m==="in")t="Money came in over the month; this week the picture is mixed.";
+  else if(w==="out")t="Money started leaving this week after a mixed month.";
+  else if(w==="in")t="Money started coming in this week after a mixed month.";
+  else t="No clear direction this week or this month.";
+  if(b.trend==="improving")t+=" The latest days look better than the month.";
+  else if(b.trend==="weakening")t+=" The latest days look worse than the month.";
+  return t;
+}
+function joinWords(list){return list.length<=1?(list[0]||""):list.slice(0,-1).join(", ")+" and "+list[list.length-1]}
+function knowItem(icon,text){
+  const li=add($("know"),"li");add(li,"span",icon,"ic");add(li,"span",text);return li;
+}
+function renderToday(feed){
+  const know=$("know");know.textContent="";
+  const r=feed.regime,ro=feed.rotation;
+  if(r&&r.windows){
+    const mood=MOOD[r.label]||MOOD.not_enough_data,t=r.windows.month.tally||{};
+    knowItem(r.label==="risk_on"?"🟢":r.label==="risk_off"?"🟠":"⚪",
+      "Market mood is "+mood[0].toLowerCase()+": "+mood[1]+". "+(t.risk_on+t.risk_off+t.neutral>0?
+      (r.label==="risk_on"?t.risk_on:r.label==="risk_off"?t.risk_off:Math.max(t.risk_on||0,t.risk_off||0))+" of "+r.checks.length+
+      " simple checks point that way over the month.":""));
+  }
+  const rows=buildRows(feed.items);
+  rows.forEach(r=>r.ids.forEach(id=>{ROW_NAME[id]=r.name}));
+  const topRows=rows.filter(x=>x.tier);
+  const wk=r=>(r.sigItem&&r.sigItem.flow_windows.week.signal)||"not_available";
+  const inn=topRows.filter(x=>wk(x)==="inflow").map(x=>x.name),out=topRows.filter(x=>wk(x)==="outflow").map(x=>x.name);
+  knowItem("📥",inn.length?"In the watchlist, money is coming into "+joinWords(inn)+" this week.":"No watchlist asset shows money clearly coming in this week.");
+  knowItem("💸",out.length?"Money is leaving "+joinWords(out)+" this week.":"No watchlist asset shows money clearly leaving this week.");
+  const fd=fiiDrivers(feed),ft=fiiTally(fd);
+  if(ft.measured)knowItem("🇮🇳","Foreign money in India: "+ft.tail+" of "+ft.measured+" early signs help foreign buying right now, "+ft.head+" work against it. See “Early signs for foreign money”.");
+  const ev=nextEvents(feed,7);
+  if(ev.length){const {e,d}=ev[0];knowItem("📅","Next big date: "+e.name+", "+whenText(d).toLowerCase()+" ("+fmtDay(e.date,true)+"). "+(e.why||""))}
+  if(!know.children.length)knowItem("ℹ️","The summary appears after the next refresh.");
+
+  const wl=$("weeklist");wl.textContent="";
+  if(!ev.length)add(wl,"li","No listed reports or central bank meetings in the next 7 days.");
+  ev.forEach(({e,d})=>{
+    const li=add(wl,"li");add(li,"span",whenText(d),"d");
+    add(li,"strong",e.name+(e.importance==="high"?" ●":""));add(li,"span"," · "+fmtDay(e.date,true)+". "+(e.why||""));
+  });
+
+  renderWatch(rows);
+  renderFii(fd,ft);
+  renderCompanies(feed);
+  renderBottomLine(feed,ev);
+}
+function nextEvents(feed,days){
+  const c=feed.calendar;if(!c||!Array.isArray(c.events))return[];
+  return c.events.map(e=>({e,d:daysUntil(e.date)})).filter(x=>x.d>=0&&x.d<=days).sort((a,b)=>a.d-b.d);
+}
+function renderBottomLine(feed,ev){
+  const box=$("bottomline"),r=feed.regime;box.textContent="";
+  if(!r||!Array.isArray(feed.items)){box.hidden=true;return}
+  box.hidden=false;
+  add(box,"h3","📌 Summary");
+  const mood=MOOD[r.label]||MOOD.not_enough_data;
+  const top=buildRows(feed.items).filter(x=>x.tier);
+  const wk=r=>(r.sigItem&&r.sigItem.flow_windows.week.signal)||"";
+  const out=top.filter(x=>wk(x)==="outflow").map(x=>x.name),inn=top.filter(x=>wk(x)==="inflow").map(x=>x.name);
+  add(box,"p","The mood is "+mood[0].toLowerCase()+" ("+mood[1]+"). "+
+    (out.length?"Among the assets big funds move first, money is leaving "+joinWords(out)+" this week":"No watchlist asset shows clear selling this week")+
+    (inn.length?", and coming into "+joinWords(inn)+".":", and none shows money clearly coming in yet."));
+  const ft=fiiTally(fiiDrivers(feed));
+  if(ft.measured)add(box,"p","For foreign money in India, "+ft.tail+" of "+ft.measured+" early signs are tailwinds and "+ft.head+" are headwinds.");
+  const imp=(ev||[]).find(x=>x.e.importance==="high")||(ev||[])[0];
+  if(imp)add(box,"p","The next date that could change the picture: "+imp.e.name+" on "+fmtDay(imp.e.date,true)+".");
+  add(box,"small","Written by fixed rules from this page's own data. It describes what already happened. Not financial advice.");
+}
+function knowChanges(rec){
+  if(!rec||rec.schema!=="recent-1"||!rec.changes)return;
+  const nm=x=>ROW_NAME[x.id]||x.name;
+  const c=rec.changes,inn=(c.week_turned_inflow||[]).map(nm),out=(c.week_turned_outflow||[]).map(nm);
+  if(!inn.length&&!out.length)return;
+  const pick=l=>joinWords(l.slice(0,3))+(l.length>3?" and "+(l.length-3)+" more":"");
+  knowItem("🆕","Since the last trading day: "+(inn.length?pick(inn)+" turned to money coming in":"")+
+    (inn.length&&out.length?"; ":"")+(out.length?pick(out)+" turned to money leaving":"")+".");
+}
+
+/* ---------- smart money watchlist: one row per asset, fixed reading order (not a score) ---------- */
+const WATCH=[
+ {section:"World: where big global funds show their hand first"},
+ {name:"US long-term government bonds",ids:["us_treasury"],why:"Where big money hides when it is worried. The price rises when US interest rates fall, which tends to help money flow to India."},
+ {name:"US dollar",ids:["dollar","dollar_etf"],price:"dollar",sig:"dollar_etf",why:"A rising dollar usually pulls money out of emerging markets like India."},
+ {name:"S&P 500 (US stock market)",ids:["sp500"],why:"The world's biggest stock market. It sets the tone for every other market."},
+ {name:"Nasdaq 100 (big US tech)",ids:["nasdaq100"],why:"The main home of growth money: Apple, Microsoft, Nvidia and the like."},
+ {name:"Semiconductors (chip makers)",ids:["semis"],why:"The engine of the AI boom and the biggest driver of the Taiwan and Korea markets."},
+ {name:"US junk bonds",ids:["us_highyield"],why:"Loans to weaker companies. Big money sells these first when it gets nervous, often before shares fall."},
+ {name:"Gold",ids:["gold","gold_etf"],price:"gold",sig:"gold_etf",why:"The classic safe place. Buying of gold funds shows investors protecting themselves."},
+ {name:"Brent crude oil",ids:["brent","wti"],price:"brent",sig:"brent",why:"India imports most of its oil, so dearer oil weakens the rupee and pushes up prices."},
+ {name:"Copper",ids:["copper"],why:"Rises when factories are busy. An early read on world growth."},
+ {name:"Emerging markets fund (EEM)",ids:["em"],why:"When global funds add to or cut emerging markets as a whole, India's share moves with it."},
+ {name:"US fear gauge (VIX)",ids:["vix"],why:"Rises when US investors get nervous. Spikes often come with foreign selling in India."},
+ {name:"Bitcoin",ids:["bitcoin"],why:"The fastest-moving risky asset. It often shows appetite for risk fading or returning first."},
+ {section:"India: where foreign money shows up"},
+ {name:"India fund bought abroad (INDA)",ids:["india_etf"],why:"A US-listed fund that foreign investors buy to own Indian shares. The closest daily clue to foreign buying."},
+ {name:"US dollar to rupee",ids:["usdinr"],why:"A weaker rupee cuts foreign investors' returns, so they often sell when it slides. Down here means the rupee got stronger."},
+ {name:"Nifty 50",ids:["nifty50","niftybees"],price:"nifty50",sig:"niftybees",why:"India's 50 biggest companies. The money clue comes from the NIFTYBEES fund."},
+ {name:"Nifty Bank",ids:["niftybank","bankbees"],price:"niftybank",sig:"bankbees",why:"Banks are the biggest part of the Nifty and the largest foreign holding."},
+ {name:"Nifty IT",ids:["niftyit","itbees"],price:"niftyit",sig:"itbees",why:"Earns in dollars and depends on US tech spending. Foreign funds own a lot of it."},
+ {name:"India fear gauge (India VIX)",ids:["indiavix"],why:"Rises when Indian investors expect big swings."}];
+const FOLD=[
+ {name:"Silver",ids:["silver","silver_etf"],price:"silver",sig:"silver_etf"},
+ {name:"Euro",ids:["eurusd","euro_etf"],price:"eurusd",sig:"euro_etf"},
+ {name:"Japanese yen",ids:["usdjpy","yen_etf"],price:"yen_etf",sig:"yen_etf"},
+ {name:"British pound",ids:["gbpusd","pound_etf"],price:"gbpusd",sig:"pound_etf"}];
+const REST_NAME={china:"China stock market (FXI fund)",hongkong:"Hong Kong stock market",europe:"Euro area stock market (FEZ fund)",
+  japan:"Japan stock market",uk:"UK stock market",taiwan:"Taiwan stock market (EWT fund)",korea:"South Korea stock market (EWY fund)",
+  brazil:"Brazil stock market (EWZ fund)",russell2000:"US small companies (Russell 2000)",nifty500:"Nifty 500 (broad Indian market)",
+  niftymid:"Indian mid-size companies (Midcap 150 fund)",niftysmall:"Indian small companies (Smallcap 250 fund)",
+  ai_theme:"AI and big-data companies (AIQ fund)",global_reit:"Property companies outside the US (VNQI)",us_realestate:"US property companies",
+  us_credit:"US company bonds, good quality (LQD)",us_short_treasury:"US short-term government bonds (SHY)",
+  us_tips:"US inflation-protected bonds (TIPS)",em_bonds:"Emerging-market government bonds in dollars (EMB)",
+  usdcny:"US dollar to Chinese yuan",goldbees:"Gold bought by Indian investors (GOLDBEES, in rupees)",
+  naturalgas:"Natural gas",platinum:"Platinum",ethereum:"Ether (Ethereum)"};
+const CLASS={equity_market:"Stock market",india_sector:"India sector",style:"Company size or style",global_sector:"US or global sector",
+  bond:"Bonds",currency:"Currency",metal:"Metal",energy:"Energy",crypto:"Crypto",risk:"Fear gauge"};
+const CLASS_ORDER=["equity_market","india_sector","style","global_sector","bond","currency","metal","energy","crypto","risk"];
+function makeRow(def,byId,section){
+  const ids=def.ids.filter(id=>byId[id]);if(!ids.length)return null;
+  const hasSig=it=>it&&it.flow_windows&&it.flow_windows.status==="ok"&&it.flow_windows.week&&it.flow_windows.week.signal!=="not_available";
+  const sigItem=[def.sig,...ids].map(id=>byId[id]).find(hasSig)||null;
+  let priceItem=byId[def.price||ids[0]];
+  if(!(priceItem&&priceItem.flow_windows&&priceItem.flow_windows.status==="ok")&&sigItem)priceItem=sigItem;
+  return {tier:section,name:def.name||byId[ids[0]].item,why:def.why||"",ids,sigItem,priceItem,cls:byId[ids[0]].group};
+}
+function buildRows(items){
+  const byId=Object.fromEntries((items||[]).map(x=>[x.id,x]));
+  const rows=[],used=new Set();let section=null;
+  WATCH.forEach(d=>{if(d.section){section=d.section;return}
+    const r=makeRow(d,byId,section);if(r){rows.push(r);r.ids.forEach(i=>used.add(i))}});
+  const rest=[];
+  FOLD.forEach(d=>{const r=makeRow(d,byId,null);if(r){rest.push(r);r.ids.forEach(i=>used.add(i))}});
+  (items||[]).filter(x=>!used.has(x.id)).forEach(x=>{const r=makeRow({name:REST_NAME[x.id]||x.item,ids:[x.id]},byId,null);if(r)rest.push(r)});
+  const pos=r=>{const i=CLASS_ORDER.indexOf(r.cls);return i<0?99:i};
+  const order=Object.fromEntries((items||[]).map((x,i)=>[x.id,i]));
+  rest.sort((a,b)=>pos(a)-pos(b)||order[a.ids[0]]-order[b.ids[0]]);
+  return rows.concat(rest);
+}
+const ROW_NAME={};let LAST_ITEMS=[];
+const SW={inflow:"in",inflow_fading:"in",outflow:"out",outflow_fading:"out",unclear:"flat",not_available:"na"};
+const PW={up:"up",down:"down",flat:"flat",not_available:"not available"};
+function rowMeaning(r){
+  const s=r.sigItem;
+  if(!s){
+    const fw=r.priceItem&&r.priceItem.flow_windows;
+    if(fw&&fw.status==="ok")return "No trading-volume clue here, so only the price: "+PW[fw.week.price]+" this week and "+PW[fw.month.price]+" this month.";
+    const st=((r.priceItem&&r.priceItem.families&&r.priceItem.families.price_trend)||{}).state;
+    if(r.cls==="risk")return st==="supportive"?"The gauge is trending up: investors are getting more nervous.":
+      st==="opposing"?"The gauge is trending down: investors are calmer than before.":"No clear trend in the gauge: nerves are neither rising nor easing much.";
+    return "Not enough data for a reading yet.";
+  }
+  const fw=s.flow_windows,w=fw.week.signal,m=fw.month.signal,W=SW[w],M=SW[m];
+  const fading=w.endsWith("_fading")||m.endsWith("_fading");
+  let t;
+  if(W==="in"&&M==="in")t="Money coming in this week and over the month"+(fading?", partly on quieter trading.":".");
+  else if(W==="out"&&M==="out")t="Money leaving this week and over the month"+(fading?", partly on quieter trading, so the selling may be easing.":".");
+  else if(W==="in"&&M==="out")t="Money left over the month but came back this week. A possible turn, not yet confirmed.";
+  else if(W==="out"&&M==="in")t="Money came in over the month but left this week. A possible turn, not yet confirmed.";
+  else if(W==="in")t="Money started coming in this week after an unclear month.";
+  else if(W==="out")t="Money started leaving this week after an unclear month.";
+  else if(M==="in")t="Money came in over the month; this week is unclear.";
+  else if(M==="out")t="Money left over the month; this week is unclear.";
+  else t="No clear direction this week or this month.";
+  if(fw.trend==="improving")t+=" The latest days look better than the month.";
+  else if(fw.trend==="weakening")t+=" The latest days look worse than the month.";
+  return t;
+}
+function priceCell(r,td){
+  const fw=r.priceItem&&r.priceItem.flow_windows;
+  if(fw&&fw.status==="ok"){add(td,"span","Week "+(PRICE_ARROW[fw.week.price]||"–")+" · Month "+(PRICE_ARROW[fw.month.price]||"–"),"px");return}
+  const st=((r.priceItem&&r.priceItem.families&&r.priceItem.families.price_trend)||{}).state;
+  add(td,"span",st==="supportive"?"Trending up":st==="opposing"?"Trending down":"No clear trend","px");
+}
+function rowTable(host,rows,withRank){
+  host.textContent="";
+  if(!rows.length){add(host,"p","This list appears after the next refresh.","note");return}
+  const table=add(host,"table",undefined,"watch");
+  const hr=add(add(table,"thead"),"tr");
+  (withRank?["#","Asset and why it matters"]:["Asset","Kind"]).concat(["Latest day","This week","This month","Price","What it shows"]).forEach(h=>add(hr,"th",h));
+  const tb=add(table,"tbody");let sec=null,n=0;
+  rows.forEach(r=>{
+    if(withRank&&r.tier!==sec){sec=r.tier;const t=add(add(tb,"tr",undefined,"tier"),"td",sec);t.colSpan=7}
+    const tr=add(tb,"tr");
+    if(withRank)add(tr,"td",String(++n),"rk");
+    const nm=add(tr,"td",undefined,"nm");add(nm,"strong",r.name);
+    if(r.why)add(nm,"small",r.why,"why");
+    const syms=r.ids.map(id=>{const it=r.priceItem&&r.priceItem.id===id?r.priceItem:(r.sigItem&&r.sigItem.id===id?r.sigItem:null);return it?it.symbol:null}).filter(Boolean);
+    add(nm,"small","Measured with "+[...new Set(syms.length?syms:[r.ids.join(", ")])].join(" and "));
+    if(!withRank)add(tr,"td",CLASS[r.cls]||String(r.cls).replaceAll("_"," "));
+    WINDOWS.forEach(w=>{const td=add(tr,"td");
+      const sig=r.sigItem?r.sigItem.flow_windows[w].signal:"not_available";
+      chip(SIG,sig,td,w+": "+(SIG[sig]||SIG.not_available)[1])});
+    priceCell(r,add(tr,"td"));
+    add(tr,"td",rowMeaning(r),"plain");
+  });
+}
+function renderWatch(rows){
+  rowTable($("watch"),rows.filter(r=>r.tier),true);
+  rowTable($("rest"),rows.filter(r=>!r.tier),false);
+}
+
+/* ---------- early signs for foreign money in India: read from this page's own data ---------- */
+function macroAt(feed,id,daysBack){
+  const m=feed.macro&&feed.macro[id];if(!m||!m.latest||typeof m.latest.value!=="number")return null;
+  const recent=(Array.isArray(m.recent)?m.recent:[]).filter(x=>typeof x.value==="number").sort((a,b)=>a.observation_date<b.observation_date?-1:1);
+  const target=new Date(Date.parse(m.latest.observation_date+"T00:00:00Z")-daysBack*864e5).toISOString().slice(0,10);
+  const prev=[...recent].reverse().find(x=>x.observation_date<=target)||recent[0];
+  if(!prev||prev.observation_date===m.latest.observation_date)return null;
+  return {last:m.latest.value,lastDate:m.latest.observation_date,prev:prev.value,prevDate:prev.observation_date};
+}
+function firstMacro(feed,ids,days){for(const id of ids){const v=macroAt(feed,id,days);if(v)return v}return null}
+function priceDirs(it){const fw=it&&it.flow_windows;return fw&&fw.status==="ok"?[fw.week.price,fw.month.price]:null}
+function sigDirs(it){const fw=it&&it.flow_windows;return fw&&fw.status==="ok"?[SW[fw.week.signal],SW[fw.month.signal]]:null}
+function both(pair,a,b){return pair&&pair[0]===a&&pair[1]===b}
+function fiiDrivers(feed){
+  const byId=Object.fromEntries((feed.items||[]).map(x=>[x.id,x]));
+  const checks=Object.fromEntries(((feed.regime&&feed.regime.checks)||[]).map(c=>[c.id,c]));
+  const out=[];
+  const rate=(name,ids,why)=>{
+    const v=firstMacro(feed,ids,30);
+    if(!v){out.push({name,now:"No recent figure",effect:"na",why});return}
+    const d=v.last-v.prev;
+    out.push({name,now:v.last.toFixed(2)+"% now, "+(Math.abs(d)<0.005?"unchanged":(d>0?"up ":"down ")+Math.abs(d).toFixed(2)+" points")+" since "+fmtDay(v.prevDate),
+      effect:d<=-0.05?"tail":d>=0.05?"head":"flat",why});
+  };
+  rate("US 10-year interest rate",["UST_PAR_10Y","DGS10"],"Higher US rates make US bonds more attractive than Indian shares, so foreign money tends to leave India when they rise and return when they fall.");
+  rate("US 2-year interest rate",["UST_PAR_2Y","DGS2"],"Moves with what markets expect from the US Fed. Falling means more rate cuts are expected, which usually helps money flow to emerging markets.");
+  const dl=priceDirs(byId.dollar||byId.dollar_etf);
+  out.push({name:"US dollar",now:dl?"Price "+PW[dl[0]]+" this week, "+PW[dl[1]]+" this month":"No recent reading",
+    effect:!dl?"na":both(dl,"up","up")?"head":both(dl,"down","down")?"tail":"flat",
+    why:"When the dollar strengthens, global funds pull money back to the US and out of emerging markets."});
+  const fx=firstMacro(feed,["DEXINUS"],30);
+  if(fx){const pct=(fx.last-fx.prev)/fx.prev*100;
+    out.push({name:"Rupee against the dollar",now:"₹"+fx.last.toFixed(2)+" per dollar on "+fmtDay(fx.lastDate)+", against ₹"+fx.prev.toFixed(2)+" on "+fmtDay(fx.prevDate)+
+      " (rupee "+(pct<0?"stronger":"weaker")+" by "+Math.abs(pct).toFixed(1)+"%)",effect:pct<=-0.3?"tail":pct>=0.3?"head":"flat",
+      why:"A sliding rupee eats into foreign investors' returns, so they often sell ahead of it or because of it. A firm rupee invites them back."});}
+  else{const r=priceDirs(byId.usdinr);out.push({name:"Rupee against the dollar",now:r?"Dollar-to-rupee "+PW[r[0]]+" this week, "+PW[r[1]]+" this month":"No recent reading",
+    effect:!r?"na":both(r,"down","down")?"tail":both(r,"up","up")?"head":"flat",why:"A sliding rupee eats into foreign investors' returns."})}
+  const oil=priceDirs(byId.brent);
+  out.push({name:"Crude oil (Brent)",now:oil?"Price "+PW[oil[0]]+" this week, "+PW[oil[1]]+" this month":"No recent reading",
+    effect:!oil?"na":both(oil,"down","down")?"tail":both(oil,"up","up")?"head":"flat",
+    why:"India buys most of its oil abroad. Dearer oil widens the trade gap, weakens the rupee and raises inflation, which foreign funds dislike."});
+  const vote=(id,name,why,tailWord,headWord)=>{
+    const c=checks[id],m=c&&c.windows&&c.windows.month;
+    out.push({name,now:m?m.reading+" over the month":"No recent reading",effect:!m?"na":m.vote==="risk_on"?"tail":m.vote==="risk_off"?"head":"flat",why});
+  };
+  vote("fear","Fear gauges (US VIX and India VIX)","Rising fear makes global funds cut risky positions, and India is often sold in those moments.");
+  const em=sigDirs(byId.em);
+  out.push({name:"Money in the global emerging-markets fund (EEM)",now:em?"Week: "+(SIG[byId.em.flow_windows.week.signal]||[,"?"])[1]+", month: "+(SIG[byId.em.flow_windows.month.signal]||[,"?"])[1]:"No recent reading",
+    effect:!em?"na":(em[0]==="in"&&em[1]==="in")?"tail":(em[0]==="out"&&em[1]==="out")?"head":"flat",
+    why:"Many global funds buy or sell emerging markets as one basket. Money leaving that basket usually means selling in India too."});
+  const ind=sigDirs(byId.india_etf);
+  out.push({name:"Money in the India fund bought abroad (INDA)",now:ind?"Week: "+(SIG[byId.india_etf.flow_windows.week.signal]||[,"?"])[1]+", month: "+(SIG[byId.india_etf.flow_windows.month.signal]||[,"?"])[1]:"No recent reading",
+    effect:!ind?"na":(ind[0]==="in"&&ind[1]==="in")?"tail":(ind[0]==="out"&&ind[1]==="out")?"head":"flat",
+    why:"Foreign investors who want India specifically buy this fund. It trades in the US, so it often moves before India's own foreign-flow figures come out."});
+  vote("credit","Appetite for risk (junk bonds against government bonds)","When investors buy riskier company bonds, they usually also buy riskier markets like India.");
+  vote("copper_gold","World growth (copper against gold)","Copper doing better than gold points to stronger world growth, which tends to favour emerging markets.");
+  const pd=feed.positioning&&feed.positioning.entries&&feed.positioning.entries.dollar;
+  out.push({name:"Big fund managers' bets on the dollar (US futures report)",now:pd?(pd.state==="supportive"?"Increased":pd.state==="opposing"?"Cut":"Little changed")+" in the week to "+fmtDay(pd.observation_date):"No recent reading",
+    effect:!pd?"na":pd.state==="supportive"?"head":pd.state==="opposing"?"tail":"flat",
+    why:"Fund managers adding to dollar bets often comes before money leaves emerging markets. The report is weekly and a few days old."});
+  const W=macroAt(feed,"WALCL",28),T=macroAt(feed,"WTREGEN",28),R=macroAt(feed,"RRPONTSYD",28);
+  if(W&&T){const d=((W.last-W.prev)-(T.last-T.prev))/1000-(R?(R.last-R.prev):0);
+    out.push({name:"US central bank money in the system",now:(d>=0?"Up":"Down")+" about $"+Math.abs(d).toFixed(0)+" billion in four weeks to "+fmtDay(W.lastDate),
+      effect:d>25?"tail":d<-25?"head":"flat",
+      why:"When the US Fed and Treasury add money to the banking system, part of it finds its way to riskier markets, including India. This is the Fed's balance sheet minus the government's cash account and overnight parking."});}
+  else out.push({name:"US central bank money in the system",now:"No recent reading",effect:"na",why:"Part of the money the US Fed adds finds its way to riskier markets."});
+  const inst=feed.institutional_flows||{};
+  [["India–US interest-rate gap","Needs an Indian 10-year government bond yield source (RBI or CCIL), not connected yet.","A wider gap in India's favour draws foreign money into Indian bonds and often shares."],
+   ["Daily foreign buying and selling in India (NSDL and NSE figures)",inst.nse_automated_scraping==="disabled_by_terms"?"Not connected: NSE's terms do not allow automated reading. It needs an approved broker or data feed.":"Not connected yet.","The official record of what foreign funds actually did. It confirms the early signs above a day or more later."],
+   ["Index reviews (MSCI and FTSE)","Review dates are not on the calendar yet.","When India's weight in a global index changes, funds that copy the index must buy or sell on a known date."],
+   ["Profit forecasts and valuations of Indian companies","Not tracked yet.","When analysts raise India's profit forecasts, or India looks cheaper than other markets, foreign funds tend to add."]]
+   .forEach(([name,now,why])=>out.push({name,now,effect:"na",why,missing:true}));
+  return out;
+}
+function fiiTally(fd){
+  const m=fd.filter(x=>x.effect!=="na");
+  return {measured:m.length,tail:m.filter(x=>x.effect==="tail").length,head:m.filter(x=>x.effect==="head").length,flat:m.filter(x=>x.effect==="flat").length};
+}
+const WIND={tail:["▲ Tailwind","tail"],head:["▼ Headwind","head"],flat:["◆ Neutral","flat"],na:["Not measured yet","na"]};
+function renderFii(fd,ft){
+  const host=$("fii");host.textContent="";host.className="fii";
+  if(!ft.measured){add(host,"p","These signs appear after the next refresh.","note");return}
+  add(host,"p","Right now "+ft.tail+" of "+ft.measured+" measured signs are tailwinds for foreign buying of Indian shares, "+ft.head+" are headwinds and "+ft.flat+
+    (ft.flat===1?" is":" are")+" neutral. "+fd.filter(x=>x.missing).length+" more are listed at the end because this page cannot measure them yet.","tally");
+  const sc=add(host,"div",undefined,"scroller");const t=add(sc,"table");
+  const hr=add(add(t,"thead"),"tr");["Early sign","What the data shows now","For foreign buying of Indian shares","Why it matters"].forEach(h=>add(hr,"th",h));
+  const tb=add(t,"tbody");
+  fd.forEach(x=>{const tr=add(tb,"tr");add(add(tr,"td"),"strong",x.name);add(tr,"td",x.now);
+    const w=WIND[x.effect]||WIND.na;add(add(tr,"td"),"span",w[0],"wind "+w[1]);add(tr,"td",x.why)});
+  add(host,"p","Read from this page's own data with fixed rules: a rate move of 0.05 points or more, a rupee move of 0.3% or more, and a price or money-flow direction that agrees for both the week and the month. Anything smaller or split counts as neutral. Not financial advice.","note");
+}
+
+/* ---------- companies in the news ---------- */
+function renderCompanies(feed){
+  const host=$("companies");host.textContent="";
+  const m=feed.market_news;
+  if(!m||!Array.isArray(m.stories)||m.status==="disabled"||m.status==="unavailable"){add(host,"p","Company headlines appear when the news sources answer in a refresh.","note");return}
+  const by={};
+  m.stories.forEach(s=>(s.companies||[]).forEach(c=>(by[c]??=[]).push(s)));
+  const names=Object.keys(by).sort((a,b)=>by[b].length-by[a].length||a.localeCompare(b));
+  if(!names.length){add(host,"p","None of the tracked companies ("+((m.watchlist||[]).join(", ")||"none listed")+") was named in this refresh's headlines.","note");return}
+  const grid=add(host,"div",undefined,"colist");
+  names.forEach(n=>{
+    const list=by[n].slice().sort((a,b)=>String(b.seen_at_utc).localeCompare(String(a.seen_at_utc)));
+    const card=add(grid,"div",undefined,"card");
+    const h=add(card,"div");add(h,"span",n,"co");add(h,"span",list.length+(list.length===1?" story":" stories"),"n");
+    const s=list[0];const link=href(card,s.url,s.title);if(!link)add(card,"div",s.title,"hl");
+    const hours=(Date.now()-new Date(s.seen_at_utc).getTime())/36e5;
+    add(card,"small",s.publisher+(isNaN(hours)?"":" · "+ago(Math.max(0,hours))),"nmeta");
+  });
+}
+
+/* ---------- words explained ---------- */
+const GLOSSARY=[
+ ["Risk-on and risk-off","Risk-on: investors feel confident and buy riskier things like shares and crypto. Risk-off: they feel nervous and move to safer things like government bonds, gold and the US dollar."],
+ ["Inflow and outflow","Signs that money is coming in (price up on busier trading) or leaving (price down on busier trading). “Fading” means the move is happening on quieter trading, so it is losing strength."],
+ ["Trading volume","How many shares or units changed hands. A move on heavy volume has more money behind it than one on light volume."],
+ ["Rotation","Money moving out of one kind of investment and into another, for example from technology shares into bank shares."],
+ ["Bond and bond yield","A bond is a loan to a government or company. Its yield is the interest it pays. When yields rise, borrowing gets dearer and shares often feel pressure."],
+ ["Treasury","A bond issued by the US government. The 10-year Treasury rate is the world's main reference interest rate."],
+ ["Junk bonds","Loans to companies with weaker finances. They pay more interest but carry more risk. When they do better than government bonds, investors are feeling brave."],
+ ["The Fed and FOMC","The Fed is the US central bank. The FOMC is its committee that meets eight times a year to set the main US interest rate."],
+ ["Dot plot","A chart the Fed publishes showing where each member expects interest rates to go. Markets watch it for hints of rate cuts or rises."],
+ ["CPI, PCE and PPI","Inflation reports. CPI: prices people pay in shops. PCE: the Fed's preferred inflation measure. PPI: prices factories charge, an early hint for CPI."],
+ ["GDP","The total value of everything a country produces. It shows whether the economy is growing or shrinking."],
+ ["US dollar index (DXY)","The dollar's value against a basket of major currencies. A stronger dollar often hurts emerging markets like India."],
+ ["ETF","Exchange-traded fund: one share that holds a basket of investments, such as all of the Nifty 50 or all US banks."],
+ ["REIT","A company that owns rental property, such as offices or malls, and pays out most of its rent as dividends. It trades like a share."],
+ ["TLT","A popular fund of long-dated US government bonds. It rises when long-term interest rates fall."],
+ ["Index inclusion","When a company is added to an index such as the S&P 500, every fund that copies the index must buy it, which can push the price up before the date."],
+ ["Central bank balance sheet","Everything a central bank owns. When it buys bonds the balance sheet grows and money enters the system; when it shrinks, money is taken out."],
+ ["Money supply (M2)","Cash plus money in bank accounts. Fast growth can push prices up."],
+ ["FPI and DII","FPI: foreign funds investing in India. DII: Indian mutual funds, insurers and banks. Their buying and selling often moves Indian markets."],
+ ["CFTC futures positions","A weekly US report on whether big fund managers increased or cut their futures bets on markets like the S&P 500 or gold."],
+ ["Market breadth","Whether many shares are rising or only a few big ones. Broad rises are usually healthier."],
+ ["Fear gauge (VIX)","A measure of how much swing investors expect in US shares over the next month. High means nervous."],
+ ["Basis point","One hundredth of a percent. A rate rise of 25 basis points is 0.25%."],
+ ["Tailwind and headwind","A tailwind is an outside force that tends to help foreign money come into India, such as falling US interest rates. A headwind tends to push it out, such as a rising dollar."],
+ ["Smart money","Large professional investors such as global funds, pension funds and insurers. Their moves are slower to start but bigger, so they are worth watching."]];
+function renderGlossary(){
+  const g=$("gloss");g.textContent="";
+  GLOSSARY.forEach(([term,meaning])=>{const d=add(g,"div");add(d,"strong",term);add(d,"span",meaning)});
 }
 async function start(){
   let bannerShown=false;
@@ -1307,9 +1745,12 @@ async function start(){
     const feed=await response.json();
     if(feed.schema_version!=="1.0"||!Array.isArray(feed.items))throw Error("Unsupported feed schema");
     renderFreshness(feed.generated_at_utc);bannerShown=true;
-    $("status").textContent="As of "+feed.as_of_ist+" | "+feed.items.length+
-      " tracked proxies | health: "+feed.health.status+
-      " | observational data may be delayed and are not net fund flows.";
+    const asOf=new Date(feed.generated_at_utc);
+    $("status").textContent="Data as of "+(isNaN(asOf.getTime())?feed.as_of_ist:fmtIst(asOf)+" IST")+" · "+feed.items.length+
+      " markets and assets tracked · data check: "+({ok:"all sources read",degraded:"some sources missing, see Data quality"}[feed.health.status]||feed.health.status)+
+      ". Figures can lag by a trading day. Trading volume is a clue to money moving, not an exact count.";
+    LAST_ITEMS=feed.items;
+    renderToday(feed);
     renderRegime(feed);
     renderSummary(feed);
     renderEvents(feed);
@@ -1323,7 +1764,7 @@ async function start(){
     const h=await fetch("status.json",{cache:"no-store"}).then(x=>x.ok?x.json():null).catch(()=>null);
     renderHealth(h,feed);
     fetch("feed/v1/recent.json",{cache:"no-store"}).then(x=>x.ok?x.json():null)
-      .then(renderChanges).catch(()=>renderChanges(null));
+      .then(rec=>{renderChanges(rec);knowChanges(rec)}).catch(()=>renderChanges(null));
     loadHistory();
   }catch(e){
     if(!bannerShown)renderFreshness(null);
@@ -1332,6 +1773,7 @@ async function start(){
     $("healthbox").textContent=String(e);
   }
 }
+renderGlossary();
 start();
 </script>
 </body>

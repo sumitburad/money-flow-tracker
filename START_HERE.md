@@ -31,6 +31,24 @@ You do not need to read or write any code. This page lists every step that needs
 - **Session by session**: a row of small squares for the risk tone and for every group, one square per market session for the last 30 sessions, so you can see at a glance whether the mood is turning. A button switches the groups between the week and the month view. Each square has a symbol and a word as well as a colour; hover or tap it for the date.
 - It is built from the dashboard's own dated daily snapshots, so it needs no new data source and shows only words and counts, never prices or scores. It appears after the next scheduled refresh.
 
+## What is new on the dashboard (15 December 2026): plain words for everyone
+
+- **Today at a glance** (right under the mood banner): "What to know today" in five or six short lines, the dates to watch in the next 7 days, a **money map** with one row per group and a sentence saying what it means, and a **bottom line**. All of it is written by fixed rules from the dashboard's own data, never by a model, and never says buy or sell.
+- **Market mood** in one word (Confident, Cautious or Undecided) on top of the risk-on / risk-off banner.
+- Plain names everywhere: "Mostly in" and "Mostly out" instead of inflow-led and outflow-led, "Leaning up" and "Leaning down" instead of bullish and bearish, plain names for the interest-rate and central bank figures, and simpler section titles.
+- **Words explained**: a glossary of 23 terms (risk-on, Fed and FOMC, dot plot, CPI, dollar index, ETF, REIT, index inclusion and more). Dotted-underlined words show a short meaning when you hover or tap.
+- A clear **not financial advice** note at the top and bottom of the page.
+- The menu is split into **Start here** and **Go deeper**; every earlier section is still there.
+
+### Update: one list of assets instead of groups
+
+- **Smart money watchlist** at the top: one row per asset, in a fixed reading order. World first (US bonds, the dollar, the S&P 500, Nasdaq, chip makers, junk bonds, gold, oil, copper, emerging markets, the fear gauge, Bitcoin), then India (the India fund bought abroad, the rupee, Nifty 50, Nifty Bank, Nifty IT, India VIX). The order shows importance for reading money flow; it is not a score or a buy list.
+- **Every other asset, one row each**: everything else the page tracks. An asset tracked two ways (for example gold futures and a gold fund) appears once.
+- **Early signs for foreign money in India**: US rates, the dollar, the rupee, oil, fear gauges, emerging-market and India fund flows, risk appetite, fund managers' dollar bets and US central bank money, each marked as a tailwind or headwind. Four more signs that need new data sources are listed as not measured yet.
+- **Companies in the news**: the tracked companies named in recent headlines, with the latest story for each.
+- The old "money flow by group" section was removed, and the evidence cards now follow the same order without group headings.
+- The page now opens with a **Summary**, then what to know today, the dates to watch and **What changed**. "What changed" lists assets, not groups, in the same names and order as the asset list. The market mood checks and the longer written summary moved down to "Go deeper".
+
 ## One-time setup (about 10 minutes)
 
 ### Step 0 — Keep GitHub free: make the repository public (done)
