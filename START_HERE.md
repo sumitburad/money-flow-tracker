@@ -31,6 +31,15 @@ You do not need to read or write any code. This page lists every step that needs
 - **Session by session**: a row of small squares for the risk tone and for every group, one square per market session for the last 30 sessions, so you can see at a glance whether the mood is turning. A button switches the groups between the week and the month view. Each square has a symbol and a word as well as a colour; hover or tap it for the date.
 - It is built from the dashboard's own dated daily snapshots, so it needs no new data source and shows only words and counts, never prices or scores. It appears after the next scheduled refresh.
 
+## What is new on the dashboard (15 December 2026): plain words for everyone
+
+- **Today at a glance** (right under the mood banner): "What to know today" in five or six short lines, the dates to watch in the next 7 days, a **money map** with one row per group and a sentence saying what it means, and a **bottom line**. All of it is written by fixed rules from the dashboard's own data, never by a model, and never says buy or sell.
+- **Market mood** in one word (Confident, Cautious or Undecided) on top of the risk-on / risk-off banner.
+- Plain names everywhere: "Mostly in" and "Mostly out" instead of inflow-led and outflow-led, "Leaning up" and "Leaning down" instead of bullish and bearish, plain names for the interest-rate and central bank figures, and simpler section titles.
+- **Words explained**: a glossary of 23 terms (risk-on, Fed and FOMC, dot plot, CPI, dollar index, ETF, REIT, index inclusion and more). Dotted-underlined words show a short meaning when you hover or tap.
+- A clear **not financial advice** note at the top and bottom of the page.
+- The menu is split into **Start here** and **Go deeper**; every earlier section is still there.
+
 ## One-time setup (about 10 minutes)
 
 ### Step 0 — Keep GitHub free: make the repository public (done)

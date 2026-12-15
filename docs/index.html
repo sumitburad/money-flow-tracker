@@ -166,79 +166,131 @@ footer{color:#718394;font-size:12px;margin-top:30px;border-top:1px solid #dbe6ec
 .strip td.cell span{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:5px;font-size:11px;font-weight:700;border:1px solid transparent}
 .strip thead th{font-size:10.5px;color:var(--ink-muted);font-weight:500;text-align:center}
 .strip td.cell span.latest{outline:2px solid #145c90;outline-offset:1px}
+/* --- plain-language "start here" block (every colour also has a symbol and a word) --- */
+.disclaimer{background:#fff8e6;border:1px solid #f0d9a0;border-radius:10px;padding:10px 14px;font-size:13px;color:#5a4410;margin-bottom:14px;line-height:1.55}
+.disclaimer strong{color:#3d2e08}
+.navgroup{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0}
+.navgroup .label{font-size:12px;font-weight:700;color:var(--ink-muted);text-transform:uppercase;letter-spacing:.04em;margin-right:4px;min-width:84px}
+nav{flex-direction:column;flex-wrap:nowrap;gap:4px}
+.navgroup.deep a{background:#f7fafc}
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px;align-items:start}
+.today .card{padding:16px 18px}
+.today h3{font-size:16px;margin:0 0 10px}
+.know{margin:0;padding:0;list-style:none}
+.know li{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid #edf1f4;font-size:14px;line-height:1.55;color:#25384a}
+.know li:last-child{border-bottom:0}
+.know .ic{flex:none;width:26px;height:26px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-size:14px;background:#eef3f7}
+.mmap td,.mmap th{vertical-align:top}
+.mmap td.plain{font-size:13px;color:#25384a;line-height:1.5;min-width:240px}
+.mmap small{display:block;margin-top:3px;font-size:11.5px;color:var(--ink-muted);line-height:1.4}
+.weeklist{margin:0;padding:0;list-style:none}
+.weeklist li{padding:8px 0;border-bottom:1px solid #edf1f4;font-size:13.5px;line-height:1.5;color:#25384a}
+.weeklist li:last-child{border-bottom:0}
+.weeklist .d{display:inline-block;min-width:92px;font-weight:700;color:var(--ink)}
+.bottom{background:#112e42;color:#fff;border-radius:12px;padding:18px 20px;margin-top:14px}
+.bottom h3{margin:0 0 8px;font-size:16px;color:#fff}
+.bottom p{margin:6px 0;line-height:1.65;font-size:14.5px;color:#e3edf4}
+.bottom small{color:#b9cddb;display:block;margin-top:8px}
+.moodword{font-size:22px;font-weight:750;letter-spacing:-.015em;color:var(--ink)}
+.regime .rplain{font-size:15px;color:#25384a;margin:4px 0 0}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
+.gloss div{background:#fff;border:1px solid #dae4e9;border-radius:10px;padding:10px 13px;font-size:13px;line-height:1.55;color:#25384a}
+.gloss strong{display:block;color:var(--ink);font-size:13.5px;margin-bottom:2px}
+abbr[title]{text-decoration:underline dotted #8aa0b2;text-underline-offset:3px;cursor:help}
+.deep-divider{margin:40px 0 4px;padding-top:18px;border-top:2px solid #d8e2ea;font-size:13px;font-weight:700;color:var(--ink-muted);text-transform:uppercase;letter-spacing:.05em}
 </style>
 </head>
 <body>
 <header>
   <h1>Global Money-Flow Monitor</h1>
-  <p>Institutional research view • evidence before interpretation • no scores or rankings</p>
+  <p>Where money is moving around the world, in plain words • updated twice a day • facts first, no buy or sell calls</p>
 </header>
 <main>
   <div id="freshness" class="fresh" role="status" aria-live="polite">Checking when the data was last refreshed…</div>
   <div id="regime" class="regime" role="region" aria-label="Risk tone: risk-on or risk-off" hidden></div>
-  <div id="status" class="status" role="status">Loading source-checked observations…</div>
+  <div class="disclaimer"><strong>Information only, not financial advice.</strong> This page describes what markets have already done, using public data. It never tells you what to buy or sell. Talk to a registered adviser before you invest.</div>
+  <div id="status" class="status" role="status">Loading the latest data…</div>
   <nav aria-label="Dashboard sections">
-    <a href="#changes">What changed</a>
-    <a href="#summary">Executive summary</a>
-    <a href="#events">Coming events</a>
-    <a href="#flow">Money-flow windows</a>
-    <a href="#markets">Markets and sectors</a>
-    <a href="#rotation">Rotation checks</a>
-    <a href="#drivers">Policy drivers</a>
-    <a href="#marketnews">Market news</a>
-    <a href="#liquidity">Liquidity</a>
-    <a href="#institutions">Institutional flows</a>
-    <a href="#positioning">CFTC positioning</a>
-    <a href="#breadth">Breadth</a>
-    <a href="#history">Official history</a>
-    <a href="#health">Data quality</a>
+    <div class="navgroup"><span class="label">Start here</span>
+      <a href="#today">Today at a glance</a>
+      <a href="#changes">What changed</a>
+      <a href="#summary">Written summary</a>
+      <a href="#events">Coming dates</a>
+    </div>
+    <div class="navgroup deep"><span class="label">Go deeper</span>
+      <a href="#flow">Money flow by group</a>
+      <a href="#markets">Every item</a>
+      <a href="#rotation">Head-to-head</a>
+      <a href="#drivers">Central bank news</a>
+      <a href="#marketnews">Market news</a>
+      <a href="#liquidity">Rates and central bank money</a>
+      <a href="#institutions">India big-investor flows</a>
+      <a href="#positioning">Fund managers' futures</a>
+      <a href="#breadth">Many shares or a few?</a>
+      <a href="#history">Official history</a>
+      <a href="#glossary">Words explained</a>
+      <a href="#health">Data quality</a>
+    </div>
   </nav>
-  <section id="changes" hidden><h2>What changed and what is persisting</h2>
-    <p class="note">How the risk tone and each group's flow verdict have moved session by session, read from this dashboard's own dated daily snapshots. Words and counts only; it describes what already happened and is not a signal to buy or sell.</p>
+  <section id="today"><h2>Today at a glance</h2>
+    <p class="note">The short version: the mood of the markets, where money is going, and the dates to watch. Read this first; everything below is the detail behind it.</p>
+    <div class="today">
+      <div class="card"><h3>What to know today</h3><ul id="know" class="know"><li>Loading…</li></ul></div>
+      <div class="card"><h3>Dates to watch in the next 7 days</h3><ul id="weeklist" class="weeklist"><li>Loading…</li></ul></div>
+    </div>
+    <h3 style="margin:20px 0 10px;font-size:16px">Money map: where money is going, group by group</h3>
+    <p class="note">Each row is a family of investments. <strong>▲ Inflow</strong> means prices rose while trading got busier, a sign money is coming in. <strong>▼ Outflow</strong> means prices fell while trading got busier, a sign money is leaving. These are clues from <abbr title="How many shares or units changed hands. Busier trading on a rise or fall suggests real money behind the move.">trading volume</abbr>, not an exact count of money moved.</p>
+    <div id="moneymap" class="scroller"></div>
+    <div id="bottomline" class="bottom" hidden></div>
+  </section>
+  <section id="changes" hidden><h2>What changed since the last trading day</h2>
+    <p class="note">What turned, and what keeps repeating, day after day. Built from this page's own daily records. It describes what already happened; it is not a signal to buy or sell.</p>
     <div id="changes-body"></div>
   </section>
-  <section id="summary"><h2>Executive summary</h2>
+  <section id="summary"><h2>Written summary</h2>
     <div id="summary-box" class="summary">Loading the summary…</div>
   </section>
-  <section id="events"><h2>Coming events</h2>
-    <p class="note">Dates of releases and meetings that often move markets (inflation data, the Fed). Only dates are shown, never a forecast of the result. Dates can change, so confirm on the official site before relying on one.</p>
+  <section id="events"><h2>Coming dates that can move markets</h2>
+    <p class="note">Reports and meetings that often move prices, such as US <abbr title="Consumer Price Index: how fast prices in shops are rising (inflation).">inflation (CPI)</abbr> and the <abbr title="The US central bank. It sets the main interest rate at its FOMC meetings, eight times a year.">Fed's</abbr> interest-rate decisions. Only dates are shown, never a guess at the result. Dates can change, so confirm on the official site before relying on one.</p>
     <div id="events-body" class="evgrid">Loading the calendar…</div>
     <div id="events-notes"></div>
   </section>
-  <section id="flow"><h2>Money-flow windows and rotation</h2>
-    <p class="note">The rule: <strong>price up on rising volume = inflow</strong> (money appears to be coming in); price down on rising volume = outflow. A move on thinning volume is marked “fading”. Each item is checked for the latest day, the week (5 sessions against the 5 before) and the month (20 against the 20 before), then rolled up by asset class and sector to show where money is rotating. Volume is a trading-activity proxy, not a measured fund flow. Only categories are shown, because the free price source cannot be republished.</p>
+  <div class="deep-divider">Go deeper: the detail behind the summary</div>
+  <section id="flow"><h2>Money flow by group: day, week and month</h2>
+    <p class="note">The rule: <strong>price up while trading gets busier = inflow</strong> (money seems to be coming in); price down while trading gets busier = outflow. A move on quieter trading is marked “fading”, meaning the push is losing strength. Each item is checked for the latest day, the week (last 5 trading days against the 5 before) and the month (last 20 against the 20 before), then grouped to show where money is <abbr title="Money moving out of one kind of investment and into another.">rotating</abbr>. Trading volume is a clue, not an exact count of money moved. Only words are shown, not prices, because the free price source cannot be republished.</p>
     <div id="flow-body">Loading flow windows…</div>
   </section>
-  <section id="markets"><h2>Asset and market flow map</h2>
-    <p class="note">A direction label requires written rule agreement. Volume participation is a proxy, not a measure of institutional net inflow. Expand each entry to inspect Data and Reading.</p>
+  <section id="markets"><h2>Every item, one by one</h2>
+    <p class="note">Each card is one market, sector or asset. “Leaning up” or “leaning down” appears only when several independent checks agree. D, W and M show the day, week and month money-flow clue. Open a card to see the evidence and its source.</p>
     <div id="grouped"></div>
   </section>
-  <section id="rotation"><h2>Cross-market rotation checks</h2>
+  <section id="rotation"><h2>Head-to-head: which side looks stronger?</h2>
     <div class="grid" id="rotations"></div>
-    <p class="note">These are label comparisons, not claims that one market funded another.</p>
+    <p class="note">Each pair compares two places money could go. It shows how each side looks, not proof that money moved from one to the other.</p>
   </section>
-  <section id="drivers"><h2>Headline and policy drivers</h2>
+  <section id="drivers"><h2>Central bank news (US Fed and European Central Bank)</h2>
     <div class="grid" id="news"></div>
-    <p class="note">Headlines are observations. Market impact remains unconfirmed until independently checked against subsequent price observations.</p>
+    <p class="note">Official announcements from the central banks. A headline is news, not proof that it moved prices.</p>
   </section>
   <section id="marketnews"><h2>Market and company news</h2>
     <p class="note">Headlines from major business publishers' own news feeds, shown as published with a link to the publisher. They explain what is in the news, such as a company's results. A headline is not proof that it moved a price, and nothing here is advice.</p>
     <div id="mnews-body">Loading headlines…</div>
     <div id="mnews-notes"></div>
   </section>
-  <section id="liquidity"><h2>Official macro and liquidity observations</h2>
+  <section id="liquidity"><h2>Interest rates and central bank money</h2>
+    <p class="note">Official figures that shape how easy money is to borrow. Higher <abbr title="The interest rate a government bond pays. When it rises, borrowing gets dearer across the economy.">bond yields</abbr> usually make borrowing dearer. A growing central bank <abbr title="Everything a central bank owns. When it grows, the bank is adding money to the system; when it shrinks, it is taking money out.">balance sheet</abbr> usually means more money in the system.</p>
     <div id="macro" class="scroller"></div>
   </section>
-  <section id="institutions"><h2>Institutional cash flows — permissioned data only</h2>
-    <p class="note">NSE provisional trading activity is not final NSDL FPI investment flow. Unknown access or license means data unavailable, never estimated.</p>
+  <section id="institutions"><h2>India big-investor flows (FPI and DII)</h2>
+    <p class="note">How much foreign funds (<abbr title="Foreign Portfolio Investors: overseas funds that buy Indian shares and bonds.">FPI</abbr>) and Indian institutions (<abbr title="Domestic Institutional Investors: Indian mutual funds, insurers and banks.">DII</abbr>) bought or sold. Shown only when an authorised source is connected; nothing is estimated. Below these are the central bank money checks for each region.</p>
     <div class="grid" id="institutional-records"></div>
   </section>
-  <section id="positioning"><h2>CFTC futures positioning</h2>
-    <p class="note">Weekly U.S. futures asset-manager positioning; not equity cash flows or stock recommendations.</p>
+  <section id="positioning"><h2>What big fund managers hold in futures</h2>
+    <p class="note">Every week the US regulator (<abbr title="Commodity Futures Trading Commission: the US regulator that publishes who holds futures contracts.">CFTC</abbr>) publishes whether large fund managers added or cut their bets in futures. “Supportive” means their bets grew in the same direction as the market; “opposing” means they cut them. It does not say why they did it.</p>
     <div id="cftc-records" class="grid"></div>
   </section>
-  <section id="breadth"><h2>Market breadth proxies</h2>
-    <p class="note">Relative equal-weight ETF performance is not the share of individual constituents advancing.</p>
+  <section id="breadth"><h2>Are many shares rising, or just a few big ones?</h2>
+    <p class="note">This compares a fund that holds every company in equal amounts with the normal index, where giants like Apple weigh most. If the equal-weight fund does better, the rise is broad (healthy); if it lags, a few big names are doing the lifting. It is an <abbr title="Exchange-traded fund: a fund that holds a basket of shares and trades on the stock market like one share.">ETF</abbr> comparison, not a count of every share.</p>
     <div id="breadth-records" class="grid"></div>
   </section>
   <section id="history"><h2>Official history</h2>
@@ -246,8 +298,12 @@ footer{color:#718394;font-size:12px;margin-top:30px;border-top:1px solid #dbe6ec
     <div class="filters" id="history-filters" hidden></div>
     <div id="history-body"></div>
   </section>
-  <section id="health"><h2>Data health and provenance</h2><div id="healthbox" class="status"></div></section>
-  <footer>Public research information only, not an instruction to transact. Human approval required for publication under a personal or company identity. The underlying daily data feed is versioned at <a href="feed/v1/latest.json">feed/v1/latest.json</a>.</footer>
+  <section id="glossary"><h2>Words explained</h2>
+    <p class="note">Plain meanings of the terms on this page and in market news.</p>
+    <div id="gloss" class="gloss"></div>
+  </section>
+  <section id="health"><h2>Data quality and sources</h2><div id="healthbox" class="status"></div></section>
+  <footer><strong>Not financial advice.</strong> Public research information only, for learning. It is not a recommendation or an instruction to buy or sell anything. Markets can fall as well as rise. Human approval is required before anything here is published under a personal or company name. The underlying daily data feed is versioned at <a href="feed/v1/latest.json">feed/v1/latest.json</a>.</footer>
 </main>
 <script>
 "use strict";
@@ -263,20 +319,23 @@ function href(parent,url,text){
   const a=add(parent,"a",text||"Source");
   a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a;
 }
+const PLAIN_LABEL={Bullish:"▲ Leaning up",Bearish:"▼ Leaning down"};
 function statePill(value){
   const cls=value==="Bullish"?"bullish":value==="Bearish"?"bearish":"mixed";
-  const e=document.createElement("span");e.className="pill "+cls;e.textContent=value;return e;
+  const e=document.createElement("span");e.className="pill "+cls;
+  e.textContent=PLAIN_LABEL[value]||"◆ No clear lean";e.title="Rule label: "+value;return e;
 }
+const PLAIN_TAG={Strengthening:"getting stronger",Weakening:"getting weaker",Steady:"steady"};
 function renderRecord(item,parent){
   const card=add(parent,"article",undefined,"card");
   add(card,"h3",item.item);
-  add(card,"div",[item.region,item.group,item.symbol].join(" · "),"meta");
+  add(card,"div",[item.region,String(item.group).replaceAll("_"," "),item.symbol].join(" · "),"meta");
   const line=add(card,"div",undefined,"badge-line");
   line.append(statePill(item.label));
-  add(line,"span",item.tag+" · "+item.agreement+" agreement","tag");
+  add(line,"span",(PLAIN_TAG[item.tag]||item.tag)+" · checks agree: "+item.agreement,"tag");
   flowMini(item,card);
   const details=add(card,"details");
-  add(details,"summary","Inspect evidence and source dates");
+  add(details,"summary","See the evidence and where it came from");
   for(const [family,entry] of Object.entries(item.families||{})){
     const row=add(details,"div",undefined,"family");
     add(row,"strong",family.replaceAll("_"," ")+" — "+entry.state);
@@ -284,7 +343,7 @@ function renderRecord(item,parent){
     if(entry.observed_at)add(row,"small","Observed: "+entry.observed_at);
     if(entry.source)href(row,entry.source," Open source");
   }
-  add(details,"p","Reading: "+item.label+" by predefined rules; not a trading recommendation.");
+  add(details,"p","Reading: "+(PLAIN_LABEL[item.label]||"no clear lean").replace(/^\S+ /,"")+", set by fixed rules. Not a trading recommendation.");
 }
 function renderGroups(items){
   const groups={};
@@ -311,9 +370,8 @@ function renderRotation(items){
     add(card,"h3",title);
     const first=byId[a],second=byId[b];
     if(!first||!second){add(card,"p","Data unavailable");continue;}
-    add(card,"p",first.item+": "+first.label);
-    add(card,"p",second.item+": "+second.label);
-    add(card,"small","Reading: directional confirmation must be reviewed independently.");
+    for(const x of [first,second]){const p=add(card,"p");p.append(x.item+": ");p.append(statePill(x.label))}
+    add(card,"small","Shows how each side looks today; it does not prove money moved between them.");
   }
 }
 function renderNews(drivers){
@@ -325,18 +383,31 @@ function renderNews(drivers){
     href(c,n.url,"Original release");
   }
 }
+const MACRO_PLAIN={
+  DGS2:["US 2-year government bond rate","What markets expect from Fed rates over the next two years."],
+  DGS10:["US 10-year government bond rate","Sets the tone for home loans and company borrowing worldwide."],
+  UST_PAR_2Y:["US 2-year rate (Treasury's own figure)","Same idea as above, from the US Treasury."],
+  UST_PAR_10Y:["US 10-year rate (Treasury's own figure)","Same idea as above, from the US Treasury."],
+  WALCL:["US Fed balance sheet ($ millions)","Growing means the Fed is adding money to the system."],
+  WTREGEN:["US government's cash account ($ millions)","When it rises, cash is drained from banks and markets."],
+  RRPONTSYD:["Cash parked at the Fed overnight ($ billions)","Spare cash in the system with nowhere better to go."],
+  M2SL:["US money supply, M2 ($ billions)","Cash plus bank deposits; more of it can push up prices."],
+  DEXINUS:["Rupees per US dollar","Higher means a weaker rupee."],
+  ECB_ILM_TOTAL_ASSETS:["European Central Bank balance sheet (€ millions)","Growing means more money in Europe's system."],
+  BOJ_TOTAL_ASSETS:["Bank of Japan balance sheet (¥100 millions)","Growing means more money in Japan's system."]};
 function renderMacro(macro){
   const table=add($("macro"),"table");
   const head=add(table,"thead");const tr=add(head,"tr");
-  ["Official series","Observed value","Unit","Observation date","Freshness","Source"].forEach(t=>add(tr,"th",t));
+  ["What it is","Latest value","Unit","Date of the figure","Is it current?","Source"].forEach(t=>add(tr,"th",t));
   const body=add(table,"tbody");
   for(const [id,s] of Object.entries(macro||{})){
     const row=add(body,"tr");
-    add(row,"td",id);
+    const name=add(row,"td"),pm=MACRO_PLAIN[id];
+    add(name,"strong",pm?pm[0]:id);add(name,"small",pm?pm[1]+" ("+id+")":"");
     add(row,"td",s.latest?.value ?? "Data unavailable");
-    add(row,"td",s.unit==="percent_per_annum"?"% per annum":"See source");
+    add(row,"td",s.unit==="percent_per_annum"||/^(DGS|UST_PAR)/.test(id)?"% a year":"as named");
     add(row,"td",s.latest?.observation_date ?? "Data unavailable");
-    add(row,"td",s.freshness==="current"?"Current":"Stale — not for live decisions",s.freshness==="stale"?"warn":"");
+    add(row,"td",s.freshness==="current"?"✓ Current":"! Old figure, do not rely on it for today",s.freshness==="stale"?"warn":"");
     const cell=add(row,"td");href(cell,s.source,s.mirror?"Fed (via DBnomics)":"Official source");
   }
   if(!Object.keys(macro||{}).length)add($("macro"),"p","Official macro data unavailable.");
@@ -397,9 +468,9 @@ function renderAdvanced(feed){
 const SIG={inflow:["▲","Inflow","sig-in"],inflow_fading:["△","Inflow fading","sig-in2"],
   outflow:["▼","Outflow","sig-out"],outflow_fading:["▽","Outflow fading","sig-out2"],
   unclear:["◇","Unclear","sig-flat"],not_available:["–","No volume","sig-na"]};
-const VERDICT={inflow_led:["▲","Inflow-led","sig-in"],outflow_led:["▼","Outflow-led","sig-out"],
+const VERDICT={inflow_led:["▲","Mostly in","sig-in"],outflow_led:["▼","Mostly out","sig-out"],
   mixed:["◆","Mixed","sig-flat"],not_enough_data:["–","Not enough data","sig-na"],
-  not_applicable:["•","Read each member","sig-na"]};
+  not_applicable:["•","See each one","sig-na"]};
 const TREND={improving:["↗","Improving","t-up"],weakening:["↘","Weakening","t-down"],
   steady:["→","Steady","t-flat"],mixed:["↔","Mixed","t-flat"],not_available:["–","Not measurable","t-na"]};
 const WINDOWS=["day","week","month"];
@@ -428,9 +499,11 @@ function renderSummary(feed){
   else add(top,"span","• Rule-based summary · no AI was used in this refresh","badge rules");
   const when=s.generated_at_utc?new Date(s.generated_at_utc):null;
   if(when&&!isNaN(when.getTime()))add(top,"small","Written "+fmtIst(when)+" IST");
-  add(box,"h3",s.headline);
-  add(box,"p",s.rotation_view);
-  add(box,"p",s.drivers_view);
+  const plain=t=>String(t||"").replace(/outflow-led/g,"mostly money leaving").replace(/inflow-led/g,"mostly money coming in")
+    .replace(/risk-off/g,"risk-off (playing safe)").replace(/risk-on/g,"risk-on (taking risk)");
+  add(box,"h3",plain(s.headline));
+  add(box,"p",plain(s.rotation_view));
+  add(box,"p",plain(s.drivers_view));
   if(Array.isArray(s.watch)&&s.watch.length){
     add(box,"strong","Watch next");
     const list=add(box,"ul");s.watch.forEach(w=>add(list,"li",w));
@@ -576,6 +649,8 @@ const REGIME_LABEL={risk_on:["▲","Risk-on","sig-in"],risk_off:["▼","Risk-off
   mixed:["◆","Mixed","sig-flat"],not_enough_data:["–","Not enough data","sig-na"]};
 const REGIME_VOTE={risk_on:["▲","Risk-on","sig-in"],risk_off:["▼","Risk-off","sig-out"],
   neutral:["◇","Neutral","sig-flat"],not_available:["–","No data","sig-na"]};
+const MOOD={risk_on:["Confident","investors are taking more risk"],risk_off:["Cautious","investors are playing safe"],
+  mixed:["Undecided","no clear mood"],not_enough_data:["Not clear yet","too little data"]};
 const REGIME_MEANING={
   risk_on:"investors look comfortable owning riskier things such as shares and crypto",
   risk_off:"investors look defensive and are favouring safer things such as government bonds, gold and the US dollar",
@@ -600,6 +675,11 @@ function renderRegime(feed){
   const r=feed.regime;
   if(!r||!r.windows||!r.windows.week||!r.windows.month||!Array.isArray(r.checks)){box.hidden=true;return}
   box.hidden=false;box.className="regime "+(REGIME_LABEL[r.label]?r.label:"not_enough_data");
+  const mood=MOOD[r.label]||MOOD.not_enough_data;
+  const top=add(box,"div");
+  add(top,"span","Market mood: ","rtitle");add(top,"span",mood[0],"moodword");
+  add(box,"p","This month "+mood[1]+(r.short_term_label===r.label?", and this week agrees.":
+    "; this week the reading is "+(MOOD[r.short_term_label]||MOOD.not_enough_data)[0].toLowerCase()+"."),"rplain");
   const head=add(box,"div",undefined,"rhead");
   add(head,"span","Risk tone","rtitle");
   const month=add(head,"span",undefined,"rpair");
@@ -616,7 +696,7 @@ function renderRegime(feed){
     votesText(r.windows.week.tally,r.checks.length)+". The month reading means "+(REGIME_MEANING[r.label]||REGIME_MEANING.not_enough_data)+
     ". Risk-on is not a signal to buy and risk-off is not a signal to sell; it only describes how markets behaved.");
   const details=add(box,"details");
-  add(details,"summary","See the "+r.checks.length+" checks behind this");
+  add(details,"summary","See the "+r.checks.length+" simple checks behind the mood");
   const wrap=add(details,"div",undefined,"scroller");
   const table=add(wrap,"table",undefined,"rtable");
   const hr=add(add(table,"thead"),"tr");
@@ -1299,6 +1379,141 @@ function renderChanges(rec){
   draw();
   add(body,"p","Each column is one market session (weekend and holiday runs repeat the last session and are shown once). The outlined square is the latest. Hover or tap a square for its date and word. "+(rec.notice||""),"note");
 }
+/* ---------- today at a glance: plain words built only from the feed's own labels ---------- */
+const GROUP_PLAIN={markets:"Whole stock markets: US, India, China, Europe and others",
+  sectors:"Industries such as banks, technology and energy",
+  size_style:"Big versus small companies, fast-growing versus steady",
+  bonds:"Loans to governments and companies (bonds)",
+  currencies:"Dollar, rupee, euro, yen and pound",
+  metals:"Gold, silver and copper",energy:"Oil and natural gas",crypto:"Bitcoin and Ether",
+  real_estate:"Property companies (REITs)"};
+const SHORT_NAME={markets:"country stock markets",sectors:"industry sectors",size_style:"small companies and style funds",
+  bonds:"bonds",currencies:"currencies",metals:"metals",energy:"oil and gas",crypto:"crypto",real_estate:"property (REITs)"};
+const DIR={inflow_led:"in",outflow_led:"out",mixed:"mixed",not_enough_data:"na",not_applicable:"na"};
+function plainMeaning(b){
+  const w=DIR[b.windows.week.verdict],m=DIR[b.windows.month.verdict];
+  if(b.windows.week.verdict==="not_applicable")return "Currency data has no trading volume, so no in or out reading. See each currency under “Money flow by group”.";
+  let t;
+  if(w==="na"||m==="na")t="Not enough data yet for a clear reading.";
+  else if(w==="out"&&m==="out")t="Money has been leaving for the past month and is still leaving this week.";
+  else if(w==="in"&&m==="in")t="Money has been coming in for the past month and is still coming in this week.";
+  else if(m==="out"&&w==="in")t="Money left over the month but came back this week. A possible turn, not yet confirmed.";
+  else if(m==="in"&&w==="out")t="Money came in over the month but left this week. A possible turn, not yet confirmed.";
+  else if(m==="out")t="Money left over the month; this week the picture is mixed.";
+  else if(m==="in")t="Money came in over the month; this week the picture is mixed.";
+  else if(w==="out")t="Money started leaving this week after a mixed month.";
+  else if(w==="in")t="Money started coming in this week after a mixed month.";
+  else t="No clear direction this week or this month.";
+  if(b.trend==="improving")t+=" The latest days look better than the month.";
+  else if(b.trend==="weakening")t+=" The latest days look worse than the month.";
+  return t;
+}
+function joinWords(list){return list.length<=1?(list[0]||""):list.slice(0,-1).join(", ")+" and "+list[list.length-1]}
+function knowItem(icon,text){
+  const li=add($("know"),"li");add(li,"span",icon,"ic");add(li,"span",text);return li;
+}
+function renderToday(feed){
+  const know=$("know");know.textContent="";
+  const r=feed.regime,ro=feed.rotation;
+  if(r&&r.windows){
+    const mood=MOOD[r.label]||MOOD.not_enough_data,t=r.windows.month.tally||{};
+    knowItem(r.label==="risk_on"?"🟢":r.label==="risk_off"?"🟠":"⚪",
+      "Market mood is "+mood[0].toLowerCase()+": "+mood[1]+". "+(t.risk_on+t.risk_off+t.neutral>0?
+      (r.label==="risk_on"?t.risk_on:r.label==="risk_off"?t.risk_off:Math.max(t.risk_on||0,t.risk_off||0))+" of "+r.checks.length+
+      " simple checks point that way over the month.":""));
+  }
+  const nameOf=id=>SHORT_NAME[id]||id;
+  if(ro&&ro.moves){
+    const out=(ro.moves.week.out_of||[]).map(nameOf),inn=(ro.moves.week.into||[]).map(nameOf);
+    knowItem("💸",out.length?"This week money is leaving "+joinWords(out)+".":"No group shows money clearly leaving this week.");
+    knowItem("📥",inn.length?"This week money is coming into "+joinWords(inn)+".":"No group shows money clearly coming in this week, so investors are mostly waiting.");
+    const better=ro.buckets.filter(b=>b.trend==="improving").map(b=>nameOf(b.id));
+    const worse=ro.buckets.filter(b=>b.trend==="weakening").map(b=>nameOf(b.id));
+    if(better.length||worse.length)knowItem("🔄",(better.length?"The latest days look better than the month for "+joinWords(better)+".":"")+
+      (worse.length?(better.length?" ":"")+"The latest days look worse for "+joinWords(worse)+".":""));
+  }
+  const ev=nextEvents(feed,7);
+  if(ev.length){const {e,d}=ev[0];knowItem("📅","Next big date: "+e.name+", "+whenText(d).toLowerCase()+" ("+fmtDay(e.date,true)+"). "+(e.why||""))}
+  if(!know.children.length)knowItem("ℹ️","The summary appears after the next refresh.");
+
+  const wl=$("weeklist");wl.textContent="";
+  if(!ev.length)add(wl,"li","No listed reports or central bank meetings in the next 7 days.");
+  ev.forEach(({e,d})=>{
+    const li=add(wl,"li");add(li,"span",whenText(d),"d");
+    add(li,"strong",e.name+(e.importance==="high"?" ●":""));add(li,"span"," · "+fmtDay(e.date,true)+". "+(e.why||""));
+  });
+
+  const map=$("moneymap");map.textContent="";
+  if(!ro||!Array.isArray(ro.buckets)){add(map,"p","The money map appears after the next refresh.","note");return}
+  const table=add(map,"table",undefined,"mmap");
+  const hr=add(add(table,"thead"),"tr");
+  ["Group","This week","This month","Latest days vs month","What it means"].forEach(h=>add(hr,"th",h));
+  const tb=add(table,"tbody");
+  ro.buckets.forEach(b=>{
+    const tr=add(tb,"tr");
+    const g=add(tr,"td");add(g,"strong",b.name);add(g,"small",GROUP_PLAIN[b.id]||"");
+    ["week","month"].forEach(w=>chip(VERDICT,b.windows[w].verdict,add(tr,"td"),tally(b.windows[w].counts)));
+    chip(TREND,b.trend,add(tr,"td"),"Compares the latest days with the month","trend");
+    add(tr,"td",plainMeaning(b),"plain");
+  });
+  renderBottomLine(feed,ev);
+}
+function nextEvents(feed,days){
+  const c=feed.calendar;if(!c||!Array.isArray(c.events))return[];
+  return c.events.map(e=>({e,d:daysUntil(e.date)})).filter(x=>x.d>=0&&x.d<=days).sort((a,b)=>a.d-b.d);
+}
+function renderBottomLine(feed,ev){
+  const box=$("bottomline"),r=feed.regime,ro=feed.rotation;box.textContent="";
+  if(!r||!ro){box.hidden=true;return}
+  box.hidden=false;
+  add(box,"h3","📌 Bottom line");
+  const mood=MOOD[r.label]||MOOD.not_enough_data;
+  const out=(ro.moves.week.out_of||[]).map(id=>SHORT_NAME[id]||id),inn=(ro.moves.week.into||[]).map(id=>SHORT_NAME[id]||id);
+  add(box,"p","The mood is "+mood[0].toLowerCase()+" ("+mood[1]+"). "+
+    (out.length?"Money is leaving "+joinWords(out)+" this week":"No group shows clear selling this week")+
+    (inn.length?", and coming into "+joinWords(inn)+".":", and nothing shows money clearly coming in yet."));
+  const imp=(ev||[]).find(x=>x.e.importance==="high")||(ev||[])[0];
+  if(imp)add(box,"p","The next date that could change the picture: "+imp.e.name+" on "+fmtDay(imp.e.date,true)+".");
+  add(box,"small","Written by fixed rules from this page's own data. It describes what already happened. Not financial advice.");
+}
+function knowChanges(rec){
+  if(!rec||rec.schema!=="recent-1"||!rec.changes)return;
+  const c=rec.changes,inn=(c.week_turned_inflow||[]).map(x=>x.name),out=(c.week_turned_outflow||[]).map(x=>x.name);
+  if(!inn.length&&!out.length)return;
+  const pick=l=>joinWords(l.slice(0,3))+(l.length>3?" and "+(l.length-3)+" more":"");
+  knowItem("🆕","Since the last trading day: "+(inn.length?pick(inn)+" turned to money coming in":"")+
+    (inn.length&&out.length?"; ":"")+(out.length?pick(out)+" turned to money leaving":"")+".");
+}
+
+/* ---------- words explained ---------- */
+const GLOSSARY=[
+ ["Risk-on and risk-off","Risk-on: investors feel confident and buy riskier things like shares and crypto. Risk-off: they feel nervous and move to safer things like government bonds, gold and the US dollar."],
+ ["Inflow and outflow","Signs that money is coming in (price up on busier trading) or leaving (price down on busier trading). “Fading” means the move is happening on quieter trading, so it is losing strength."],
+ ["Trading volume","How many shares or units changed hands. A move on heavy volume has more money behind it than one on light volume."],
+ ["Rotation","Money moving out of one kind of investment and into another, for example from technology shares into bank shares."],
+ ["Bond and bond yield","A bond is a loan to a government or company. Its yield is the interest it pays. When yields rise, borrowing gets dearer and shares often feel pressure."],
+ ["Treasury","A bond issued by the US government. The 10-year Treasury rate is the world's main reference interest rate."],
+ ["Junk bonds","Loans to companies with weaker finances. They pay more interest but carry more risk. When they do better than government bonds, investors are feeling brave."],
+ ["The Fed and FOMC","The Fed is the US central bank. The FOMC is its committee that meets eight times a year to set the main US interest rate."],
+ ["Dot plot","A chart the Fed publishes showing where each member expects interest rates to go. Markets watch it for hints of rate cuts or rises."],
+ ["CPI, PCE and PPI","Inflation reports. CPI: prices people pay in shops. PCE: the Fed's preferred inflation measure. PPI: prices factories charge, an early hint for CPI."],
+ ["GDP","The total value of everything a country produces. It shows whether the economy is growing or shrinking."],
+ ["US dollar index (DXY)","The dollar's value against a basket of major currencies. A stronger dollar often hurts emerging markets like India."],
+ ["ETF","Exchange-traded fund: one share that holds a basket of investments, such as all of the Nifty 50 or all US banks."],
+ ["REIT","A company that owns rental property, such as offices or malls, and pays out most of its rent as dividends. It trades like a share."],
+ ["TLT","A popular fund of long-dated US government bonds. It rises when long-term interest rates fall."],
+ ["Index inclusion","When a company is added to an index such as the S&P 500, every fund that copies the index must buy it, which can push the price up before the date."],
+ ["Central bank balance sheet","Everything a central bank owns. When it buys bonds the balance sheet grows and money enters the system; when it shrinks, money is taken out."],
+ ["Money supply (M2)","Cash plus money in bank accounts. Fast growth can push prices up."],
+ ["FPI and DII","FPI: foreign funds investing in India. DII: Indian mutual funds, insurers and banks. Their buying and selling often moves Indian markets."],
+ ["CFTC futures positions","A weekly US report on whether big fund managers increased or cut their futures bets on markets like the S&P 500 or gold."],
+ ["Market breadth","Whether many shares are rising or only a few big ones. Broad rises are usually healthier."],
+ ["Fear gauge (VIX)","A measure of how much swing investors expect in US shares over the next month. High means nervous."],
+ ["Basis point","One hundredth of a percent. A rate rise of 25 basis points is 0.25%."]];
+function renderGlossary(){
+  const g=$("gloss");g.textContent="";
+  GLOSSARY.forEach(([term,meaning])=>{const d=add(g,"div");add(d,"strong",term);add(d,"span",meaning)});
+}
 async function start(){
   let bannerShown=false;
   try{
@@ -1307,9 +1522,11 @@ async function start(){
     const feed=await response.json();
     if(feed.schema_version!=="1.0"||!Array.isArray(feed.items))throw Error("Unsupported feed schema");
     renderFreshness(feed.generated_at_utc);bannerShown=true;
-    $("status").textContent="As of "+feed.as_of_ist+" | "+feed.items.length+
-      " tracked proxies | health: "+feed.health.status+
-      " | observational data may be delayed and are not net fund flows.";
+    const asOf=new Date(feed.generated_at_utc);
+    $("status").textContent="Data as of "+(isNaN(asOf.getTime())?feed.as_of_ist:fmtIst(asOf)+" IST")+" · "+feed.items.length+
+      " markets and assets tracked · data check: "+({ok:"all sources read",degraded:"some sources missing, see Data quality"}[feed.health.status]||feed.health.status)+
+      ". Figures can lag by a trading day. Trading volume is a clue to money moving, not an exact count.";
+    renderToday(feed);
     renderRegime(feed);
     renderSummary(feed);
     renderEvents(feed);
@@ -1323,7 +1540,7 @@ async function start(){
     const h=await fetch("status.json",{cache:"no-store"}).then(x=>x.ok?x.json():null).catch(()=>null);
     renderHealth(h,feed);
     fetch("feed/v1/recent.json",{cache:"no-store"}).then(x=>x.ok?x.json():null)
-      .then(renderChanges).catch(()=>renderChanges(null));
+      .then(rec=>{renderChanges(rec);knowChanges(rec)}).catch(()=>renderChanges(null));
     loadHistory();
   }catch(e){
     if(!bannerShown)renderFreshness(null);
@@ -1332,6 +1549,7 @@ async function start(){
     $("healthbox").textContent=String(e);
   }
 }
+renderGlossary();
 start();
 </script>
 </body>
