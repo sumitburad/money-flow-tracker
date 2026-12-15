@@ -40,6 +40,14 @@ You do not need to read or write any code. This page lists every step that needs
 - A clear **not financial advice** note at the top and bottom of the page.
 - The menu is split into **Start here** and **Go deeper**; every earlier section is still there.
 
+### Update: one list of assets instead of groups
+
+- **Smart money watchlist** at the top: one row per asset, in a fixed reading order. World first (US bonds, the dollar, the S&P 500, Nasdaq, chip makers, junk bonds, gold, oil, copper, emerging markets, the fear gauge, Bitcoin), then India (the India fund bought abroad, the rupee, Nifty 50, Nifty Bank, Nifty IT, India VIX). The order shows importance for reading money flow; it is not a score or a buy list.
+- **Every other asset, one row each**: everything else the page tracks. An asset tracked two ways (for example gold futures and a gold fund) appears once.
+- **Early signs for foreign money in India**: US rates, the dollar, the rupee, oil, fear gauges, emerging-market and India fund flows, risk appetite, fund managers' dollar bets and US central bank money, each marked as a tailwind or headwind. Four more signs that need new data sources are listed as not measured yet.
+- **Companies in the news**: the tracked companies named in recent headlines, with the latest story for each.
+- The old "money flow by group" section was removed, and the evidence cards now follow the same order without group headings.
+
 ## One-time setup (about 10 minutes)
 
 ### Step 0 — Keep GitHub free: make the repository public (done)
