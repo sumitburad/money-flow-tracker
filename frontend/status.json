@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2026-12-16T21:06:13.381297+05:30",
+  "as_of_ist": "2026-12-17T04:31:16.395122+05:30",
   "run_slot": "backup",
-  "completed_at_utc": "2026-12-16T15:41:41.827067+00:00",
+  "completed_at_utc": "2026-12-16T23:08:19.025284+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
   "status": "degraded",
@@ -52,10 +52,10 @@
     }
   },
   "cftc_markets_with_evidence": [
-    "sp500",
-    "us_treasury",
     "dollar",
-    "nasdaq100"
+    "us_treasury",
+    "nasdaq100",
+    "sp500"
   ],
   "institutional_flow_status": "not_configured",
   "ai_classification": {
@@ -166,14 +166,10 @@
     "no_ai_is_not_model_inference": false
   },
   "flow_windows": {
-    "items_with_signal": 55,
+    "items_with_signal": 59,
     "items_in_rotation": 61,
     "items_without_volume": [
-      "nifty50",
-      "niftybank",
-      "niftyit",
-      "nifty500",
-      "hongkong",
+      "uk",
       "dollar",
       "usdinr",
       "eurusd",
@@ -207,16 +203,17 @@
     "status": "ok",
     "fred": {
       "status": "ok",
-      "rows_seen": 506,
+      "rows_seen": 460,
       "unmatched_releases": [
         "cpi",
         "ppi",
-        "jobs"
+        "jobs",
+        "retail"
       ]
     },
-    "events": 4,
+    "events": 3,
     "advisories": [
-      "No upcoming FRED date was found for: cpi, ppi, jobs. Check the release names in config/events.yaml against FRED."
+      "No upcoming FRED date was found for: cpi, ppi, jobs, retail. Check the release names in config/events.yaml against FRED."
     ]
   },
   "market_news": {
@@ -227,8 +224,8 @@
     "articles_seen": 400,
     "from_listed_publishers": 400,
     "kept": 36,
-    "company_stories": 14,
-    "seconds": 10.5,
+    "company_stories": 15,
+    "seconds": 10.6,
     "slowest_answer_seconds": 0.4,
     "errors": [],
     "advisories": [],
@@ -241,14 +238,14 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 6
+          "usable": 9
         },
         {
           "id": "cnbc_earnings",
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 2
+          "usable": 3
         },
         {
           "id": "cnbc_technology",
@@ -269,7 +266,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 10
+          "usable": 8
         },
         {
           "id": "wsj_markets",
@@ -337,8 +334,8 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 112,
-      "same_headline_again": 23
+      "older_than_limit": 110,
+      "same_headline_again": 25
     },
     "top_other_sites": []
   },
@@ -347,14 +344,12 @@
     "providers_tried": [
       "gemini"
     ],
-    "rejected_answers": 1,
-    "reasons": [
-      "gemini: no answer within 75 seconds"
-    ],
+    "rejected_answers": 0,
+    "reasons": [],
     "ai_configured": true,
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-3.5-flash"
+      "gemini-flash-latest"
     ],
     "free_pool": [
       "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -429,13 +424,19 @@
     "model_results": [
       {
         "model": "gemini-3.5-flash",
-        "accepted": 11,
+        "accepted": 10,
         "rejected": 0,
         "empty": 0
       },
       {
         "model": "nvidia/nemotron-3-ultra-550b-a55b",
         "accepted": 5,
+        "rejected": 0,
+        "empty": 0
+      },
+      {
+        "model": "gemini-flash-latest",
+        "accepted": 1,
         "rejected": 0,
         "empty": 0
       }

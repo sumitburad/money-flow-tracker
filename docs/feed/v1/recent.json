@@ -917,15 +917,15 @@
   },
   {
    "session": "2026-12-16",
-   "run_day": "2026-12-16",
+   "run_day": "2026-12-17",
    "tone": {
     "month": "risk_off",
     "week": "risk_off"
    },
    "buckets": {
     "markets": {
-     "week": "outflow_led",
-     "month": "outflow_led"
+     "week": "mixed",
+     "month": "mixed"
     },
     "sectors": {
      "week": "outflow_led",
@@ -967,6 +967,20 @@
   "tone": [],
   "groups": [
    {
+    "id": "markets",
+    "name": "Country and regional markets",
+    "window": "week",
+    "from": "outflow_led",
+    "to": "mixed"
+   },
+   {
+    "id": "markets",
+    "name": "Country and regional markets",
+    "window": "month",
+    "from": "outflow_led",
+    "to": "mixed"
+   },
+   {
     "id": "sectors",
     "name": "Equity sectors and themes",
     "window": "week",
@@ -1004,8 +1018,14 @@
     "to": "outflow"
    },
    {
-    "id": "silver_etf",
-    "name": "Silver (ETF proxy)",
+    "id": "copper",
+    "name": "Copper",
+    "from": "outflow_fading",
+    "to": "outflow"
+   },
+   {
+    "id": "silver",
+    "name": "Silver",
     "from": "outflow_fading",
     "to": "outflow"
    },
@@ -1024,6 +1044,12 @@
    {
     "id": "us_staples",
     "name": "US consumer staples",
+    "from": "outflow_fading",
+    "to": "outflow"
+   },
+   {
+    "id": "us_healthcare",
+    "name": "US healthcare",
     "from": "outflow_fading",
     "to": "outflow"
    },
@@ -1067,16 +1093,16 @@
    "sessions": 6
   },
   {
-   "id": "markets",
-   "name": "Country and regional markets",
-   "verdict": "outflow_led",
-   "sessions": 2
-  },
-  {
    "id": "real_estate",
    "name": "Real estate (REITs)",
    "verdict": "outflow_led",
    "sessions": 2
+  },
+  {
+   "id": "markets",
+   "name": "Country and regional markets",
+   "verdict": "mixed",
+   "sessions": 1
   },
   {
    "id": "energy",
@@ -1098,7 +1124,7 @@
    {
     "id": "naturalgas",
     "name": "Natural gas",
-    "sessions": 10
+    "sessions": 9
    },
    {
     "id": "dollar_etf",
@@ -1116,11 +1142,6 @@
     "id": "brent",
     "name": "Brent crude",
     "sessions": 9
-   },
-   {
-    "id": "pound_etf",
-    "name": "British pound (ETF proxy)",
-    "sessions": 6
    },
    {
     "id": "us_financials",
