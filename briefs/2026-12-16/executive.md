@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-16T18:55:54.472346+05:30
+# Global Money-Flow Brief | 2026-12-16T21:06:13.381297+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Capital faces pressure across equity regions and sectors over recent windows as risk appetite remains suppressed, while government bonds present pockets of steady inflow
+Cross-asset flows weaken as equity sectors experience outflows
 
-Across the day, week and month windows, money flows appear to be weakening overall. The broader risk tone is risk-off across both weekly and monthly measures. Outflows dominate Country and regional markets, Equity sectors and themes, Size and style, and Real estate (REITs) across the day and week. Pockets of strength are visible in US short-term Treasuries and US long Treasury proxy over the week, alongside Nifty Pharma ETF (PHARMABEES). Over the month, outflow persists across Nasdaq 100, Semiconductors, and US growth stocks.
+Across the day, week and month windows, money appears to be moving out of equities, size and style, and real estate, while overall participation trends are weakening. Country and regional markets, along with equity sectors and themes such as US technology and US financials, are seeing money leave across short and longer timeframes. Bonds and credit present a mixed picture with participation shifting toward US long Treasury proxy assets. Risk tone is risk-off across both weekly and monthly horizons.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: risk-off over the last month and risk-off over the last week.
@@ -14,9 +14,9 @@ Risk tone, from a checklist of market groups: risk-off over the last month and r
 **Data — supportive evidence:**
 - No qualifying directional signal; data may be incomplete.
 **Data — opposing evidence:**
-- China equities proxy: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FXI/history/)
+- China equities proxy: Bearish (Steady); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FXI/history/)
 - Euro area equities proxy: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FEZ/history/)
-- Emerging markets: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/EEM/history/)
+- Emerging markets: Bearish (Steady); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/EEM/history/)
 
 ## What is driving it
 - Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank — unconfirmed; [source](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm)
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: risk-off over the last month and r
 - US economic growth (GDP): 2026-12-23 (in 7 days). Date from FRED's release calendar.
 - Fed interest-rate decision (FOMC): 2027-01-27 (in 42 days). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-16T18:55:54.472346+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-16T21:06:13.381297+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
