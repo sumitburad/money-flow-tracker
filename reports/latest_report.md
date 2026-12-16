@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-16T06:10:56.870365+05:30
+# Global Money-Flow Brief | 2026-12-16T12:16:51.865280+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Money flows show broad weekly departures across regional equities, tech sectors and real estate, while government paper attracts demand as overall sentiment remains distinctly risk-off across both weekly and monthly horizons.
+Broad money flow remains mixed as capital leaves equity sectors, size and style factors, and real estate, while overall risk tone remains defensive.
 
-The prevailing risk tone is risk-off across both the week and the month, showing steady defensive posture. Outflows led weekly activity across Country and regional markets, Equity sectors and themes, Size and style, and Real estate (REITs). Size and style and Metals display improving trajectories despite recent pressure, while overall participation remains mixed. Weekly departures concentrated in China equities proxy, Taiwan equities (ETF proxy), US technology, and US high-yield credit proxy, whereas money moved into US long Treasury proxy and US short-term Treasuries.
+Money flow displays a steady overall trend while remaining mixed across the day, week, and month windows. Over weekly and monthly periods, capital moves out of equity sectors and themes, size and style factors, and real estate. US small-cap stocks, US growth stocks, and US technology experience outflows, whereas US long Treasury proxy and natural gas attract weekly inflows. Size and style trends are improving. The risk tone is risk-off.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: risk-off over the last month and risk-off over the last week.
@@ -14,9 +14,9 @@ Risk tone, from a checklist of market groups: risk-off over the last month and r
 **Data — supportive evidence:**
 - No qualifying directional signal; data may be incomplete.
 **Data — opposing evidence:**
-- China equities proxy: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FXI/history/)
-- Hong Kong equities: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/%5EHSI/history/)
+- China equities proxy: Bearish (Steady); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FXI/history/)
 - Euro area equities proxy: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FEZ/history/)
+- Emerging markets: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/EEM/history/)
 
 ## What is driving it
 - Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank — unconfirmed; [source](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm)
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: risk-off over the last month and r
 - US economic growth (GDP): 2026-12-23 (in 7 days). Date from FRED's release calendar.
 - Fed interest-rate decision (FOMC): 2027-01-27 (in 42 days). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-16T06:10:56.870365+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-16T12:16:51.865280+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._

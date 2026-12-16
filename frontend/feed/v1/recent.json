@@ -878,7 +878,7 @@
    },
    "buckets": {
     "markets": {
-     "week": "outflow_led",
+     "week": "mixed",
      "month": "mixed"
     },
     "sectors": {
@@ -921,13 +921,6 @@
   "tone": [],
   "groups": [
    {
-    "id": "markets",
-    "name": "Country and regional markets",
-    "window": "week",
-    "from": "mixed",
-    "to": "outflow_led"
-   },
-   {
     "id": "real_estate",
     "name": "Real estate (REITs)",
     "window": "week",
@@ -937,6 +930,12 @@
   ],
   "week_turned_inflow": [
    {
+    "id": "india_etf",
+    "name": "India equities (US-listed ETF)",
+    "from": "inflow_fading",
+    "to": "inflow"
+   },
+   {
     "id": "us_treasury",
     "name": "US long Treasury proxy",
     "from": "inflow_fading",
@@ -944,12 +943,6 @@
    }
   ],
   "week_turned_outflow": [
-   {
-    "id": "ai_theme",
-    "name": "AI and big-data theme",
-    "from": "outflow_fading",
-    "to": "outflow"
-   },
    {
     "id": "china",
     "name": "China equities proxy",
@@ -969,21 +962,9 @@
     "to": "outflow"
    },
    {
-    "id": "silver_etf",
-    "name": "Silver (ETF proxy)",
-    "from": "outflow_fading",
-    "to": "outflow"
-   },
-   {
-    "id": "korea",
-    "name": "South Korea equities (ETF proxy)",
-    "from": "outflow_fading",
-    "to": "outflow"
-   },
-   {
-    "id": "taiwan",
-    "name": "Taiwan equities (ETF proxy)",
-    "from": "outflow_fading",
+    "id": "sp500",
+    "name": "S&P 500",
+    "from": "unclear",
     "to": "outflow"
    },
    {
@@ -999,20 +980,8 @@
     "to": "outflow"
    },
    {
-    "id": "us_staples",
-    "name": "US consumer staples",
-    "from": "outflow_fading",
-    "to": "outflow"
-   },
-   {
     "id": "us_realestate",
     "name": "US real estate",
-    "from": "unclear",
-    "to": "outflow"
-   },
-   {
-    "id": "us_technology",
-    "name": "US technology",
     "from": "unclear",
     "to": "outflow"
    }
@@ -1038,6 +1007,12 @@
    "sessions": 13
   },
   {
+   "id": "markets",
+   "name": "Country and regional markets",
+   "verdict": "mixed",
+   "sessions": 12
+  },
+  {
    "id": "crypto",
    "name": "Crypto",
    "verdict": "mixed",
@@ -1056,12 +1031,6 @@
    "sessions": 2
   },
   {
-   "id": "markets",
-   "name": "Country and regional markets",
-   "verdict": "outflow_led",
-   "sessions": 1
-  },
-  {
    "id": "real_estate",
    "name": "Real estate (REITs)",
    "verdict": "outflow_led",
@@ -1075,7 +1044,7 @@
    {
     "id": "naturalgas",
     "name": "Natural gas",
-    "sessions": 9
+    "sessions": 10
    },
    {
     "id": "dollar_etf",
