@@ -1,6 +1,6 @@
 {
  "schema": "recent-1",
- "latest_session": "2026-12-15",
+ "latest_session": "2026-12-16",
  "notice": "Built from the dashboard's own dated daily snapshots. Words and counts only. It describes what already happened and is not a signal to buy or sell.",
  "buckets": [
   {
@@ -871,6 +871,52 @@
   },
   {
    "session": "2026-12-15",
+   "run_day": "2026-12-15",
+   "tone": {
+    "month": "risk_off",
+    "week": "risk_off"
+   },
+   "buckets": {
+    "markets": {
+     "week": "outflow_led",
+     "month": "outflow_led"
+    },
+    "sectors": {
+     "week": "mixed",
+     "month": "outflow_led"
+    },
+    "size_style": {
+     "week": "outflow_led",
+     "month": "outflow_led"
+    },
+    "bonds": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "currencies": {
+     "week": "not_applicable",
+     "month": "not_applicable"
+    },
+    "metals": {
+     "week": "mixed",
+     "month": "outflow_led"
+    },
+    "energy": {
+     "week": "outflow_led",
+     "month": "mixed"
+    },
+    "crypto": {
+     "week": "mixed",
+     "month": "outflow_led"
+    },
+    "real_estate": {
+     "week": "outflow_led",
+     "month": "outflow_led"
+    }
+   }
+  },
+  {
+   "session": "2026-12-16",
    "run_day": "2026-12-16",
    "tone": {
     "month": "risk_off",
@@ -917,44 +963,47 @@
   }
  ],
  "changes": {
-  "since": "2026-12-14",
+  "since": "2026-12-15",
   "tone": [],
   "groups": [
    {
-    "id": "real_estate",
-    "name": "Real estate (REITs)",
+    "id": "markets",
+    "name": "Country and regional markets",
+    "window": "week",
+    "from": "outflow_led",
+    "to": "mixed"
+   },
+   {
+    "id": "markets",
+    "name": "Country and regional markets",
+    "window": "month",
+    "from": "outflow_led",
+    "to": "mixed"
+   },
+   {
+    "id": "sectors",
+    "name": "Equity sectors and themes",
     "window": "week",
     "from": "mixed",
     "to": "outflow_led"
-   }
-  ],
-  "week_turned_inflow": [
-   {
-    "id": "india_etf",
-    "name": "India equities (US-listed ETF)",
-    "from": "inflow_fading",
-    "to": "inflow"
    },
    {
-    "id": "us_treasury",
-    "name": "US long Treasury proxy",
-    "from": "inflow_fading",
-    "to": "inflow"
+    "id": "sectors",
+    "name": "Equity sectors and themes",
+    "window": "month",
+    "from": "outflow_led",
+    "to": "mixed"
+   },
+   {
+    "id": "energy",
+    "name": "Energy commodities",
+    "window": "week",
+    "from": "outflow_led",
+    "to": "mixed"
    }
   ],
+  "week_turned_inflow": [],
   "week_turned_outflow": [
-   {
-    "id": "china",
-    "name": "China equities proxy",
-    "from": "inflow",
-    "to": "outflow"
-   },
-   {
-    "id": "em",
-    "name": "Emerging markets",
-    "from": "unclear",
-    "to": "outflow"
-   },
    {
     "id": "niftyit",
     "name": "Nifty IT",
@@ -962,26 +1011,8 @@
     "to": "outflow"
    },
    {
-    "id": "sp500",
-    "name": "S&P 500",
-    "from": "unclear",
-    "to": "outflow"
-   },
-   {
-    "id": "uk",
-    "name": "UK equities",
-    "from": "not_available",
-    "to": "outflow"
-   },
-   {
-    "id": "us_communications",
-    "name": "US communications",
-    "from": "inflow",
-    "to": "outflow"
-   },
-   {
-    "id": "us_realestate",
-    "name": "US real estate",
+    "id": "psubnkbees",
+    "name": "PSU Bank ETF (PSUBNKBEES)",
     "from": "unclear",
     "to": "outflow"
    }
@@ -989,50 +1020,50 @@
  },
  "streaks": [
   {
-   "id": "energy",
-   "name": "Energy commodities",
-   "verdict": "mixed",
-   "sessions": 19
-  },
-  {
    "id": "bonds",
    "name": "Bonds and credit",
    "verdict": "mixed",
-   "sessions": 13
+   "sessions": 14
   },
   {
    "id": "metals",
    "name": "Metals",
    "verdict": "mixed",
-   "sessions": 13
-  },
-  {
-   "id": "markets",
-   "name": "Country and regional markets",
-   "verdict": "mixed",
-   "sessions": 12
+   "sessions": 14
   },
   {
    "id": "crypto",
    "name": "Crypto",
    "verdict": "mixed",
-   "sessions": 5
+   "sessions": 6
   },
   {
    "id": "size_style",
    "name": "Size and style",
    "verdict": "outflow_led",
-   "sessions": 5
-  },
-  {
-   "id": "sectors",
-   "name": "Equity sectors and themes",
-   "verdict": "outflow_led",
-   "sessions": 2
+   "sessions": 6
   },
   {
    "id": "real_estate",
    "name": "Real estate (REITs)",
+   "verdict": "outflow_led",
+   "sessions": 2
+  },
+  {
+   "id": "markets",
+   "name": "Country and regional markets",
+   "verdict": "mixed",
+   "sessions": 1
+  },
+  {
+   "id": "energy",
+   "name": "Energy commodities",
+   "verdict": "mixed",
+   "sessions": 1
+  },
+  {
+   "id": "sectors",
+   "name": "Equity sectors and themes",
    "verdict": "outflow_led",
    "sessions": 1
   }
@@ -1062,6 +1093,31 @@
     "id": "brent",
     "name": "Brent crude",
     "sessions": 9
+   },
+   {
+    "id": "pound_etf",
+    "name": "British pound (ETF proxy)",
+    "sessions": 6
+   },
+   {
+    "id": "us_financials",
+    "name": "US financials",
+    "sessions": 6
+   },
+   {
+    "id": "us_growth",
+    "name": "US growth stocks",
+    "sessions": 6
+   },
+   {
+    "id": "us_utilities",
+    "name": "US utilities",
+    "sessions": 6
+   },
+   {
+    "id": "us_value",
+    "name": "US value stocks",
+    "sessions": 6
    }
   ]
  }

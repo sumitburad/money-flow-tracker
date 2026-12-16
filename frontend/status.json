@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2026-12-16T12:16:51.865280+05:30",
-  "run_slot": "primary",
-  "completed_at_utc": "2026-12-16T06:49:50.049624+00:00",
+  "as_of_ist": "2026-12-16T13:11:02.927879+05:30",
+  "run_slot": "backup",
+  "completed_at_utc": "2026-12-16T07:42:34.731557+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
   "status": "degraded",
@@ -60,114 +60,22 @@
   "institutional_flow_status": "not_configured",
   "ai_classification": {
     "model_configured": true,
-    "model_calls": 7,
+    "model_calls": 3,
     "model_classified": 15,
     "rule_fallback": 15,
-    "rejected_model_responses": 4,
+    "rejected_model_responses": 0,
     "providers_used": [
-      "gemini",
-      "openrouter"
+      "gemini"
     ],
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-flash-latest",
-      "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "gemini-3.5-flash"
+      "gemini-flash-latest"
     ],
-    "failure_reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x3)",
-      "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use..."
-    ],
-    "free_pool": [
-      "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "google/gemma-4-31b-it:free",
-      "google/gemma-4-26b-a4b-it:free"
-    ],
-    "pool_thinking": [
-      "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "google/gemma-4-31b-it:free",
-      "google/gemma-4-26b-a4b-it:free"
-    ],
-    "pool_counts": {
-      "free models with an unknown size that are not on a preferred list": 7,
-      "free models whose name says they are small": 1,
-      "models on the avoid list": 2,
-      "free models seen": 14
-    },
-    "pool_seen": [
-      {
-        "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
-        "result": "asked first, thinks briefly"
-      },
-      {
-        "id": "google/gemma-4-31b-it:free",
-        "result": "backup, thinks briefly"
-      },
-      {
-        "id": "google/gemma-4-26b-a4b-it:free",
-        "result": "backup, thinks briefly"
-      },
-      {
-        "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-        "result": "spare, thinks"
-      },
-      {
-        "id": "scaledown/toolcall-fast:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "meta/muse-ember-1.1:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "~recursive/flint-latest:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "recursive/flint-v1.1:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "scaledown/toolcall:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "liquid/lfm-3-1.7b:free",
-        "result": "too small"
-      },
-      {
-        "id": "nvidia/nemotron-3.5-super-vl:free",
-        "result": "on the avoid list"
-      },
-      {
-        "id": "~z-ai/glm-latest:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "z-ai/glm-5.3:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "nvidia/nemotron-3.5-lightning:free",
-        "result": "on the avoid list"
-      }
-    ],
+    "failure_reasons": [],
     "model_results": [
       {
         "model": "gemini-flash-latest",
-        "accepted": 5,
-        "rejected": 0,
-        "empty": 0
-      },
-      {
-        "model": "nvidia/nemotron-3-ultra-550b-a55b",
-        "accepted": 5,
-        "rejected": 0,
-        "empty": 0
-      },
-      {
-        "model": "gemini-3.5-flash",
-        "accepted": 5,
+        "accepted": 15,
         "rejected": 0,
         "empty": 0
       }
@@ -176,9 +84,10 @@
     "no_ai_is_not_model_inference": false
   },
   "flow_windows": {
-    "items_with_signal": 60,
+    "items_with_signal": 59,
     "items_in_rotation": 61,
     "items_without_volume": [
+      "japan",
       "dollar",
       "usdinr",
       "eurusd",
@@ -233,8 +142,8 @@
     "from_listed_publishers": 400,
     "kept": 36,
     "company_stories": 16,
-    "seconds": 9.6,
-    "slowest_answer_seconds": 0.2,
+    "seconds": 9.8,
+    "slowest_answer_seconds": 0.4,
     "errors": [],
     "advisories": [],
     "feeds": {
@@ -352,105 +261,17 @@
     "providers_tried": [
       "gemini"
     ],
-    "rejected_answers": 1,
-    "reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-    ],
+    "rejected_answers": 0,
+    "reasons": [],
     "ai_configured": true,
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-3.5-flash"
-    ],
-    "free_pool": [
-      "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "google/gemma-4-31b-it:free",
-      "google/gemma-4-26b-a4b-it:free"
-    ],
-    "pool_thinking": [
-      "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "google/gemma-4-31b-it:free",
-      "google/gemma-4-26b-a4b-it:free"
-    ],
-    "pool_counts": {
-      "free models with an unknown size that are not on a preferred list": 7,
-      "free models whose name says they are small": 1,
-      "models on the avoid list": 2,
-      "free models seen": 14
-    },
-    "pool_seen": [
-      {
-        "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
-        "result": "asked first, thinks briefly"
-      },
-      {
-        "id": "google/gemma-4-31b-it:free",
-        "result": "backup, thinks briefly"
-      },
-      {
-        "id": "google/gemma-4-26b-a4b-it:free",
-        "result": "backup, thinks briefly"
-      },
-      {
-        "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-        "result": "spare, thinks"
-      },
-      {
-        "id": "scaledown/toolcall-fast:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "meta/muse-ember-1.1:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "~recursive/flint-latest:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "recursive/flint-v1.1:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "scaledown/toolcall:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "liquid/lfm-3-1.7b:free",
-        "result": "too small"
-      },
-      {
-        "id": "nvidia/nemotron-3.5-super-vl:free",
-        "result": "on the avoid list"
-      },
-      {
-        "id": "~z-ai/glm-latest:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "z-ai/glm-5.3:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "nvidia/nemotron-3.5-lightning:free",
-        "result": "on the avoid list"
-      }
+      "gemini-flash-latest"
     ],
     "model_results": [
       {
         "model": "gemini-flash-latest",
-        "accepted": 5,
-        "rejected": 0,
-        "empty": 0
-      },
-      {
-        "model": "nvidia/nemotron-3-ultra-550b-a55b",
-        "accepted": 5,
-        "rejected": 0,
-        "empty": 0
-      },
-      {
-        "model": "gemini-3.5-flash",
-        "accepted": 6,
+        "accepted": 16,
         "rejected": 0,
         "empty": 0
       }
