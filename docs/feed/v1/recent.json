@@ -871,7 +871,7 @@
   },
   {
    "session": "2026-12-15",
-   "run_day": "2026-12-15",
+   "run_day": "2026-12-16",
    "tone": {
     "month": "risk_off",
     "week": "risk_off"
@@ -879,11 +879,11 @@
    "buckets": {
     "markets": {
      "week": "outflow_led",
-     "month": "outflow_led"
+     "month": "mixed"
     },
     "sectors": {
-     "week": "mixed",
-     "month": "outflow_led"
+     "week": "outflow_led",
+     "month": "mixed"
     },
     "size_style": {
      "week": "outflow_led",
@@ -902,7 +902,7 @@
      "month": "outflow_led"
     },
     "energy": {
-     "week": "outflow_led",
+     "week": "mixed",
      "month": "mixed"
     },
     "crypto": {
@@ -928,34 +928,6 @@
     "to": "outflow_led"
    },
    {
-    "id": "markets",
-    "name": "Country and regional markets",
-    "window": "month",
-    "from": "mixed",
-    "to": "outflow_led"
-   },
-   {
-    "id": "sectors",
-    "name": "Equity sectors and themes",
-    "window": "week",
-    "from": "outflow_led",
-    "to": "mixed"
-   },
-   {
-    "id": "sectors",
-    "name": "Equity sectors and themes",
-    "window": "month",
-    "from": "mixed",
-    "to": "outflow_led"
-   },
-   {
-    "id": "energy",
-    "name": "Energy commodities",
-    "window": "week",
-    "from": "mixed",
-    "to": "outflow_led"
-   },
-   {
     "id": "real_estate",
     "name": "Real estate (REITs)",
     "window": "week",
@@ -965,12 +937,6 @@
   ],
   "week_turned_inflow": [
    {
-    "id": "india_etf",
-    "name": "India equities (US-listed ETF)",
-    "from": "inflow_fading",
-    "to": "inflow"
-   },
-   {
     "id": "us_treasury",
     "name": "US long Treasury proxy",
     "from": "inflow_fading",
@@ -978,6 +944,12 @@
    }
   ],
   "week_turned_outflow": [
+   {
+    "id": "ai_theme",
+    "name": "AI and big-data theme",
+    "from": "outflow_fading",
+    "to": "outflow"
+   },
    {
     "id": "china",
     "name": "China equities proxy",
@@ -991,15 +963,27 @@
     "to": "outflow"
    },
    {
-    "id": "niftysmall",
-    "name": "Nifty Smallcap 250 ETF proxy",
-    "from": "unclear",
+    "id": "niftyit",
+    "name": "Nifty IT",
+    "from": "not_available",
     "to": "outflow"
    },
    {
-    "id": "sp500",
-    "name": "S&P 500",
-    "from": "unclear",
+    "id": "silver_etf",
+    "name": "Silver (ETF proxy)",
+    "from": "outflow_fading",
+    "to": "outflow"
+   },
+   {
+    "id": "korea",
+    "name": "South Korea equities (ETF proxy)",
+    "from": "outflow_fading",
+    "to": "outflow"
+   },
+   {
+    "id": "taiwan",
+    "name": "Taiwan equities (ETF proxy)",
+    "from": "outflow_fading",
     "to": "outflow"
    },
    {
@@ -1015,20 +999,32 @@
     "to": "outflow"
    },
    {
+    "id": "us_staples",
+    "name": "US consumer staples",
+    "from": "outflow_fading",
+    "to": "outflow"
+   },
+   {
     "id": "us_realestate",
     "name": "US real estate",
     "from": "unclear",
     "to": "outflow"
    },
    {
-    "id": "wti",
-    "name": "WTI crude",
+    "id": "us_technology",
+    "name": "US technology",
     "from": "unclear",
     "to": "outflow"
    }
   ]
  },
  "streaks": [
+  {
+   "id": "energy",
+   "name": "Energy commodities",
+   "verdict": "mixed",
+   "sessions": 19
+  },
   {
    "id": "bonds",
    "name": "Bonds and credit",
@@ -1054,21 +1050,15 @@
    "sessions": 5
   },
   {
+   "id": "sectors",
+   "name": "Equity sectors and themes",
+   "verdict": "outflow_led",
+   "sessions": 2
+  },
+  {
    "id": "markets",
    "name": "Country and regional markets",
    "verdict": "outflow_led",
-   "sessions": 1
-  },
-  {
-   "id": "energy",
-   "name": "Energy commodities",
-   "verdict": "outflow_led",
-   "sessions": 1
-  },
-  {
-   "id": "sectors",
-   "name": "Equity sectors and themes",
-   "verdict": "mixed",
    "sessions": 1
   },
   {
@@ -1085,7 +1075,7 @@
    {
     "id": "naturalgas",
     "name": "Natural gas",
-    "sessions": 10
+    "sessions": 9
    },
    {
     "id": "dollar_etf",
@@ -1095,14 +1085,14 @@
   ],
   "outflow": [
    {
-    "id": "brent",
-    "name": "Brent crude",
-    "sessions": 10
-   },
-   {
     "id": "us_banks",
     "name": "US banks",
     "sessions": 10
+   },
+   {
+    "id": "brent",
+    "name": "Brent crude",
+    "sessions": 9
    }
   ]
  }

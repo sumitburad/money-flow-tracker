@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-15T16:28:37.352540+05:30
+# Global Money-Flow Brief | 2026-12-16T06:10:56.870365+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
-## Executive summary (rule-based, no AI used)
-Money flow across the tracked markets is outflow-led over the month, mixed over the week and mixed on the latest day; the picture is improving.
+## Executive summary (AI-written, rule-checked)
+Money flows show broad weekly departures across regional equities, tech sectors and real estate, while government paper attracts demand as overall sentiment remains distinctly risk-off across both weekly and monthly horizons.
 
-Over the week, money appears to be moving out of Country and regional markets, Size and style, Energy commodities and Real estate (REITs), and no asset class shows a clear inflow. Over the month, money appears to be moving out of Country and regional markets, Equity sectors and themes, Size and style, Metals, Crypto and Real estate (REITs), and no asset class shows a clear inflow. Among sectors and themes this week, inflow is visible in Nifty India Consumption ETF (CONSUMBEES) and outflow in US financials, US banks, US energy, US industrials, US utilities and US materials. Flow is improving in Country and regional markets, Equity sectors and themes, Size and style, Metals and Real estate (REITs) and weakening in none. The risk-tone checklist reads risk-off over both the month and the week.
+The prevailing risk tone is risk-off across both the week and the month, showing steady defensive posture. Outflows led weekly activity across Country and regional markets, Equity sectors and themes, Size and style, and Real estate (REITs). Size and style and Metals display improving trajectories despite recent pressure, while overall participation remains mixed. Weekly departures concentrated in China equities proxy, Taiwan equities (ETF proxy), US technology, and US high-yield credit proxy, whereas money moved into US long Treasury proxy and US short-term Treasuries.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: risk-off over the last month and risk-off over the last week.
@@ -14,9 +14,9 @@ Risk tone, from a checklist of market groups: risk-off over the last month and r
 **Data — supportive evidence:**
 - No qualifying directional signal; data may be incomplete.
 **Data — opposing evidence:**
-- China equities proxy: Bearish (Steady); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FXI/history/)
+- China equities proxy: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FXI/history/)
+- Hong Kong equities: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/%5EHSI/history/)
 - Euro area equities proxy: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FEZ/history/)
-- Emerging markets: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/EEM/history/)
 
 ## What is driving it
 - Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank — unconfirmed; [source](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm)
@@ -33,9 +33,9 @@ Risk tone, from a checklist of market groups: risk-off over the last month and r
 - **Treasurer:** Separate liquidity changes from asset-specific flows; review stale-series alerts.
 
 ## Watch next
-- US producer prices (PPI): 2026-12-15 (today). Date from FRED's release calendar.
-- US retail sales: 2026-12-16 (tomorrow). Date from FRED's release calendar.
-- US personal income and spending (PCE inflation): 2026-12-23 (in 8 days). Date from FRED's release calendar.
-- US economic growth (GDP): 2026-12-23 (in 8 days). Date from FRED's release calendar.
+- US retail sales: 2026-12-16 (today). Date from FRED's release calendar.
+- US personal income and spending (PCE inflation): 2026-12-23 (in 7 days). Date from FRED's release calendar.
+- US economic growth (GDP): 2026-12-23 (in 7 days). Date from FRED's release calendar.
+- Fed interest-rate decision (FOMC): 2027-01-27 (in 42 days). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-15T16:28:37.352540+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-16T06:10:56.870365+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
