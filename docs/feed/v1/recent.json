@@ -924,8 +924,8 @@
    },
    "buckets": {
     "markets": {
-     "week": "mixed",
-     "month": "mixed"
+     "week": "outflow_led",
+     "month": "outflow_led"
     },
     "sectors": {
      "week": "outflow_led",
@@ -967,20 +967,6 @@
   "tone": [],
   "groups": [
    {
-    "id": "markets",
-    "name": "Country and regional markets",
-    "window": "week",
-    "from": "outflow_led",
-    "to": "mixed"
-   },
-   {
-    "id": "markets",
-    "name": "Country and regional markets",
-    "window": "month",
-    "from": "outflow_led",
-    "to": "mixed"
-   },
-   {
     "id": "sectors",
     "name": "Equity sectors and themes",
     "window": "week",
@@ -1002,18 +988,55 @@
     "to": "mixed"
    }
   ],
-  "week_turned_inflow": [],
+  "week_turned_inflow": [
+   {
+    "id": "pharmabees",
+    "name": "Nifty Pharma ETF (PHARMABEES)",
+    "from": "unclear",
+    "to": "inflow"
+   }
+  ],
   "week_turned_outflow": [
    {
-    "id": "niftyit",
-    "name": "Nifty IT",
-    "from": "not_available",
+    "id": "ai_theme",
+    "name": "AI and big-data theme",
+    "from": "unclear",
     "to": "outflow"
    },
    {
-    "id": "psubnkbees",
-    "name": "PSU Bank ETF (PSUBNKBEES)",
+    "id": "silver_etf",
+    "name": "Silver (ETF proxy)",
+    "from": "outflow_fading",
+    "to": "outflow"
+   },
+   {
+    "id": "korea",
+    "name": "South Korea equities (ETF proxy)",
     "from": "unclear",
+    "to": "outflow"
+   },
+   {
+    "id": "taiwan",
+    "name": "Taiwan equities (ETF proxy)",
+    "from": "outflow_fading",
+    "to": "outflow"
+   },
+   {
+    "id": "us_staples",
+    "name": "US consumer staples",
+    "from": "outflow_fading",
+    "to": "outflow"
+   },
+   {
+    "id": "us_highyield",
+    "name": "US high-yield credit proxy",
+    "from": "unclear",
+    "to": "outflow"
+   },
+   {
+    "id": "us_technology",
+    "name": "US technology",
+    "from": "outflow_fading",
     "to": "outflow"
    }
   ]
@@ -1044,16 +1067,16 @@
    "sessions": 6
   },
   {
-   "id": "real_estate",
-   "name": "Real estate (REITs)",
+   "id": "markets",
+   "name": "Country and regional markets",
    "verdict": "outflow_led",
    "sessions": 2
   },
   {
-   "id": "markets",
-   "name": "Country and regional markets",
-   "verdict": "mixed",
-   "sessions": 1
+   "id": "real_estate",
+   "name": "Real estate (REITs)",
+   "verdict": "outflow_led",
+   "sessions": 2
   },
   {
    "id": "energy",

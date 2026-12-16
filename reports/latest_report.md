@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-16T13:11:02.927879+05:30
+# Global Money-Flow Brief | 2026-12-16T18:55:54.472346+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Money flows reflect defensive positioning as risk-off sentiment persists across weekly and monthly horizons, with capital leaving major equity styles and sectors while finding selective pockets in sovereign debt and the dollar.
+Capital faces pressure across equity regions and sectors over recent windows as risk appetite remains suppressed, while government bonds present pockets of steady inflow
 
-The prevailing risk tone is risk-off across both the month and the week. Trading volume indicates selling pressure broadening across several equity sectors and themes, size and style categories, and real estate over the weekly window. Outflows appear across US growth stocks, US value stocks, and US small-cap stocks, while the US dollar ETF proxy, US long Treasury proxy, and US short-term Treasuries recorded inflows. The monthly trend is steady overall, though size and style along with metals show improving participation profiles.
+Across the day, week and month windows, money flows appear to be weakening overall. The broader risk tone is risk-off across both weekly and monthly measures. Outflows dominate Country and regional markets, Equity sectors and themes, Size and style, and Real estate (REITs) across the day and week. Pockets of strength are visible in US short-term Treasuries and US long Treasury proxy over the week, alongside Nifty Pharma ETF (PHARMABEES). Over the month, outflow persists across Nasdaq 100, Semiconductors, and US growth stocks.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: risk-off over the last month and risk-off over the last week.
@@ -14,7 +14,7 @@ Risk tone, from a checklist of market groups: risk-off over the last month and r
 **Data — supportive evidence:**
 - No qualifying directional signal; data may be incomplete.
 **Data — opposing evidence:**
-- China equities proxy: Bearish (Steady); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FXI/history/)
+- China equities proxy: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FXI/history/)
 - Euro area equities proxy: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FEZ/history/)
 - Emerging markets: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/EEM/history/)
 
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: risk-off over the last month and r
 - US economic growth (GDP): 2026-12-23 (in 7 days). Date from FRED's release calendar.
 - Fed interest-rate decision (FOMC): 2027-01-27 (in 42 days). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-16T13:11:02.927879+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-16T18:55:54.472346+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
