@@ -49,11 +49,11 @@
       "affected": [
         "US banks"
       ],
-      "direction": "unclear",
+      "direction": "mixed",
       "horizon": "months",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Agencies finalize regulatory capital framework rules",
+      "one_line_reason": "Agencies finalize bank capital framework modernization rules",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -77,12 +77,16 @@
       "region": [
         "US"
       ],
-      "affected": [],
+      "affected": [
+        "US short-term Treasuries",
+        "US dollar index",
+        "S&P 500"
+      ],
       "direction": "unclear",
       "horizon": "intraday",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Fed releases FOMC statement",
+      "one_line_reason": "Federal Reserve releases FOMC policy statement",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -106,12 +110,16 @@
       "region": [
         "US"
       ],
-      "affected": [],
+      "affected": [
+        "US short-term Treasuries",
+        "US dollar index",
+        "S&P 500"
+      ],
       "direction": "unclear",
       "horizon": "days",
-      "novelty": "new",
+      "novelty": "follow_up",
       "confidence": "high",
-      "one_line_reason": "Fed releases economic projections from December meeting",
+      "one_line_reason": "Fed releases economic projections from December FOMC meeting",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -174,7 +182,7 @@
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve finalizes rule allowing banks to use intermediaries for FedNow payment transfers.",
+      "one_line_reason": "Federal Reserve finalizes rule allowing banks to use intermediaries for instant payment transfers",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -206,7 +214,7 @@
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Agencies announced dollar thresholds for truth in lending and consumer leasing rules.",
+      "one_line_reason": "Agencies set standard annual threshold updates for consumer lending rules",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -238,7 +246,7 @@
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Agencies announced dollar thresholds for appraisal exemptions on higher priced mortgage loans.",
+      "one_line_reason": "Regulators update mortgage appraisal exemption thresholds for consumer credit transactions",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -264,10 +272,10 @@
       ],
       "affected": [],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "weeks",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve released minutes from discount rate meetings.",
+      "one_line_reason": "Federal Reserve releases historical minutes from past discount rate meetings",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -293,10 +301,10 @@
       ],
       "affected": [],
       "direction": "unclear",
-      "horizon": "intraday",
+      "horizon": "days",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve announced winners of an educational college challenge competition.",
+      "one_line_reason": "Federal Reserve announces winners of an educational competition with no market impact",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -316,7 +324,7 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "82acfac704767e41",
-      "event_type": "central_bank",
+      "event_type": "liquidity",
       "region": [
         "US"
       ],
@@ -326,11 +334,11 @@
       "direction": "unclear",
       "horizon": "weeks",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "Fed survey on bank reserve management strategies released",
+      "confidence": "high",
+      "one_line_reason": "Federal Reserve released survey results on bank reserve balance strategies.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -358,10 +366,10 @@
       "horizon": "days",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Fed enforcement action against former bank employee announced",
+      "one_line_reason": "Federal Reserve issued an enforcement action against a former bank employee.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -382,20 +390,15 @@
       "region": [
         "US"
       ],
-      "affected": [
-        "US banks",
-        "US long Treasury proxy",
-        "US dollar index",
-        "S&P 500"
-      ],
+      "affected": [],
       "direction": "unclear",
       "horizon": "weeks",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "FOMC minutes from October meeting published",
+      "one_line_reason": "Federal Reserve published the minutes from its recent monetary policy meeting.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -417,16 +420,17 @@
         "US"
       ],
       "affected": [
-        "US banks"
+        "US banks",
+        "US financials"
       ],
       "direction": "unclear",
-      "horizon": "months",
+      "horizon": "weeks",
       "novelty": "follow_up",
-      "confidence": "medium",
-      "one_line_reason": "Agencies extend comment period for third-party risk guidance",
+      "confidence": "high",
+      "one_line_reason": "Regulators extended the public comment period for proposed risk management rules.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -443,21 +447,22 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "697d000e72a48d8d",
-      "event_type": "central_bank",
+      "event_type": "regulation",
       "region": [
         "US"
       ],
       "affected": [
-        "US banks"
+        "US banks",
+        "US financials"
       ],
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "Fed announces new payment services pricing for banks",
+      "confidence": "high",
+      "one_line_reason": "Federal Reserve announced payment service pricing and check service adjustments.",
       "classifier": "validated_model_json",
-      "model_provider": "openrouter",
-      "model_name": "openrouter/free",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"

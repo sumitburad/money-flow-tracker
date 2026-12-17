@@ -971,7 +971,7 @@
    "buckets": {
     "markets": {
      "week": "outflow_led",
-     "month": "mixed"
+     "month": "outflow_led"
     },
     "sectors": {
      "week": "outflow_led",
@@ -1011,23 +1011,9 @@
  "changes": {
   "since": "2026-12-16",
   "tone": [],
-  "groups": [
-   {
-    "id": "markets",
-    "name": "Country and regional markets",
-    "window": "month",
-    "from": "outflow_led",
-    "to": "mixed"
-   }
-  ],
+  "groups": [],
   "week_turned_inflow": [],
   "week_turned_outflow": [
-   {
-    "id": "niftysmall",
-    "name": "Nifty Smallcap 250 ETF proxy",
-    "from": "unclear",
-    "to": "outflow"
-   },
    {
     "id": "us_healthcare",
     "name": "US healthcare",

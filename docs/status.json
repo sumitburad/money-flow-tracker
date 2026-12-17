@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2026-12-17T13:51:00.191801+05:30",
-  "run_slot": "primary",
-  "completed_at_utc": "2026-12-17T08:28:49.049987+00:00",
+  "as_of_ist": "2026-12-17T16:43:23.451970+05:30",
+  "run_slot": "backup",
+  "completed_at_utc": "2026-12-17T11:19:32.562411+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
   "status": "degraded",
@@ -60,10 +60,10 @@
   "institutional_flow_status": "not_configured",
   "ai_classification": {
     "model_configured": true,
-    "model_calls": 9,
+    "model_calls": 8,
     "model_classified": 15,
     "rule_fallback": 15,
-    "rejected_model_responses": 6,
+    "rejected_model_responses": 5,
     "providers_used": [
       "openrouter",
       "gemini"
@@ -74,8 +74,8 @@
       "gemini-3.5-flash"
     ],
     "failure_reasons": [
-      "gemini: no answer within 75 seconds (x3)",
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x2)",
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x3)",
+      "gemini: no answer within 75 seconds",
       "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use..."
     ],
     "free_pool": [
@@ -151,13 +151,13 @@
     "model_results": [
       {
         "model": "nvidia/nemotron-3-ultra-550b-a55b",
-        "accepted": 10,
+        "accepted": 5,
         "rejected": 0,
         "empty": 0
       },
       {
         "model": "gemini-3.5-flash",
-        "accepted": 5,
+        "accepted": 10,
         "rejected": 0,
         "empty": 0
       }
@@ -166,9 +166,14 @@
     "no_ai_is_not_model_inference": false
   },
   "flow_windows": {
-    "items_with_signal": 59,
+    "items_with_signal": 54,
     "items_in_rotation": 61,
     "items_without_volume": [
+      "nifty50",
+      "niftybank",
+      "niftyit",
+      "nifty500",
+      "hongkong",
       "japan",
       "dollar",
       "usdinr",
@@ -224,9 +229,9 @@
     "articles_seen": 400,
     "from_listed_publishers": 400,
     "kept": 36,
-    "company_stories": 15,
-    "seconds": 10.5,
-    "slowest_answer_seconds": 0.8,
+    "company_stories": 14,
+    "seconds": 9.3,
+    "slowest_answer_seconds": 0.2,
     "errors": [],
     "advisories": [],
     "feeds": {
@@ -266,7 +271,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 9
+          "usable": 8
         },
         {
           "id": "wsj_markets",
@@ -287,7 +292,7 @@
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 36,
-          "usable": 14
+          "usable": 15
         },
         {
           "id": "marketwatch_top",
@@ -335,7 +340,7 @@
     },
     "dropped": {
       "older_than_limit": 105,
-      "same_headline_again": 21
+      "same_headline_again": 19
     },
     "top_other_sites": []
   },
@@ -347,14 +352,13 @@
     ],
     "rejected_answers": 3,
     "reasons": [
-      "gemini: evidence_refs must be 1 to 12 known ids",
+      "gemini: no answer within 75 seconds",
       "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use..."
     ],
     "ai_configured": true,
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-flash-latest",
       "nvidia/nemotron-3-ultra-550b-a55b:free"
     ],
     "free_pool": [
@@ -430,20 +434,14 @@
     "model_results": [
       {
         "model": "nvidia/nemotron-3-ultra-550b-a55b",
-        "accepted": 11,
+        "accepted": 6,
         "rejected": 0,
         "empty": 0
       },
       {
         "model": "gemini-3.5-flash",
-        "accepted": 5,
+        "accepted": 10,
         "rejected": 0,
-        "empty": 0
-      },
-      {
-        "model": "gemini-flash-latest",
-        "accepted": 0,
-        "rejected": 1,
         "empty": 0
       }
     ]
