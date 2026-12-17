@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-17T04:31:16.395122+05:30
+# Global Money-Flow Brief | 2026-12-17T13:51:00.191801+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Risk-off sentiment persists across monthly and weekly horizons as outflows impact global equities, metals, crypto, and key sectors, while Treasury proxies and the US dollar record participation inflows.
+Mixed daily flows; weekly outflows dominate equities, sectors, and size styles; month shows risk-off tone with Treasuries gaining.
 
-The prevailing risk tone is risk-off across both the month and the week, displaying a steady posture. Monthly money patterns show net outflows from metals, crypto, real estate, and size and style categories, with persistent departures from emerging markets, US growth stocks, and US value stocks. Over the week, equity sectors faced outflows led by US technology and financials, alongside copper and silver. Size and style trends show improving daily inflows, while government bonds and the US dollar proxy continue attracting weekly participation.
+Day shows mixed participation. Week records outflows from country and regional markets, equity sectors, size and style, and real estate. Month remains mixed with outflows in major indices, technology, financials, and metals, while long Treasuries attract inflows. Risk tone is risk-off for both month and week, with steady shift. Size style, metals, crypto, and real estate show improving trends despite weekly outflows.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: risk-off over the last month and risk-off over the last week.
@@ -15,8 +15,8 @@ Risk tone, from a checklist of market groups: risk-off over the last month and r
 - No qualifying directional signal; data may be incomplete.
 **Data — opposing evidence:**
 - China equities proxy: Bearish (Steady); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FXI/history/)
-- Hong Kong equities: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/%5EHSI/history/)
 - Euro area equities proxy: Bearish (Weakening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/FEZ/history/)
+- Emerging markets: Bearish (Steady); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/EEM/history/)
 
 ## What is driving it
 - Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank — unconfirmed; [source](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm)
@@ -37,4 +37,4 @@ Risk tone, from a checklist of market groups: risk-off over the last month and r
 - US economic growth (GDP): 2026-12-23 (in 6 days). Date from FRED's release calendar.
 - Fed interest-rate decision (FOMC): 2027-01-27 (in 41 days). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-17T04:31:16.395122+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-17T13:51:00.191801+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._

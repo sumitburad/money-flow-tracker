@@ -1,6 +1,6 @@
 {
  "schema": "recent-1",
- "latest_session": "2026-12-16",
+ "latest_session": "2026-12-17",
  "notice": "Built from the dashboard's own dated daily snapshots. Words and counts only. It describes what already happened and is not a signal to buy or sell.",
  "buckets": [
   {
@@ -917,6 +917,52 @@
   },
   {
    "session": "2026-12-16",
+   "run_day": "2026-12-16",
+   "tone": {
+    "month": "risk_off",
+    "week": "risk_off"
+   },
+   "buckets": {
+    "markets": {
+     "week": "outflow_led",
+     "month": "outflow_led"
+    },
+    "sectors": {
+     "week": "outflow_led",
+     "month": "mixed"
+    },
+    "size_style": {
+     "week": "outflow_led",
+     "month": "outflow_led"
+    },
+    "bonds": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "currencies": {
+     "week": "not_applicable",
+     "month": "not_applicable"
+    },
+    "metals": {
+     "week": "mixed",
+     "month": "outflow_led"
+    },
+    "energy": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "crypto": {
+     "week": "mixed",
+     "month": "outflow_led"
+    },
+    "real_estate": {
+     "week": "outflow_led",
+     "month": "outflow_led"
+    }
+   }
+  },
+  {
+   "session": "2026-12-17",
    "run_day": "2026-12-17",
    "tone": {
     "month": "risk_off",
@@ -924,7 +970,7 @@
    },
    "buckets": {
     "markets": {
-     "week": "mixed",
+     "week": "outflow_led",
      "month": "mixed"
     },
     "sectors": {
@@ -963,106 +1009,35 @@
   }
  ],
  "changes": {
-  "since": "2026-12-15",
+  "since": "2026-12-16",
   "tone": [],
   "groups": [
    {
     "id": "markets",
     "name": "Country and regional markets",
-    "window": "week",
-    "from": "outflow_led",
-    "to": "mixed"
-   },
-   {
-    "id": "markets",
-    "name": "Country and regional markets",
     "window": "month",
-    "from": "outflow_led",
-    "to": "mixed"
-   },
-   {
-    "id": "sectors",
-    "name": "Equity sectors and themes",
-    "window": "week",
-    "from": "mixed",
-    "to": "outflow_led"
-   },
-   {
-    "id": "sectors",
-    "name": "Equity sectors and themes",
-    "window": "month",
-    "from": "outflow_led",
-    "to": "mixed"
-   },
-   {
-    "id": "energy",
-    "name": "Energy commodities",
-    "window": "week",
     "from": "outflow_led",
     "to": "mixed"
    }
   ],
-  "week_turned_inflow": [
-   {
-    "id": "pharmabees",
-    "name": "Nifty Pharma ETF (PHARMABEES)",
-    "from": "unclear",
-    "to": "inflow"
-   }
-  ],
+  "week_turned_inflow": [],
   "week_turned_outflow": [
    {
-    "id": "ai_theme",
-    "name": "AI and big-data theme",
+    "id": "niftysmall",
+    "name": "Nifty Smallcap 250 ETF proxy",
     "from": "unclear",
-    "to": "outflow"
-   },
-   {
-    "id": "copper",
-    "name": "Copper",
-    "from": "outflow_fading",
-    "to": "outflow"
-   },
-   {
-    "id": "silver",
-    "name": "Silver",
-    "from": "outflow_fading",
-    "to": "outflow"
-   },
-   {
-    "id": "korea",
-    "name": "South Korea equities (ETF proxy)",
-    "from": "unclear",
-    "to": "outflow"
-   },
-   {
-    "id": "taiwan",
-    "name": "Taiwan equities (ETF proxy)",
-    "from": "outflow_fading",
-    "to": "outflow"
-   },
-   {
-    "id": "us_staples",
-    "name": "US consumer staples",
-    "from": "outflow_fading",
     "to": "outflow"
    },
    {
     "id": "us_healthcare",
     "name": "US healthcare",
-    "from": "outflow_fading",
-    "to": "outflow"
-   },
-   {
-    "id": "us_highyield",
-    "name": "US high-yield credit proxy",
     "from": "unclear",
     "to": "outflow"
    },
    {
-    "id": "us_technology",
-    "name": "US technology",
-    "from": "outflow_fading",
+    "id": "wti",
+    "name": "WTI crude",
+    "from": "unclear",
     "to": "outflow"
    }
   ]
@@ -1072,49 +1047,49 @@
    "id": "bonds",
    "name": "Bonds and credit",
    "verdict": "mixed",
-   "sessions": 14
+   "sessions": 15
   },
   {
    "id": "metals",
    "name": "Metals",
    "verdict": "mixed",
-   "sessions": 14
+   "sessions": 15
   },
   {
    "id": "crypto",
    "name": "Crypto",
    "verdict": "mixed",
-   "sessions": 6
+   "sessions": 7
   },
   {
    "id": "size_style",
    "name": "Size and style",
    "verdict": "outflow_led",
-   "sessions": 6
+   "sessions": 7
+  },
+  {
+   "id": "markets",
+   "name": "Country and regional markets",
+   "verdict": "outflow_led",
+   "sessions": 3
   },
   {
    "id": "real_estate",
    "name": "Real estate (REITs)",
    "verdict": "outflow_led",
-   "sessions": 2
-  },
-  {
-   "id": "markets",
-   "name": "Country and regional markets",
-   "verdict": "mixed",
-   "sessions": 1
+   "sessions": 3
   },
   {
    "id": "energy",
    "name": "Energy commodities",
    "verdict": "mixed",
-   "sessions": 1
+   "sessions": 2
   },
   {
    "id": "sectors",
    "name": "Equity sectors and themes",
    "verdict": "outflow_led",
-   "sessions": 1
+   "sessions": 2
   }
  ],
  "persistent": {
@@ -1130,6 +1105,11 @@
     "id": "dollar_etf",
     "name": "US dollar (ETF proxy)",
     "sessions": 8
+   },
+   {
+    "id": "us_short_treasury",
+    "name": "US short-term Treasuries",
+    "sessions": 6
    }
   ],
   "outflow": [
@@ -1141,26 +1121,56 @@
    {
     "id": "brent",
     "name": "Brent crude",
-    "sessions": 9
+    "sessions": 8
    },
    {
     "id": "us_financials",
     "name": "US financials",
-    "sessions": 6
+    "sessions": 7
    },
    {
     "id": "us_growth",
     "name": "US growth stocks",
-    "sessions": 6
+    "sessions": 7
    },
    {
     "id": "us_utilities",
     "name": "US utilities",
-    "sessions": 6
+    "sessions": 7
    },
    {
     "id": "us_value",
     "name": "US value stocks",
+    "sessions": 7
+   },
+   {
+    "id": "pound_etf",
+    "name": "British pound (ETF proxy)",
+    "sessions": 6
+   },
+   {
+    "id": "euro_etf",
+    "name": "Euro (ETF proxy)",
+    "sessions": 6
+   },
+   {
+    "id": "us_energy",
+    "name": "US energy",
+    "sessions": 6
+   },
+   {
+    "id": "us_industrials",
+    "name": "US industrials",
+    "sessions": 6
+   },
+   {
+    "id": "us_materials",
+    "name": "US materials",
+    "sessions": 6
+   },
+   {
+    "id": "russell2000",
+    "name": "US small-cap stocks",
     "sessions": 6
    }
   ]
