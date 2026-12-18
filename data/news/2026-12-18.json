@@ -84,7 +84,7 @@
       "horizon": "days",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Fed ends enforcement action against bank holding company",
+      "one_line_reason": "Fed ends enforcement action with bank holding company",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -146,7 +146,7 @@
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Agencies finalize regulatory capital framework modernization",
+      "one_line_reason": "Agencies finalize capital framework modernization rules",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -166,19 +166,22 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "ea5fb0c1a4f5f3b5",
-      "event_type": "rates",
+      "event_type": "central_bank",
       "region": [
         "US"
       ],
-      "affected": [],
+      "affected": [
+        "US banks",
+        "US dollar index"
+      ],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "intraday",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve issued monetary policy statement without immediate explicit directional stance.",
+      "one_line_reason": "FOMC statement released by Federal Reserve",
       "classifier": "validated_model_json",
-      "model_provider": "gemini",
-      "model_name": "gemini-3.5-flash",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -195,19 +198,22 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "80998e9245750b6a",
-      "event_type": "growth",
+      "event_type": "central_bank",
       "region": [
         "US"
       ],
-      "affected": [],
+      "affected": [
+        "US banks",
+        "US dollar index"
+      ],
       "direction": "unclear",
-      "horizon": "weeks",
-      "novelty": "new",
+      "horizon": "days",
+      "novelty": "follow_up",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve released economic projections from recent meeting without detailing specific directional shifts.",
+      "one_line_reason": "Economic projections released from December FOMC meeting",
       "classifier": "validated_model_json",
-      "model_provider": "gemini",
-      "model_name": "gemini-3.5-flash",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -229,17 +235,16 @@
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials"
+        "US banks"
       ],
       "direction": "unclear",
-      "horizon": "months",
+      "horizon": "days",
       "novelty": "new",
-      "confidence": "high",
-      "one_line_reason": "Federal Reserve approved a banking application which is supportive for regulatory approval process.",
+      "confidence": "medium",
+      "one_line_reason": "Federal Reserve approves First Bancorp application",
       "classifier": "validated_model_json",
-      "model_provider": "gemini",
-      "model_name": "gemini-3.5-flash",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -261,17 +266,16 @@
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials"
+        "US banks"
       ],
       "direction": "unclear",
-      "horizon": "months",
+      "horizon": "weeks",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Final rule allows banks to use intermediaries for instant payment transfers.",
+      "one_line_reason": "Fed finalizes rule for FedNow intermediary use",
       "classifier": "validated_model_json",
-      "model_provider": "gemini",
-      "model_name": "gemini-3.5-flash",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -293,17 +297,16 @@
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials"
+        "US banks"
       ],
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
-      "confidence": "high",
-      "one_line_reason": "Agencies announced annual threshold adjustments for consumer lending rules.",
+      "confidence": "medium",
+      "one_line_reason": "Agencies set dollar thresholds for lending rules",
       "classifier": "validated_model_json",
-      "model_provider": "gemini",
-      "model_name": "gemini-3.5-flash",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -358,13 +361,12 @@
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials",
         "US dollar index",
-        "US short-term Treasuries"
+        "US short-term Treasuries",
+        "US long Treasury proxy"
       ],
       "direction": "unclear",
-      "horizon": "weeks",
+      "horizon": "days",
       "novelty": "new",
       "confidence": "medium",
       "one_line_reason": "Discount rate meeting minutes released",
@@ -423,8 +425,7 @@
       "affected": [
         "US banks",
         "US financials",
-        "US short-term Treasuries",
-        "US dollar index"
+        "US short-term Treasuries"
       ],
       "direction": "unclear",
       "horizon": "weeks",
@@ -466,6 +467,33 @@
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
+      "human_review_required": true
+    },
+    "confirmation": "too_early_or_unverified"
+  },
+  {
+    "headline_id": "a66a5b1143f8eb19",
+    "title": "ECB wage tracker at 2.7% in 2027",
+    "publisher": "European Central Bank",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+    "event_type": "other",
+    "impact": "unconfirmed",
+    "direction": "unclear",
+    "data": "Headline only",
+    "reading": "No verified causal market reaction",
+    "classification": {
+      "headline_id": "a66a5b1143f8eb19",
+      "event_type": "central_bank",
+      "region": [
+        "EU"
+      ],
+      "affected": [],
+      "direction": "unclear",
+      "horizon": "days",
+      "novelty": "new",
+      "confidence": "low",
+      "one_line_reason": "Official headline metadata only; market reaction not independently confirmed",
+      "classifier": "deterministic_rules_NOT_AI",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -833,33 +861,6 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "b4859981a8ae93a3",
-      "event_type": "other",
-      "region": [
-        "EU"
-      ],
-      "affected": [],
-      "direction": "unclear",
-      "horizon": "days",
-      "novelty": "new",
-      "confidence": "low",
-      "one_line_reason": "Official headline metadata only; market reaction not independently confirmed",
-      "classifier": "deterministic_rules_NOT_AI",
-      "human_review_required": true
-    },
-    "confirmation": "too_early_or_unverified"
-  },
-  {
-    "headline_id": "7cb5f00e71289827",
-    "title": "Piero Cipollone: Interview with The Banker",
-    "publisher": "European Central Bank",
-    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
-    "event_type": "other",
-    "impact": "unconfirmed",
-    "direction": "unclear",
-    "data": "Headline only",
-    "reading": "No verified causal market reaction",
-    "classification": {
-      "headline_id": "7cb5f00e71289827",
       "event_type": "other",
       "region": [
         "EU"

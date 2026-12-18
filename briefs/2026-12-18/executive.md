@@ -1,20 +1,20 @@
-# Global Money-Flow Brief | 2026-12-18T13:36:28.569442+05:30
+# Global Money-Flow Brief | 2026-12-18T16:15:43.068353+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Mixed flows persist; crypto and REITs gain daily, bonds weaken; US large caps and India attract weekly money while Asia and financials see outflows
+Mixed flows persist across horizons; equities see inflows in US large caps and India, outflows in Asia and UK; bonds and metals weaken; risk tone mixed.
 
-Day shows inflows into crypto and real estate REITs, outflows from bonds and credit. Week shows inflows into S&P 500, Nasdaq 100, India equities, AI and big-data theme, pharma ETF, US communications; outflows from China, Taiwan, South Korea, UK equities, US financials, banks, healthcare, energy, value stocks. Month shows outflows from China, Taiwan, Euro area, US financials, banks, PSU bank ETF, US small-cap, value stocks, gold ETF in rupees, silver, copper, bitcoin; dollar gains versus euro and pound. Risk tone mixed both month and week, shift steady. Overall trend steady.
+Day shows inflows led by country markets, size style, crypto and real estate while bonds see outflows. Week is mixed with inflows into US large caps, India equities, AI theme, pharma and US communications; outflows from Asian equities, UK, US financials, banks, healthcare, energy and value stocks. Month remains mixed with outflows from Chinese, Taiwanese, Euro area equities, US financials, banks, PSU banks, small caps, value stocks, metals and Bitcoin. Risk tone is mixed across month and week. Macro context includes falling Treasury yields, rising Fed assets and M2.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: mixed over the last month and mixed over the last week.
 
 ## Where money is flowing
 **Data — supportive evidence:**
-- Nifty Smallcap 250 ETF proxy: Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/SMALLADD.NS/history/)
 - Nifty 50 ETF (NIFTYBEES): Bullish (Steady); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/NIFTYBEES.NS/history/)
 - Nifty Bank ETF (BANKBEES): Bullish (Steady); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/BANKBEES.NS/history/)
+- Nifty IT ETF (ITBEES): Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/ITBEES.NS/history/)
 **Data — opposing evidence:**
 - No qualifying directional signal; data may be incomplete.
 
@@ -37,4 +37,4 @@ Risk tone, from a checklist of market groups: mixed over the last month and mixe
 - US economic growth (GDP): 2026-12-23 (in 5 days). Date from FRED's release calendar.
 - Fed interest-rate decision (FOMC): 2027-01-27 (in 40 days). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-18T13:36:28.569442+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-18T16:15:43.068353+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
