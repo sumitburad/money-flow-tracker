@@ -1,6 +1,6 @@
 {
  "schema": "recent-1",
- "latest_session": "2026-12-17",
+ "latest_session": "2026-12-18",
  "notice": "Built from the dashboard's own dated daily snapshots. Words and counts only. It describes what already happened and is not a signal to buy or sell.",
  "buckets": [
   {
@@ -1006,24 +1006,161 @@
      "month": "outflow_led"
     }
    }
+  },
+  {
+   "session": "2026-12-18",
+   "run_day": "2026-12-18",
+   "tone": {
+    "month": "mixed",
+    "week": "mixed"
+   },
+   "buckets": {
+    "markets": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "sectors": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "size_style": {
+     "week": "mixed",
+     "month": "outflow_led"
+    },
+    "bonds": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "currencies": {
+     "week": "not_applicable",
+     "month": "not_applicable"
+    },
+    "metals": {
+     "week": "mixed",
+     "month": "outflow_led"
+    },
+    "energy": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "crypto": {
+     "week": "mixed",
+     "month": "outflow_led"
+    },
+    "real_estate": {
+     "week": "mixed",
+     "month": "mixed"
+    }
+   }
   }
  ],
  "changes": {
-  "since": "2026-12-16",
-  "tone": [],
-  "groups": [],
-  "week_turned_inflow": [],
+  "since": "2026-12-17",
+  "tone": [
+   {
+    "window": "month",
+    "from": "risk_off",
+    "to": "mixed"
+   },
+   {
+    "window": "week",
+    "from": "risk_off",
+    "to": "mixed"
+   }
+  ],
+  "groups": [
+   {
+    "id": "markets",
+    "name": "Country and regional markets",
+    "window": "week",
+    "from": "outflow_led",
+    "to": "mixed"
+   },
+   {
+    "id": "markets",
+    "name": "Country and regional markets",
+    "window": "month",
+    "from": "outflow_led",
+    "to": "mixed"
+   },
+   {
+    "id": "sectors",
+    "name": "Equity sectors and themes",
+    "window": "week",
+    "from": "outflow_led",
+    "to": "mixed"
+   },
+   {
+    "id": "size_style",
+    "name": "Size and style",
+    "window": "week",
+    "from": "outflow_led",
+    "to": "mixed"
+   },
+   {
+    "id": "real_estate",
+    "name": "Real estate (REITs)",
+    "window": "week",
+    "from": "outflow_led",
+    "to": "mixed"
+   },
+   {
+    "id": "real_estate",
+    "name": "Real estate (REITs)",
+    "window": "month",
+    "from": "outflow_led",
+    "to": "mixed"
+   }
+  ],
+  "week_turned_inflow": [
+   {
+    "id": "ai_theme",
+    "name": "AI and big-data theme",
+    "from": "outflow",
+    "to": "inflow"
+   },
+   {
+    "id": "india_etf",
+    "name": "India equities (US-listed ETF)",
+    "from": "unclear",
+    "to": "inflow"
+   },
+   {
+    "id": "nasdaq100",
+    "name": "Nasdaq 100",
+    "from": "unclear",
+    "to": "inflow"
+   },
+   {
+    "id": "sp500",
+    "name": "S&P 500",
+    "from": "outflow",
+    "to": "inflow"
+   },
+   {
+    "id": "us_communications",
+    "name": "US communications",
+    "from": "outflow",
+    "to": "inflow"
+   },
+   {
+    "id": "us_growth",
+    "name": "US growth stocks",
+    "from": "outflow",
+    "to": "inflow"
+   }
+  ],
   "week_turned_outflow": [
    {
-    "id": "us_healthcare",
-    "name": "US healthcare",
+    "id": "us_credit",
+    "name": "US investment-grade credit proxy",
     "from": "unclear",
     "to": "outflow"
    },
    {
-    "id": "wti",
-    "name": "WTI crude",
-    "from": "unclear",
+    "id": "us_treasury",
+    "name": "US long Treasury proxy",
+    "from": "inflow",
     "to": "outflow"
    }
   ]
@@ -1033,49 +1170,49 @@
    "id": "bonds",
    "name": "Bonds and credit",
    "verdict": "mixed",
-   "sessions": 15
+   "sessions": 16
   },
   {
    "id": "metals",
    "name": "Metals",
    "verdict": "mixed",
-   "sessions": 15
+   "sessions": 16
   },
   {
    "id": "crypto",
    "name": "Crypto",
    "verdict": "mixed",
-   "sessions": 7
-  },
-  {
-   "id": "size_style",
-   "name": "Size and style",
-   "verdict": "outflow_led",
-   "sessions": 7
-  },
-  {
-   "id": "markets",
-   "name": "Country and regional markets",
-   "verdict": "outflow_led",
-   "sessions": 3
-  },
-  {
-   "id": "real_estate",
-   "name": "Real estate (REITs)",
-   "verdict": "outflow_led",
-   "sessions": 3
+   "sessions": 8
   },
   {
    "id": "energy",
    "name": "Energy commodities",
    "verdict": "mixed",
-   "sessions": 2
+   "sessions": 3
+  },
+  {
+   "id": "markets",
+   "name": "Country and regional markets",
+   "verdict": "mixed",
+   "sessions": 1
   },
   {
    "id": "sectors",
    "name": "Equity sectors and themes",
-   "verdict": "outflow_led",
-   "sessions": 2
+   "verdict": "mixed",
+   "sessions": 1
+  },
+  {
+   "id": "real_estate",
+   "name": "Real estate (REITs)",
+   "verdict": "mixed",
+   "sessions": 1
+  },
+  {
+   "id": "size_style",
+   "name": "Size and style",
+   "verdict": "mixed",
+   "sessions": 1
   }
  ],
  "persistent": {
@@ -1085,12 +1222,12 @@
    {
     "id": "naturalgas",
     "name": "Natural gas",
-    "sessions": 9
+    "sessions": 8
    },
    {
     "id": "dollar_etf",
     "name": "US dollar (ETF proxy)",
-    "sessions": 8
+    "sessions": 7
    },
    {
     "id": "us_short_treasury",
@@ -1105,13 +1242,23 @@
     "sessions": 10
    },
    {
-    "id": "brent",
-    "name": "Brent crude",
+    "id": "us_financials",
+    "name": "US financials",
     "sessions": 8
    },
    {
-    "id": "us_financials",
-    "name": "US financials",
+    "id": "us_value",
+    "name": "US value stocks",
+    "sessions": 8
+   },
+   {
+    "id": "brent",
+    "name": "Brent crude",
+    "sessions": 7
+   },
+   {
+    "id": "us_energy",
+    "name": "US energy",
     "sessions": 7
    },
    {
@@ -1125,11 +1272,6 @@
     "sessions": 7
    },
    {
-    "id": "us_value",
-    "name": "US value stocks",
-    "sessions": 7
-   },
-   {
     "id": "pound_etf",
     "name": "British pound (ETF proxy)",
     "sessions": 6
@@ -1137,11 +1279,6 @@
    {
     "id": "euro_etf",
     "name": "Euro (ETF proxy)",
-    "sessions": 6
-   },
-   {
-    "id": "us_energy",
-    "name": "US energy",
     "sessions": 6
    },
    {
