@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2026-12-19T15:46:25.118232+05:30",
-  "run_slot": "backup",
-  "completed_at_utc": "2026-12-19T10:18:06.443400+00:00",
+  "as_of_ist": "2026-12-19T23:21:26.656468+05:30",
+  "run_slot": "primary",
+  "completed_at_utc": "2026-12-19T17:53:22.462140+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
   "status": "degraded",
@@ -142,8 +142,8 @@
     "from_listed_publishers": 400,
     "kept": 36,
     "company_stories": 14,
-    "seconds": 9.4,
-    "slowest_answer_seconds": 0.2,
+    "seconds": 11.2,
+    "slowest_answer_seconds": 0.7,
     "errors": [],
     "advisories": [],
     "feeds": {
@@ -162,7 +162,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 6
+          "usable": 5
         },
         {
           "id": "cnbc_technology",
@@ -197,14 +197,14 @@
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 40,
-          "usable": 26
+          "usable": 25
         },
         {
           "id": "wsj_economy",
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 36,
-          "usable": 16
+          "usable": 14
         },
         {
           "id": "marketwatch_top",
@@ -251,8 +251,8 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 111,
-      "same_headline_again": 25
+      "older_than_limit": 115,
+      "same_headline_again": 26
     },
     "top_other_sites": []
   },
