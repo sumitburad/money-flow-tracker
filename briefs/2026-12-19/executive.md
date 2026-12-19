@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-19T13:18:35.915311+05:30
+# Global Money-Flow Brief | 2026-12-19T15:46:25.118232+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Participation displays mixed momentum across markets, with weekly rotation favoring equity size and style segments while fixed income faces outflows alongside rising Treasury yields.
+Money flows favor size and style equities as regional markets improve, while bonds face steady weekly selling pressure and broader risk tone remains mixed across timeframes.
 
-Risk tone remains mixed across both the month and week windows. Over the month, money moved out of metals, crypto, and real estate, while US growth stocks saw inflows. Weekly flows improved into US small-cap stocks, US growth stocks, and US value stocks, as well as S&P 500 and Nasdaq 100. Conversely, bonds and credit experienced weekly outflows across US short-term Treasuries, US long Treasury proxy, and US investment-grade credit proxy as benchmark US Treasury yields increased.
+The overall risk tone is mixed across both the month and week windows. On the day, flows moved into Country and regional markets and Size and style. Over the week, participation concentrated into Size and style, including US small-cap stocks, US growth stocks, and US value stocks, while Bonds and credit experienced outflow leadership across US long Treasury proxy and short-term paper. Equity sectors show mixed trends, with weekly inflows into US technology and AI and big-data theme alongside persistent outflows from US banks.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: mixed over the last month and mixed over the last week.
@@ -37,4 +37,4 @@ Risk tone, from a checklist of market groups: mixed over the last month and mixe
 - US economic growth (GDP): 2026-12-23 (in 4 days). Date from FRED's release calendar.
 - Fed interest-rate decision (FOMC): 2027-01-27 (in 39 days). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-19T13:18:35.915311+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-19T15:46:25.118232+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
