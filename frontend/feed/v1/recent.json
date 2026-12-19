@@ -1009,7 +1009,7 @@
   },
   {
    "session": "2026-12-18",
-   "run_day": "2026-12-18",
+   "run_day": "2026-12-19",
    "tone": {
     "month": "mixed",
     "week": "mixed"
@@ -1024,11 +1024,11 @@
      "month": "mixed"
     },
     "size_style": {
-     "week": "mixed",
-     "month": "outflow_led"
+     "week": "inflow_led",
+     "month": "mixed"
     },
     "bonds": {
-     "week": "mixed",
+     "week": "outflow_led",
      "month": "mixed"
     },
     "currencies": {
@@ -1049,7 +1049,7 @@
     },
     "real_estate": {
      "week": "mixed",
-     "month": "mixed"
+     "month": "outflow_led"
     }
    }
   }
@@ -1095,19 +1095,26 @@
     "name": "Size and style",
     "window": "week",
     "from": "outflow_led",
+    "to": "inflow_led"
+   },
+   {
+    "id": "size_style",
+    "name": "Size and style",
+    "window": "month",
+    "from": "outflow_led",
     "to": "mixed"
+   },
+   {
+    "id": "bonds",
+    "name": "Bonds and credit",
+    "window": "week",
+    "from": "mixed",
+    "to": "outflow_led"
    },
    {
     "id": "real_estate",
     "name": "Real estate (REITs)",
     "window": "week",
-    "from": "outflow_led",
-    "to": "mixed"
-   },
-   {
-    "id": "real_estate",
-    "name": "Real estate (REITs)",
-    "window": "month",
     "from": "outflow_led",
     "to": "mixed"
    }
@@ -1120,9 +1127,15 @@
     "to": "inflow"
    },
    {
-    "id": "india_etf",
-    "name": "India equities (US-listed ETF)",
-    "from": "unclear",
+    "id": "ethereum",
+    "name": "Ethereum",
+    "from": "outflow_fading",
+    "to": "inflow"
+   },
+   {
+    "id": "japan",
+    "name": "Japan equities",
+    "from": "not_available",
     "to": "inflow"
    },
    {
@@ -1138,8 +1151,14 @@
     "to": "inflow"
    },
    {
-    "id": "us_communications",
-    "name": "US communications",
+    "id": "us_energy",
+    "name": "US energy",
+    "from": "outflow",
+    "to": "inflow"
+   },
+   {
+    "id": "us_financials",
+    "name": "US financials",
     "from": "outflow",
     "to": "inflow"
    },
@@ -1148,9 +1167,57 @@
     "name": "US growth stocks",
     "from": "outflow",
     "to": "inflow"
+   },
+   {
+    "id": "russell2000",
+    "name": "US small-cap stocks",
+    "from": "outflow",
+    "to": "inflow"
+   },
+   {
+    "id": "us_technology",
+    "name": "US technology",
+    "from": "outflow",
+    "to": "inflow"
+   },
+   {
+    "id": "us_utilities",
+    "name": "US utilities",
+    "from": "outflow",
+    "to": "inflow"
+   },
+   {
+    "id": "us_value",
+    "name": "US value stocks",
+    "from": "outflow",
+    "to": "inflow"
    }
   ],
   "week_turned_outflow": [
+   {
+    "id": "bitcoin",
+    "name": "Bitcoin",
+    "from": "outflow_fading",
+    "to": "outflow"
+   },
+   {
+    "id": "india_etf",
+    "name": "India equities (US-listed ETF)",
+    "from": "unclear",
+    "to": "outflow"
+   },
+   {
+    "id": "yen_etf",
+    "name": "Japanese yen (ETF proxy)",
+    "from": "outflow_fading",
+    "to": "outflow"
+   },
+   {
+    "id": "us_tips",
+    "name": "US inflation-protected bonds (TIPS)",
+    "from": "unclear",
+    "to": "outflow"
+   },
    {
     "id": "us_credit",
     "name": "US investment-grade credit proxy",
@@ -1162,16 +1229,16 @@
     "name": "US long Treasury proxy",
     "from": "inflow",
     "to": "outflow"
+   },
+   {
+    "id": "us_short_treasury",
+    "name": "US short-term Treasuries",
+    "from": "inflow",
+    "to": "outflow"
    }
   ]
  },
  "streaks": [
-  {
-   "id": "bonds",
-   "name": "Bonds and credit",
-   "verdict": "mixed",
-   "sessions": 16
-  },
   {
    "id": "metals",
    "name": "Metals",
@@ -1189,6 +1256,12 @@
    "name": "Energy commodities",
    "verdict": "mixed",
    "sessions": 3
+  },
+  {
+   "id": "bonds",
+   "name": "Bonds and credit",
+   "verdict": "outflow_led",
+   "sessions": 1
   },
   {
    "id": "markets",
@@ -1211,7 +1284,7 @@
   {
    "id": "size_style",
    "name": "Size and style",
-   "verdict": "mixed",
+   "verdict": "inflow_led",
    "sessions": 1
   }
  ],
@@ -1242,23 +1315,18 @@
     "sessions": 10
    },
    {
-    "id": "us_financials",
-    "name": "US financials",
-    "sessions": 8
-   },
-   {
-    "id": "us_value",
-    "name": "US value stocks",
-    "sessions": 8
-   },
-   {
     "id": "brent",
     "name": "Brent crude",
     "sessions": 7
    },
    {
-    "id": "us_energy",
-    "name": "US energy",
+    "id": "euro_etf",
+    "name": "Euro (ETF proxy)",
+    "sessions": 7
+   },
+   {
+    "id": "us_financials",
+    "name": "US financials",
     "sessions": 7
    },
    {
@@ -1272,13 +1340,18 @@
     "sessions": 7
    },
    {
+    "id": "us_value",
+    "name": "US value stocks",
+    "sessions": 7
+   },
+   {
     "id": "pound_etf",
     "name": "British pound (ETF proxy)",
     "sessions": 6
    },
    {
-    "id": "euro_etf",
-    "name": "Euro (ETF proxy)",
+    "id": "us_energy",
+    "name": "US energy",
     "sessions": 6
    },
    {

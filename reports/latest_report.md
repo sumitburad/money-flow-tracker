@@ -1,20 +1,20 @@
-# Global Money-Flow Brief | 2026-12-18T23:51:29.626898+05:30
+# Global Money-Flow Brief | 2026-12-19T13:18:35.915311+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Mixed flows persist; equities and crypto see daily inflows while bonds weaken and metals retreat monthly
+Participation displays mixed momentum across markets, with weekly rotation favoring equity size and style segments while fixed income faces outflows alongside rising Treasury yields.
 
-Daily flows favored country markets, growth stocks, crypto and real estate while bonds saw outflows. Weekly participation was mixed: S&P five hundred, Nasdaq one hundred and India ETFs attracted money; China, Taiwan and Korea proxies lost ground. Sectors saw AI theme, pharma and communications gain; financials, banks, healthcare and energy lagged. Monthly outflows extended to Chinese, Taiwanese and Euro area equities, US financials, small caps, value stocks, gold, silver, copper and Bitcoin. Risk tone remains mixed across month and week with steady shift.
+Risk tone remains mixed across both the month and week windows. Over the month, money moved out of metals, crypto, and real estate, while US growth stocks saw inflows. Weekly flows improved into US small-cap stocks, US growth stocks, and US value stocks, as well as S&P 500 and Nasdaq 100. Conversely, bonds and credit experienced weekly outflows across US short-term Treasuries, US long Treasury proxy, and US investment-grade credit proxy as benchmark US Treasury yields increased.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: mixed over the last month and mixed over the last week.
 
 ## Where money is flowing
 **Data — supportive evidence:**
-- US real estate: Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/XLRE/history/)
-- US communications: Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/XLC/history/)
-- Nifty 50 ETF (NIFTYBEES): Bullish (Steady); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/NIFTYBEES.NS/history/)
+- Nifty 50: Bullish (Steady); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/%5ENSEI/history/)
+- Nifty IT: Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/%5ECNXIT/history/)
+- Nifty 500: Bullish (Steady); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/%5ECRSLDX/history/)
 **Data — opposing evidence:**
 - No qualifying directional signal; data may be incomplete.
 
@@ -33,8 +33,8 @@ Risk tone, from a checklist of market groups: mixed over the last month and mixe
 - **Treasurer:** Separate liquidity changes from asset-specific flows; review stale-series alerts.
 
 ## Watch next
-- US personal income and spending (PCE inflation): 2026-12-23 (in 5 days). Date from FRED's release calendar.
-- US economic growth (GDP): 2026-12-23 (in 5 days). Date from FRED's release calendar.
-- Fed interest-rate decision (FOMC): 2027-01-27 (in 40 days). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
+- US personal income and spending (PCE inflation): 2026-12-23 (in 4 days). Date from FRED's release calendar.
+- US economic growth (GDP): 2026-12-23 (in 4 days). Date from FRED's release calendar.
+- Fed interest-rate decision (FOMC): 2027-01-27 (in 39 days). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-18T23:51:29.626898+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-19T13:18:35.915311+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
