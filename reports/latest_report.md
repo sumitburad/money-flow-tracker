@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-19T23:21:26.656468+05:30
+# Global Money-Flow Brief | 2026-12-20T01:17:04.608792+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
-## Executive summary (AI-written, rule-checked)
-Participation expands across equities and styles while fixed income experiences outflows, maintaining a steady overall trend alongside rising benchmark yields and monetary updates.
+## Executive summary (rule-based, no AI used)
+Money flow across the tracked markets is mixed in all three windows (month, week and latest day).
 
-Across broad timeframes, overall flow remains mixed but steady. Over the month, outflows hit metals, crypto, and real estate. However, metals and crypto show improving trends, with Ethereum seeing weekly inflow even as Bitcoin faces selling pressure. Weekly action shows money moving into size and style, led by US small-cap stocks, US growth stocks, and US value stocks, while departing bonds and credit. Country markets are improving with daily inflows, though regional patterns vary. The observed risk tone is mixed across both the month and week.
+Over the week, money appears to be moving into Size and style and out of Bonds and credit. Over the month, money appears to be moving out of Metals, Crypto and Real estate (REITs), and no asset class shows a clear inflow. Among sectors and themes this week, inflow is visible in AI and big-data theme, US technology, US financials, Nifty Pharma ETF (PHARMABEES), US energy and US utilities and outflow in US banks and US healthcare. Flow is improving in Country and regional markets, Size and style, Metals, Crypto and Real estate (REITs) and weakening in none. The risk-tone checklist reads mixed over both the month and the week.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: mixed over the last month and mixed over the last week.
@@ -33,8 +33,8 @@ Risk tone, from a checklist of market groups: mixed over the last month and mixe
 - **Treasurer:** Separate liquidity changes from asset-specific flows; review stale-series alerts.
 
 ## Watch next
-- US personal income and spending (PCE inflation): 2026-12-23 (in 4 days). Date from FRED's release calendar.
-- US economic growth (GDP): 2026-12-23 (in 4 days). Date from FRED's release calendar.
-- Fed interest-rate decision (FOMC): 2027-01-27 (in 39 days). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
+- US personal income and spending (PCE inflation): 2026-12-23 (in 3 days). Date from FRED's release calendar.
+- US economic growth (GDP): 2026-12-23 (in 3 days). Date from FRED's release calendar.
+- Fed interest-rate decision (FOMC): 2027-01-27 (in 38 days). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-19T23:21:26.656468+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-20T01:17:04.608792+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
