@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-20T15:51:53.336412+05:30
+# Global Money-Flow Brief | 2026-12-20T23:25:14.128955+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Money flows show improving interest in regional equities, size and style segments, and weekly crypto, while bonds face continued weekly outflows amid rising Treasury yields and steady overall risk tone.
+Cross-asset money flows display a steady overall trend, with participation expanding in equity styles and regional benchmarks while fixed income and energy commodities register outflows.
 
-Across broad asset classes, the overall flow trend remains steady, while the risk tone stays mixed across both month and week windows. Country and regional markets and size and style categories are improving, leading daily inflows. Weekly participation gained in US growth stocks, US small-cap stocks, US value stocks, Bitcoin, and Ethereum, alongside S&P 500 and Nasdaq 100. Conversely, bonds and credit experienced weekly outflows across US short-term Treasuries, US long Treasury proxy, and US investment-grade credit proxy as benchmark US Treasury yields climbed.
+The prevailing risk tone sits at mixed across both the month and the week. On the day, flows moved into Country and regional markets as well as Size and style, while leaving Energy commodities. Over the week, money favored US growth stocks, US small-cap stocks, and Crypto, while Bonds and credit experienced net outflows across US short-term Treasuries and longer-dated paper. Emerging Asian regional equity proxies faced weekly outflows alongside US banks, whereas US technology and the AI and big-data theme drew weekly inflows.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: mixed over the last month and mixed over the last week.
@@ -37,4 +37,4 @@ Risk tone, from a checklist of market groups: mixed over the last month and mixe
 - US economic growth (GDP): 2026-12-23 (in 3 days). Date from FRED's release calendar.
 - Fed interest-rate decision (FOMC): 2027-01-27 (in 38 days). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-20T15:51:53.336412+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-20T23:25:14.128955+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
