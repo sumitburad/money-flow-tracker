@@ -1,42 +1,20 @@
 {
   "schema_version": "1.0",
-  "run_day": "2026-12-14",
-  "coverage_start": "2026-12-08",
-  "coverage_end": "2026-12-14",
-  "label_days_found": 6,
-  "health_days_found": 6,
-  "last_label_day": "2026-12-13",
+  "run_day": "2026-12-20",
+  "coverage_start": "2026-12-14",
+  "coverage_end": "2026-12-20",
+  "label_days_found": 7,
+  "health_days_found": 7,
+  "last_label_day": "2026-12-20",
   "latest_label_counts": {
-    "Bullish": 0,
-    "Neutral/Mixed": 56,
-    "Bearish": 17
+    "Bullish": 10,
+    "Neutral/Mixed": 63,
+    "Bearish": 0
   },
-  "unstable_label_ids": {
-    "us_consumer": {
-      "state": "unstable",
-      "message": "More than two label transitions across five observations; review as Neutral/Mixed before use"
-    }
-  },
+  "unstable_label_ids": {},
   "health": [
     {
-      "date": "2026-12-08",
-      "status": "degraded",
-      "current": 73,
-      "total": 73,
-      "missing": [],
-      "errors": [
-        {
-          "source": "macro_stale:DEXINUS",
-          "error": "Last observation 2026-11-23; permitted 12 calendar days"
-        },
-        {
-          "source": "institutional_flows",
-          "error": "Authorized NSE broker feed or final NSDL access unavailable"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
+      "date": "2026-12-14",
       "status": "degraded",
       "current": 73,
       "total": 73,
@@ -49,7 +27,7 @@
       ]
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-15",
       "status": "degraded",
       "current": 73,
       "total": 73,
@@ -62,7 +40,7 @@
       ]
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-16",
       "status": "degraded",
       "current": 73,
       "total": 73,
@@ -75,7 +53,7 @@
       ]
     },
     {
-      "date": "2026-12-12",
+      "date": "2026-12-17",
       "status": "degraded",
       "current": 73,
       "total": 73,
@@ -88,7 +66,33 @@
       ]
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-18",
+      "status": "degraded",
+      "current": 73,
+      "total": 73,
+      "missing": [],
+      "errors": [
+        {
+          "source": "institutional_flows",
+          "error": "Authorized NSE broker feed or final NSDL access unavailable"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "status": "degraded",
+      "current": 73,
+      "total": 73,
+      "missing": [],
+      "errors": [
+        {
+          "source": "institutional_flows",
+          "error": "Authorized NSE broker feed or final NSDL access unavailable"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
       "status": "degraded",
       "current": 73,
       "total": 73,
@@ -104,6 +108,27 @@
   "warnings": [],
   "research_only": true,
   "sample_news_for_human_review": [
+    {
+      "headline_id": "6588a23670175bbf",
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "e8e89a794beb02e9",
+      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
+    {
+      "headline_id": "1a73ddddbdcb317e",
+      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+      "classifier": "validated_model_json",
+      "human_review_status": "pending"
+    },
     {
       "headline_id": "b9b90917810b54ff",
       "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
@@ -189,58 +214,37 @@
       "human_review_status": "pending"
     },
     {
-      "headline_id": "a34973bc4d957dc2",
-      "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-      "classifier": "validated_model_json",
-      "human_review_status": "pending"
-    },
-    {
-      "headline_id": "bbea3780f69cefa3",
-      "title": "Agencies extend comment period for proposed third-party risk management guidance",
-      "source": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
-      "classifier": "validated_model_json",
-      "human_review_status": "pending"
-    },
-    {
-      "headline_id": "697d000e72a48d8d",
-      "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-      "source": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
-      "classifier": "validated_model_json",
-      "human_review_status": "pending"
-    },
-    {
-      "headline_id": "b70c3866545b8828",
-      "title": "Frank Elderson: Interview with Milano Finanza",
-      "source": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+      "headline_id": "711d76718d9b882a",
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "source": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
       "classifier": "deterministic_rules_NOT_AI",
       "human_review_status": "pending"
     },
     {
-      "headline_id": "7c94aab51462d945",
-      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
-      "source": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+      "headline_id": "a66a5b1143f8eb19",
+      "title": "ECB wage tracker at 2.7% in 2027",
+      "source": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
       "classifier": "deterministic_rules_NOT_AI",
       "human_review_status": "pending"
     },
     {
-      "headline_id": "980b7fd1d97631fc",
-      "title": "Philip R. Lane: Interview with Le Monde",
-      "source": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+      "headline_id": "fc38c0e6136bd205",
+      "title": "Christine Lagarde, Boris Vuj\u010di\u0107: Monetary policy statement (with Q&A)",
+      "source": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
       "classifier": "deterministic_rules_NOT_AI",
       "human_review_status": "pending"
     },
     {
-      "headline_id": "42f7f096e2c5e60a",
-      "title": "Philip R. Lane: The next decade of the EU\u2019s economic governance framework: the role of independent fiscal institutions (IFIs)",
-      "source": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+      "headline_id": "870d1fdfbbbad532",
+      "title": "Monetary policy decisions",
+      "source": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
       "classifier": "deterministic_rules_NOT_AI",
       "human_review_status": "pending"
     },
     {
-      "headline_id": "3371a38dfc9d9293",
-      "title": "Boris Vuj\u010di\u0107: The AI opportunity for the euro area and the ECB",
-      "source": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "headline_id": "1995aad1f620fbb8",
+      "title": "ECB selects design for new euro banknotes",
+      "source": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
       "classifier": "deterministic_rules_NOT_AI",
       "human_review_status": "pending"
     }
