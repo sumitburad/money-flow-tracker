@@ -1,6 +1,6 @@
 {
  "schema": "recent-1",
- "latest_session": "2026-12-18",
+ "latest_session": "2026-12-19",
  "notice": "Built from the dashboard's own dated daily snapshots. Words and counts only. It describes what already happened and is not a signal to buy or sell.",
  "buckets": [
   {
@@ -1009,7 +1009,7 @@
   },
   {
    "session": "2026-12-18",
-   "run_day": "2026-12-20",
+   "run_day": "2026-12-19",
    "tone": {
     "month": "mixed",
     "week": "mixed"
@@ -1052,238 +1052,135 @@
      "month": "outflow_led"
     }
    }
+  },
+  {
+   "session": "2026-12-19",
+   "run_day": "2026-12-20",
+   "tone": {
+    "month": "mixed",
+    "week": "mixed"
+   },
+   "buckets": {
+    "markets": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "sectors": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "size_style": {
+     "week": "inflow_led",
+     "month": "mixed"
+    },
+    "bonds": {
+     "week": "outflow_led",
+     "month": "mixed"
+    },
+    "currencies": {
+     "week": "not_applicable",
+     "month": "not_applicable"
+    },
+    "metals": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "energy": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "crypto": {
+     "week": "inflow_led",
+     "month": "outflow_led"
+    },
+    "real_estate": {
+     "week": "mixed",
+     "month": "outflow_led"
+    }
+   }
   }
  ],
  "changes": {
-  "since": "2026-12-17",
-  "tone": [
-   {
-    "window": "month",
-    "from": "risk_off",
-    "to": "mixed"
-   },
-   {
-    "window": "week",
-    "from": "risk_off",
-    "to": "mixed"
-   }
-  ],
+  "since": "2026-12-18",
+  "tone": [],
   "groups": [
    {
-    "id": "markets",
-    "name": "Country and regional markets",
-    "window": "week",
-    "from": "outflow_led",
-    "to": "mixed"
-   },
-   {
-    "id": "markets",
-    "name": "Country and regional markets",
+    "id": "metals",
+    "name": "Metals",
     "window": "month",
     "from": "outflow_led",
     "to": "mixed"
    },
    {
-    "id": "sectors",
-    "name": "Equity sectors and themes",
-    "window": "week",
-    "from": "outflow_led",
-    "to": "mixed"
-   },
-   {
-    "id": "size_style",
-    "name": "Size and style",
-    "window": "week",
-    "from": "outflow_led",
-    "to": "inflow_led"
-   },
-   {
-    "id": "size_style",
-    "name": "Size and style",
-    "window": "month",
-    "from": "outflow_led",
-    "to": "mixed"
-   },
-   {
-    "id": "bonds",
-    "name": "Bonds and credit",
+    "id": "crypto",
+    "name": "Crypto",
     "window": "week",
     "from": "mixed",
-    "to": "outflow_led"
-   },
-   {
-    "id": "real_estate",
-    "name": "Real estate (REITs)",
-    "window": "week",
-    "from": "outflow_led",
-    "to": "mixed"
+    "to": "inflow_led"
    }
   ],
   "week_turned_inflow": [
    {
-    "id": "ai_theme",
-    "name": "AI and big-data theme",
+    "id": "bitcoin",
+    "name": "Bitcoin",
     "from": "outflow",
     "to": "inflow"
    },
    {
-    "id": "ethereum",
-    "name": "Ethereum",
-    "from": "outflow_fading",
-    "to": "inflow"
-   },
-   {
-    "id": "japan",
-    "name": "Japan equities",
-    "from": "not_available",
-    "to": "inflow"
-   },
-   {
-    "id": "nasdaq100",
-    "name": "Nasdaq 100",
+    "id": "copper",
+    "name": "Copper",
     "from": "unclear",
-    "to": "inflow"
-   },
-   {
-    "id": "sp500",
-    "name": "S&P 500",
-    "from": "outflow",
-    "to": "inflow"
-   },
-   {
-    "id": "us_energy",
-    "name": "US energy",
-    "from": "outflow",
-    "to": "inflow"
-   },
-   {
-    "id": "us_financials",
-    "name": "US financials",
-    "from": "outflow",
-    "to": "inflow"
-   },
-   {
-    "id": "us_growth",
-    "name": "US growth stocks",
-    "from": "outflow",
-    "to": "inflow"
-   },
-   {
-    "id": "russell2000",
-    "name": "US small-cap stocks",
-    "from": "outflow",
-    "to": "inflow"
-   },
-   {
-    "id": "us_technology",
-    "name": "US technology",
-    "from": "outflow",
-    "to": "inflow"
-   },
-   {
-    "id": "us_utilities",
-    "name": "US utilities",
-    "from": "outflow",
-    "to": "inflow"
-   },
-   {
-    "id": "us_value",
-    "name": "US value stocks",
-    "from": "outflow",
     "to": "inflow"
    }
   ],
-  "week_turned_outflow": [
-   {
-    "id": "bitcoin",
-    "name": "Bitcoin",
-    "from": "outflow_fading",
-    "to": "outflow"
-   },
-   {
-    "id": "india_etf",
-    "name": "India equities (US-listed ETF)",
-    "from": "unclear",
-    "to": "outflow"
-   },
-   {
-    "id": "yen_etf",
-    "name": "Japanese yen (ETF proxy)",
-    "from": "outflow_fading",
-    "to": "outflow"
-   },
-   {
-    "id": "us_tips",
-    "name": "US inflation-protected bonds (TIPS)",
-    "from": "unclear",
-    "to": "outflow"
-   },
-   {
-    "id": "us_credit",
-    "name": "US investment-grade credit proxy",
-    "from": "unclear",
-    "to": "outflow"
-   },
-   {
-    "id": "us_treasury",
-    "name": "US long Treasury proxy",
-    "from": "inflow",
-    "to": "outflow"
-   },
-   {
-    "id": "us_short_treasury",
-    "name": "US short-term Treasuries",
-    "from": "inflow",
-    "to": "outflow"
-   }
-  ]
+  "week_turned_outflow": []
  },
  "streaks": [
   {
    "id": "metals",
    "name": "Metals",
    "verdict": "mixed",
-   "sessions": 16
-  },
-  {
-   "id": "crypto",
-   "name": "Crypto",
-   "verdict": "mixed",
-   "sessions": 8
+   "sessions": 17
   },
   {
    "id": "energy",
    "name": "Energy commodities",
    "verdict": "mixed",
-   "sessions": 3
+   "sessions": 4
   },
   {
    "id": "bonds",
    "name": "Bonds and credit",
    "verdict": "outflow_led",
-   "sessions": 1
+   "sessions": 2
   },
   {
    "id": "markets",
    "name": "Country and regional markets",
    "verdict": "mixed",
-   "sessions": 1
+   "sessions": 2
   },
   {
    "id": "sectors",
    "name": "Equity sectors and themes",
    "verdict": "mixed",
-   "sessions": 1
+   "sessions": 2
   },
   {
    "id": "real_estate",
    "name": "Real estate (REITs)",
    "verdict": "mixed",
-   "sessions": 1
+   "sessions": 2
   },
   {
    "id": "size_style",
    "name": "Size and style",
+   "verdict": "inflow_led",
+   "sessions": 2
+  },
+  {
+   "id": "crypto",
+   "name": "Crypto",
    "verdict": "inflow_led",
    "sessions": 1
   }
@@ -1295,12 +1192,17 @@
    {
     "id": "naturalgas",
     "name": "Natural gas",
-    "sessions": 8
+    "sessions": 7
+   },
+   {
+    "id": "pharmabees",
+    "name": "Nifty Pharma ETF (PHARMABEES)",
+    "sessions": 6
    },
    {
     "id": "dollar_etf",
     "name": "US dollar (ETF proxy)",
-    "sessions": 7
+    "sessions": 6
    },
    {
     "id": "us_short_treasury",
@@ -1315,14 +1217,9 @@
     "sessions": 10
    },
    {
-    "id": "brent",
-    "name": "Brent crude",
-    "sessions": 7
-   },
-   {
     "id": "euro_etf",
     "name": "Euro (ETF proxy)",
-    "sessions": 7
+    "sessions": 8
    },
    {
     "id": "us_financials",
@@ -1345,8 +1242,8 @@
     "sessions": 7
    },
    {
-    "id": "pound_etf",
-    "name": "British pound (ETF proxy)",
+    "id": "brent",
+    "name": "Brent crude",
     "sessions": 6
    },
    {

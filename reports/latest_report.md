@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-20T01:17:04.608792+05:30
+# Global Money-Flow Brief | 2026-12-20T13:28:42.632485+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
-## Executive summary (rule-based, no AI used)
-Money flow across the tracked markets is mixed in all three windows (month, week and latest day).
+## Executive summary (AI-written, rule-checked)
+Mixed Money Flows Across Asset Classes as Capital Rotates into US Technology and Small-Cap Equities While Exiting Fixed Income and Select Emerging Markets
 
-Over the week, money appears to be moving into Size and style and out of Bonds and credit. Over the month, money appears to be moving out of Metals, Crypto and Real estate (REITs), and no asset class shows a clear inflow. Among sectors and themes this week, inflow is visible in AI and big-data theme, US technology, US financials, Nifty Pharma ETF (PHARMABEES), US energy and US utilities and outflow in US banks and US healthcare. Flow is improving in Country and regional markets, Size and style, Metals, Crypto and Real estate (REITs) and weakening in none. The risk-tone checklist reads mixed over both the month and the week.
+Across the month and week windows, overall money flows remain mixed, while the weekly trend for size and style is improving. Capital moved into US small-cap stocks, US growth stocks, and US technology, while leaving US long Treasury proxy and US short-term Treasuries. The risk tone is mixed over both the month and the week, showing a steady shift. Energy commodities exhibit a weakening trend, whereas Country and regional markets show an improving trend alongside Real estate (REITs).
 
 ## Risk tone
 Risk tone, from a checklist of market groups: mixed over the last month and mixed over the last week.
@@ -37,4 +37,4 @@ Risk tone, from a checklist of market groups: mixed over the last month and mixe
 - US economic growth (GDP): 2026-12-23 (in 3 days). Date from FRED's release calendar.
 - Fed interest-rate decision (FOMC): 2027-01-27 (in 38 days). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-20T01:17:04.608792+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-20T13:28:42.632485+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
