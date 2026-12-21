@@ -1101,14 +1101,14 @@
   },
   {
    "session": "2026-12-21",
-   "run_day": "2026-12-21",
+   "run_day": "2026-12-22",
    "tone": {
     "month": "mixed",
-    "week": "mixed"
+    "week": "risk_on"
    },
    "buckets": {
     "markets": {
-     "week": "outflow_led",
+     "week": "mixed",
      "month": "mixed"
     },
     "sectors": {
@@ -1117,7 +1117,7 @@
     },
     "size_style": {
      "week": "inflow_led",
-     "month": "mixed"
+     "month": "inflow_led"
     },
     "bonds": {
      "week": "outflow_led",
@@ -1129,7 +1129,7 @@
     },
     "metals": {
      "week": "mixed",
-     "month": "outflow_led"
+     "month": "mixed"
     },
     "energy": {
      "week": "mixed",
@@ -1148,28 +1148,46 @@
  ],
  "changes": {
   "since": "2026-12-19",
-  "tone": [],
-  "groups": [
+  "tone": [
    {
-    "id": "markets",
-    "name": "Country and regional markets",
     "window": "week",
     "from": "mixed",
-    "to": "outflow_led"
-   },
-   {
-    "id": "metals",
-    "name": "Metals",
-    "window": "month",
-    "from": "mixed",
-    "to": "outflow_led"
+    "to": "risk_on"
    }
   ],
-  "week_turned_inflow": [],
+  "groups": [
+   {
+    "id": "size_style",
+    "name": "Size and style",
+    "window": "month",
+    "from": "mixed",
+    "to": "inflow_led"
+   }
+  ],
+  "week_turned_inflow": [
+   {
+    "id": "em",
+    "name": "Emerging markets",
+    "from": "unclear",
+    "to": "inflow"
+   },
+   {
+    "id": "europe",
+    "name": "Euro area equities proxy",
+    "from": "unclear",
+    "to": "inflow"
+   }
+  ],
   "week_turned_outflow": [
    {
-    "id": "infrabees",
-    "name": "Nifty Infrastructure ETF (INFRABEES)",
+    "id": "em_bonds",
+    "name": "Emerging-market USD bonds",
+    "from": "unclear",
+    "to": "outflow"
+   },
+   {
+    "id": "us_staples",
+    "name": "US consumer staples",
     "from": "unclear",
     "to": "outflow"
    }
@@ -1195,6 +1213,12 @@
    "sessions": 3
   },
   {
+   "id": "markets",
+   "name": "Country and regional markets",
+   "verdict": "mixed",
+   "sessions": 3
+  },
+  {
    "id": "sectors",
    "name": "Equity sectors and themes",
    "verdict": "mixed",
@@ -1217,12 +1241,6 @@
    "name": "Crypto",
    "verdict": "inflow_led",
    "sessions": 2
-  },
-  {
-   "id": "markets",
-   "name": "Country and regional markets",
-   "verdict": "outflow_led",
-   "sessions": 1
   }
  ],
  "persistent": {
@@ -1254,12 +1272,12 @@
    {
     "id": "us_banks",
     "name": "US banks",
-    "sessions": 10
+    "sessions": 9
    },
    {
     "id": "euro_etf",
     "name": "Euro (ETF proxy)",
-    "sessions": 9
+    "sessions": 8
    },
    {
     "id": "us_financials",
@@ -1280,16 +1298,6 @@
     "id": "us_value",
     "name": "US value stocks",
     "sessions": 7
-   },
-   {
-    "id": "china",
-    "name": "China equities proxy",
-    "sessions": 6
-   },
-   {
-    "id": "uk",
-    "name": "UK equities",
-    "sessions": 6
    },
    {
     "id": "us_energy",
