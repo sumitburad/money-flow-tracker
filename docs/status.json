@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2026-12-21T14:17:37.986459+05:30",
-  "run_slot": "primary",
-  "completed_at_utc": "2026-12-21T08:51:53.302539+00:00",
+  "as_of_ist": "2026-12-21T17:45:53.954772+05:30",
+  "run_slot": "backup",
+  "completed_at_utc": "2026-12-21T12:19:13.379814+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
   "status": "degraded",
@@ -60,17 +60,21 @@
   "institutional_flow_status": "not_configured",
   "ai_classification": {
     "model_configured": true,
-    "model_calls": 10,
-    "model_classified": 0,
-    "rule_fallback": 30,
-    "rejected_model_responses": 10,
-    "providers_used": [],
+    "model_calls": 8,
+    "model_classified": 5,
+    "rule_fallback": 25,
+    "rejected_model_responses": 7,
+    "providers_used": [
+      "gemini"
+    ],
     "empty_reply_retries": 0,
-    "models_seen": [],
+    "models_seen": [
+      "gemini-flash-latest"
+    ],
     "failure_reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x4)",
-      "openrouter: HTTP 400 (the model did not accept the request): Provider returned error (x3)",
-      "gemini: no answer within 75 seconds (x2)",
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x3)",
+      "openrouter: HTTP 400 (the model did not accept the request): Provider returned error (x2)",
+      "gemini: no answer within 75 seconds",
       "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use..."
     ],
     "free_pool": [
@@ -147,13 +151,25 @@
         "result": "on the avoid list"
       }
     ],
+    "model_results": [
+      {
+        "model": "gemini-flash-latest",
+        "accepted": 5,
+        "rejected": 0,
+        "empty": 0
+      }
+    ],
     "human_tag_review_required": true,
     "no_ai_is_not_model_inference": false
   },
   "flow_windows": {
-    "items_with_signal": 58,
+    "items_with_signal": 54,
     "items_in_rotation": 61,
     "items_without_volume": [
+      "nifty50",
+      "niftybank",
+      "niftyit",
+      "nifty500",
       "hongkong",
       "japan",
       "dollar",
@@ -180,10 +196,6 @@
     {
       "source": "institutional_flows",
       "error": "Authorized NSE broker feed or final NSDL access unavailable"
-    },
-    {
-      "source": "news_classifier",
-      "error": "No accepted AI responses; transparent deterministic tag fallback"
     }
   ],
   "vendor_price_exported": false,
@@ -215,8 +227,8 @@
     "from_listed_publishers": 400,
     "kept": 36,
     "company_stories": 14,
-    "seconds": 9.2,
-    "slowest_answer_seconds": 0.2,
+    "seconds": 9.5,
+    "slowest_answer_seconds": 0.5,
     "errors": [],
     "advisories": [],
     "feeds": {
@@ -235,14 +247,14 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 4
+          "usable": 3
         },
         {
           "id": "cnbc_technology",
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 22
+          "usable": 20
         },
         {
           "id": "cnbc_economy",
@@ -262,7 +274,7 @@
           "id": "wsj_markets",
           "publisher": "The Wall Street Journal",
           "status": "ok",
-          "items": 60,
+          "items": 61,
           "usable": 30
         },
         {
@@ -324,8 +336,8 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 151,
-      "same_headline_again": 29
+      "older_than_limit": 154,
+      "same_headline_again": 28
     },
     "top_other_sites": []
   },
@@ -337,7 +349,7 @@
     ],
     "rejected_answers": 4,
     "reasons": [
-      "gemini: no answer within 75 seconds",
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use...",
       "openrouter: HTTP 400 (the model did not accept the request): Provider returned error"
@@ -417,6 +429,14 @@
       {
         "id": "nvidia/nemotron-3.5-lightning:free",
         "result": "on the avoid list"
+      }
+    ],
+    "model_results": [
+      {
+        "model": "gemini-flash-latest",
+        "accepted": 5,
+        "rejected": 0,
+        "empty": 0
       }
     ]
   }

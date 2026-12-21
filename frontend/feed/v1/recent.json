@@ -1108,7 +1108,7 @@
    },
    "buckets": {
     "markets": {
-     "week": "mixed",
+     "week": "outflow_led",
      "month": "mixed"
     },
     "sectors": {
@@ -1151,6 +1151,13 @@
   "tone": [],
   "groups": [
    {
+    "id": "markets",
+    "name": "Country and regional markets",
+    "window": "week",
+    "from": "mixed",
+    "to": "outflow_led"
+   },
+   {
     "id": "metals",
     "name": "Metals",
     "window": "month",
@@ -1159,7 +1166,14 @@
    }
   ],
   "week_turned_inflow": [],
-  "week_turned_outflow": []
+  "week_turned_outflow": [
+   {
+    "id": "infrabees",
+    "name": "Nifty Infrastructure ETF (INFRABEES)",
+    "from": "unclear",
+    "to": "outflow"
+   }
+  ]
  },
  "streaks": [
   {
@@ -1178,12 +1192,6 @@
    "id": "bonds",
    "name": "Bonds and credit",
    "verdict": "outflow_led",
-   "sessions": 3
-  },
-  {
-   "id": "markets",
-   "name": "Country and regional markets",
-   "verdict": "mixed",
    "sessions": 3
   },
   {
@@ -1209,6 +1217,12 @@
    "name": "Crypto",
    "verdict": "inflow_led",
    "sessions": 2
+  },
+  {
+   "id": "markets",
+   "name": "Country and regional markets",
+   "verdict": "outflow_led",
+   "sessions": 1
   }
  ],
  "persistent": {
