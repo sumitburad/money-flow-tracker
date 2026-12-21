@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2026-12-21T01:28:19.456737+05:30",
-  "run_slot": "backup",
-  "completed_at_utc": "2026-12-20T20:03:24.864951+00:00",
+  "as_of_ist": "2026-12-21T14:17:37.986459+05:30",
+  "run_slot": "primary",
+  "completed_at_utc": "2026-12-21T08:51:53.302539+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
   "status": "degraded",
@@ -60,21 +60,17 @@
   "institutional_flow_status": "not_configured",
   "ai_classification": {
     "model_configured": true,
-    "model_calls": 8,
-    "model_classified": 5,
-    "rule_fallback": 25,
-    "rejected_model_responses": 7,
-    "providers_used": [
-      "gemini"
-    ],
+    "model_calls": 10,
+    "model_classified": 0,
+    "rule_fallback": 30,
+    "rejected_model_responses": 10,
+    "providers_used": [],
     "empty_reply_retries": 0,
-    "models_seen": [
-      "gemini-flash-latest"
-    ],
+    "models_seen": [],
     "failure_reasons": [
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x4)",
+      "openrouter: HTTP 400 (the model did not accept the request): Provider returned error (x3)",
       "gemini: no answer within 75 seconds (x2)",
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x2)",
-      "openrouter: HTTP 400 (the model did not accept the request): Provider returned error (x2)",
       "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use..."
     ],
     "free_pool": [
@@ -151,21 +147,15 @@
         "result": "on the avoid list"
       }
     ],
-    "model_results": [
-      {
-        "model": "gemini-flash-latest",
-        "accepted": 5,
-        "rejected": 0,
-        "empty": 0
-      }
-    ],
     "human_tag_review_required": true,
     "no_ai_is_not_model_inference": false
   },
   "flow_windows": {
-    "items_with_signal": 60,
+    "items_with_signal": 58,
     "items_in_rotation": 61,
     "items_without_volume": [
+      "hongkong",
+      "japan",
       "dollar",
       "usdinr",
       "eurusd",
@@ -190,6 +180,10 @@
     {
       "source": "institutional_flows",
       "error": "Authorized NSE broker feed or final NSDL access unavailable"
+    },
+    {
+      "source": "news_classifier",
+      "error": "No accepted AI responses; transparent deterministic tag fallback"
     }
   ],
   "vendor_price_exported": false,
@@ -221,8 +215,8 @@
     "from_listed_publishers": 400,
     "kept": 36,
     "company_stories": 14,
-    "seconds": 9.4,
-    "slowest_answer_seconds": 0.3,
+    "seconds": 9.2,
+    "slowest_answer_seconds": 0.2,
     "errors": [],
     "advisories": [],
     "feeds": {
@@ -241,21 +235,21 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 5
+          "usable": 4
         },
         {
           "id": "cnbc_technology",
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 24
+          "usable": 22
         },
         {
           "id": "cnbc_economy",
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 1
+          "usable": 0
         },
         {
           "id": "cnbc_energy",
@@ -268,7 +262,7 @@
           "id": "wsj_markets",
           "publisher": "The Wall Street Journal",
           "status": "ok",
-          "items": 61,
+          "items": 60,
           "usable": 30
         },
         {
@@ -276,14 +270,14 @@
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 40,
-          "usable": 23
+          "usable": 27
         },
         {
           "id": "wsj_economy",
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 36,
-          "usable": 8
+          "usable": 6
         },
         {
           "id": "marketwatch_top",
@@ -304,7 +298,7 @@
           "publisher": "The Economic Times",
           "status": "ok",
           "items": 50,
-          "usable": 18
+          "usable": 22
         },
         {
           "id": "businessline",
@@ -330,8 +324,8 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 153,
-      "same_headline_again": 23
+      "older_than_limit": 151,
+      "same_headline_again": 29
     },
     "top_other_sites": []
   },
@@ -343,8 +337,8 @@
     ],
     "rejected_answers": 4,
     "reasons": [
+      "gemini: no answer within 75 seconds",
       "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "gemini: HTTP 429 (busy, or the daily free limit is used up): You exceeded your current quota, please check your plan and billing details. For mor...",
       "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use...",
       "openrouter: HTTP 400 (the model did not accept the request): Provider returned error"
     ],
@@ -423,14 +417,6 @@
       {
         "id": "nvidia/nemotron-3.5-lightning:free",
         "result": "on the avoid list"
-      }
-    ],
-    "model_results": [
-      {
-        "model": "gemini-flash-latest",
-        "accepted": 5,
-        "rejected": 0,
-        "empty": 0
       }
     ]
   }
