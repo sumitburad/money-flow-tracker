@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2026-12-22T14:16:45.286711+05:30",
-  "run_slot": "primary",
-  "completed_at_utc": "2026-12-22T08:51:42.407812+00:00",
+  "as_of_ist": "2026-12-22T17:30:03.062674+05:30",
+  "run_slot": "backup",
+  "completed_at_utc": "2026-12-22T12:03:51.790419+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
   "status": "degraded",
@@ -61,9 +61,9 @@
   "ai_classification": {
     "model_configured": true,
     "model_calls": 10,
-    "model_classified": 14,
-    "rule_fallback": 16,
-    "rejected_model_responses": 8,
+    "model_classified": 15,
+    "rule_fallback": 15,
+    "rejected_model_responses": 7,
     "providers_used": [
       "openrouter"
     ],
@@ -72,288 +72,8 @@
       "nvidia/nemotron-3-ultra-550b-a55b:free"
     ],
     "failure_reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x5)",
-      "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use...",
-      "openrouter: a tag failed the checks (free-form rationale must have no numerical assertions)",
-      "gemini: no answer within 75 seconds"
-    ],
-    "free_pool": [
-      "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "google/gemma-4-31b-it:free",
-      "google/gemma-4-26b-a4b-it:free"
-    ],
-    "pool_thinking": [
-      "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "google/gemma-4-31b-it:free",
-      "google/gemma-4-26b-a4b-it:free"
-    ],
-    "pool_counts": {
-      "free models with an unknown size that are not on a preferred list": 7,
-      "free models whose name says they are small": 1,
-      "models on the avoid list": 2,
-      "free models seen": 14
-    },
-    "pool_seen": [
-      {
-        "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
-        "result": "asked first, thinks briefly"
-      },
-      {
-        "id": "google/gemma-4-31b-it:free",
-        "result": "backup, thinks briefly"
-      },
-      {
-        "id": "google/gemma-4-26b-a4b-it:free",
-        "result": "backup, thinks briefly"
-      },
-      {
-        "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-        "result": "spare, thinks"
-      },
-      {
-        "id": "prime-intellect/intellect-4:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "scaledown/toolcall-fast:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "~recursive/flint-latest:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "recursive/flint-v1.1:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "scaledown/toolcall:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "liquid/lfm-3-1.7b:free",
-        "result": "too small"
-      },
-      {
-        "id": "nvidia/nemotron-3.5-super-vl:free",
-        "result": "on the avoid list"
-      },
-      {
-        "id": "~z-ai/glm-latest:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "z-ai/glm-5.3:free",
-        "result": "size unknown"
-      },
-      {
-        "id": "nvidia/nemotron-3.5-lightning:free",
-        "result": "on the avoid list"
-      }
-    ],
-    "model_results": [
-      {
-        "model": "nvidia/nemotron-3-ultra-550b-a55b",
-        "accepted": 14,
-        "rejected": 1,
-        "empty": 0
-      }
-    ],
-    "human_tag_review_required": true,
-    "no_ai_is_not_model_inference": false
-  },
-  "flow_windows": {
-    "items_with_signal": 58,
-    "items_in_rotation": 61,
-    "items_without_volume": [
-      "hongkong",
-      "japan",
-      "dollar",
-      "usdinr",
-      "eurusd",
-      "usdjpy",
-      "usdcny",
-      "gbpusd",
-      "platinum"
-    ]
-  },
-  "regime": {
-    "status": "ok",
-    "label": "mixed",
-    "short_term_label": "risk_on",
-    "checks_with_data": {
-      "week": 8,
-      "month": 8
-    },
-    "checks_total": 8
-  },
-  "missing": [],
-  "errors": [
-    {
-      "source": "institutional_flows",
-      "error": "Authorized NSE broker feed or final NSDL access unavailable"
-    }
-  ],
-  "vendor_price_exported": false,
-  "publication": "categorical_research_only",
-  "note": "No privately licensed price tables, broker data, or portfolio records published.",
-  "calendar": {
-    "status": "ok",
-    "fred": {
-      "status": "ok",
-      "rows_seen": 342,
-      "unmatched_releases": [
-        "cpi",
-        "ppi",
-        "jobs",
-        "retail"
-      ]
-    },
-    "events": 3,
-    "advisories": [
-      "No upcoming FRED date was found for: cpi, ppi, jobs, retail. Check the release names in config/events.yaml against FRED."
-    ]
-  },
-  "market_news": {
-    "status": "ok",
-    "queries_asked": 14,
-    "queries_answered": 14,
-    "queries_skipped": 0,
-    "articles_seen": 400,
-    "from_listed_publishers": 399,
-    "kept": 36,
-    "company_stories": 14,
-    "seconds": 9.8,
-    "slowest_answer_seconds": 0.3,
-    "errors": [],
-    "advisories": [],
-    "feeds": {
-      "asked": 14,
-      "answered": 14,
-      "results": [
-        {
-          "id": "cnbc_finance",
-          "publisher": "CNBC",
-          "status": "ok",
-          "items": 30,
-          "usable": 4
-        },
-        {
-          "id": "cnbc_earnings",
-          "publisher": "CNBC",
-          "status": "ok",
-          "items": 30,
-          "usable": 1
-        },
-        {
-          "id": "cnbc_technology",
-          "publisher": "CNBC",
-          "status": "ok",
-          "items": 30,
-          "usable": 20
-        },
-        {
-          "id": "cnbc_economy",
-          "publisher": "CNBC",
-          "status": "ok",
-          "items": 30,
-          "usable": 1
-        },
-        {
-          "id": "cnbc_energy",
-          "publisher": "CNBC",
-          "status": "ok",
-          "items": 30,
-          "usable": 4
-        },
-        {
-          "id": "wsj_markets",
-          "publisher": "The Wall Street Journal",
-          "status": "ok",
-          "items": 61,
-          "usable": 30
-        },
-        {
-          "id": "wsj_technology",
-          "publisher": "The Wall Street Journal",
-          "status": "ok",
-          "items": 40,
-          "usable": 26
-        },
-        {
-          "id": "wsj_economy",
-          "publisher": "The Wall Street Journal",
-          "status": "ok",
-          "items": 36,
-          "usable": 2
-        },
-        {
-          "id": "marketwatch_top",
-          "publisher": "MarketWatch",
-          "status": "ok",
-          "items": 10,
-          "usable": 10
-        },
-        {
-          "id": "et_markets",
-          "publisher": "The Economic Times",
-          "status": "ok",
-          "items": 50,
-          "usable": 29
-        },
-        {
-          "id": "et_stocks",
-          "publisher": "The Economic Times",
-          "status": "ok",
-          "items": 50,
-          "usable": 22
-        },
-        {
-          "id": "businessline",
-          "publisher": "BusinessLine",
-          "status": "ok",
-          "items": 60,
-          "usable": 30
-        },
-        {
-          "id": "mint_markets",
-          "publisher": "Mint",
-          "status": "ok",
-          "items": 35,
-          "usable": 30
-        },
-        {
-          "id": "mint_companies",
-          "publisher": "Mint",
-          "status": "ok",
-          "items": 35,
-          "usable": 30
-        }
-      ]
-    },
-    "dropped": {
-      "not_a_listed_publisher": 1,
-      "older_than_limit": 160,
-      "same_headline_again": 20
-    },
-    "top_other_sites": []
-  },
-  "executive_summary": {
-    "method": "ai_validated",
-    "providers_tried": [
-      "gemini",
-      "openrouter"
-    ],
-    "rejected_answers": 3,
-    "reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x6)",
       "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use..."
-    ],
-    "ai_configured": true,
-    "empty_reply_retries": 0,
-    "models_seen": [
-      "nvidia/nemotron-3-ultra-550b-a55b:free"
     ],
     "free_pool": [
       "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -433,8 +153,295 @@
       {
         "model": "nvidia/nemotron-3-ultra-550b-a55b",
         "accepted": 15,
-        "rejected": 1,
+        "rejected": 0,
         "empty": 0
+      }
+    ],
+    "human_tag_review_required": true,
+    "no_ai_is_not_model_inference": false
+  },
+  "flow_windows": {
+    "items_with_signal": 54,
+    "items_in_rotation": 61,
+    "items_without_volume": [
+      "nifty50",
+      "niftybank",
+      "niftyit",
+      "nifty500",
+      "hongkong",
+      "japan",
+      "dollar",
+      "usdinr",
+      "eurusd",
+      "usdjpy",
+      "usdcny",
+      "gbpusd",
+      "platinum"
+    ]
+  },
+  "regime": {
+    "status": "ok",
+    "label": "mixed",
+    "short_term_label": "risk_on",
+    "checks_with_data": {
+      "week": 8,
+      "month": 8
+    },
+    "checks_total": 8
+  },
+  "missing": [],
+  "errors": [
+    {
+      "source": "institutional_flows",
+      "error": "Authorized NSE broker feed or final NSDL access unavailable"
+    }
+  ],
+  "vendor_price_exported": false,
+  "publication": "categorical_research_only",
+  "note": "No privately licensed price tables, broker data, or portfolio records published.",
+  "calendar": {
+    "status": "ok",
+    "fred": {
+      "status": "ok",
+      "rows_seen": 342,
+      "unmatched_releases": [
+        "cpi",
+        "ppi",
+        "jobs",
+        "retail"
+      ]
+    },
+    "events": 3,
+    "advisories": [
+      "No upcoming FRED date was found for: cpi, ppi, jobs, retail. Check the release names in config/events.yaml against FRED."
+    ]
+  },
+  "market_news": {
+    "status": "ok",
+    "queries_asked": 14,
+    "queries_answered": 14,
+    "queries_skipped": 0,
+    "articles_seen": 400,
+    "from_listed_publishers": 399,
+    "kept": 36,
+    "company_stories": 14,
+    "seconds": 10.4,
+    "slowest_answer_seconds": 0.7,
+    "errors": [],
+    "advisories": [],
+    "feeds": {
+      "asked": 14,
+      "answered": 14,
+      "results": [
+        {
+          "id": "cnbc_finance",
+          "publisher": "CNBC",
+          "status": "ok",
+          "items": 30,
+          "usable": 4
+        },
+        {
+          "id": "cnbc_earnings",
+          "publisher": "CNBC",
+          "status": "ok",
+          "items": 30,
+          "usable": 1
+        },
+        {
+          "id": "cnbc_technology",
+          "publisher": "CNBC",
+          "status": "ok",
+          "items": 30,
+          "usable": 20
+        },
+        {
+          "id": "cnbc_economy",
+          "publisher": "CNBC",
+          "status": "ok",
+          "items": 30,
+          "usable": 1
+        },
+        {
+          "id": "cnbc_energy",
+          "publisher": "CNBC",
+          "status": "ok",
+          "items": 30,
+          "usable": 4
+        },
+        {
+          "id": "wsj_markets",
+          "publisher": "The Wall Street Journal",
+          "status": "ok",
+          "items": 61,
+          "usable": 30
+        },
+        {
+          "id": "wsj_technology",
+          "publisher": "The Wall Street Journal",
+          "status": "ok",
+          "items": 40,
+          "usable": 26
+        },
+        {
+          "id": "wsj_economy",
+          "publisher": "The Wall Street Journal",
+          "status": "ok",
+          "items": 36,
+          "usable": 3
+        },
+        {
+          "id": "marketwatch_top",
+          "publisher": "MarketWatch",
+          "status": "ok",
+          "items": 10,
+          "usable": 10
+        },
+        {
+          "id": "et_markets",
+          "publisher": "The Economic Times",
+          "status": "ok",
+          "items": 50,
+          "usable": 29
+        },
+        {
+          "id": "et_stocks",
+          "publisher": "The Economic Times",
+          "status": "ok",
+          "items": 50,
+          "usable": 20
+        },
+        {
+          "id": "businessline",
+          "publisher": "BusinessLine",
+          "status": "ok",
+          "items": 60,
+          "usable": 30
+        },
+        {
+          "id": "mint_markets",
+          "publisher": "Mint",
+          "status": "ok",
+          "items": 35,
+          "usable": 30
+        },
+        {
+          "id": "mint_companies",
+          "publisher": "Mint",
+          "status": "ok",
+          "items": 35,
+          "usable": 30
+        }
+      ]
+    },
+    "dropped": {
+      "not_a_listed_publisher": 1,
+      "older_than_limit": 161,
+      "same_headline_again": 20
+    },
+    "top_other_sites": []
+  },
+  "executive_summary": {
+    "method": "rules_only",
+    "providers_tried": [
+      "gemini",
+      "openrouter"
+    ],
+    "rejected_answers": 4,
+    "reasons": [
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use...",
+      "openrouter: empty reply from google/gemma-4-31b-it:free: it used all its room thinking (finish: length)"
+    ],
+    "ai_configured": true,
+    "empty_reply_retries": 1,
+    "models_seen": [],
+    "free_pool": [
+      "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "google/gemma-4-31b-it:free",
+      "google/gemma-4-26b-a4b-it:free"
+    ],
+    "pool_thinking": [
+      "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "google/gemma-4-31b-it:free",
+      "google/gemma-4-26b-a4b-it:free"
+    ],
+    "pool_counts": {
+      "free models with an unknown size that are not on a preferred list": 7,
+      "free models whose name says they are small": 1,
+      "models on the avoid list": 2,
+      "free models seen": 14
+    },
+    "pool_seen": [
+      {
+        "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "result": "asked first, thinks briefly"
+      },
+      {
+        "id": "google/gemma-4-31b-it:free",
+        "result": "backup, thinks briefly"
+      },
+      {
+        "id": "google/gemma-4-26b-a4b-it:free",
+        "result": "backup, thinks briefly"
+      },
+      {
+        "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+        "result": "spare, thinks"
+      },
+      {
+        "id": "prime-intellect/intellect-4:free",
+        "result": "size unknown"
+      },
+      {
+        "id": "scaledown/toolcall-fast:free",
+        "result": "size unknown"
+      },
+      {
+        "id": "~recursive/flint-latest:free",
+        "result": "size unknown"
+      },
+      {
+        "id": "recursive/flint-v1.1:free",
+        "result": "size unknown"
+      },
+      {
+        "id": "scaledown/toolcall:free",
+        "result": "size unknown"
+      },
+      {
+        "id": "liquid/lfm-3-1.7b:free",
+        "result": "too small"
+      },
+      {
+        "id": "nvidia/nemotron-3.5-super-vl:free",
+        "result": "on the avoid list"
+      },
+      {
+        "id": "~z-ai/glm-latest:free",
+        "result": "size unknown"
+      },
+      {
+        "id": "z-ai/glm-5.3:free",
+        "result": "size unknown"
+      },
+      {
+        "id": "nvidia/nemotron-3.5-lightning:free",
+        "result": "on the avoid list"
+      }
+    ],
+    "model_results": [
+      {
+        "model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "accepted": 15,
+        "rejected": 0,
+        "empty": 1
+      },
+      {
+        "model": "google/gemma-4-31b-it",
+        "accepted": 0,
+        "rejected": 0,
+        "empty": 1
       }
     ]
   }

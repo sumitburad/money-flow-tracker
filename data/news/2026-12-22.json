@@ -11,17 +11,21 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "4c1818c2b31f7462",
-      "event_type": "central_bank",
+      "event_type": "regulation",
       "region": [
         "US"
       ],
-      "affected": [],
+      "affected": [
+        "US banks"
+      ],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "months",
       "novelty": "new",
-      "confidence": "low",
-      "one_line_reason": "Official headline metadata only; market reaction not independently confirmed",
-      "classifier": "deterministic_rules_NOT_AI",
+      "confidence": "high",
+      "one_line_reason": "Fed maintains capital requirements for large banks until final rule",
+      "classifier": "validated_model_json",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -49,7 +53,7 @@
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Fed proposes updating banking regulation thresholds for economy changes",
+      "one_line_reason": "Fed proposes updating banking regulation thresholds for economic changes",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -80,7 +84,7 @@
       "horizon": "days",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Fed enforcement action against former Heritage State Bank employee",
+      "one_line_reason": "Fed takes enforcement action against former bank employee",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -111,7 +115,7 @@
       "horizon": "days",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Fed terminates enforcement action against Peoples-Marion Bancorp and bank",
+      "one_line_reason": "Fed terminates enforcement action against bank holding company",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -142,7 +146,7 @@
       "horizon": "days",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Fed enforcement actions against former employees of three banks",
+      "one_line_reason": "Fed issues enforcement actions against former employees of multiple banks",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -167,14 +171,13 @@
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials"
+        "US banks"
       ],
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Final regulatory capital rules aim to strengthen banking system resilience",
+      "one_line_reason": "Final regulatory capital rules issued for banks",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -199,16 +202,13 @@
         "US"
       ],
       "affected": [
-        "US dollar index",
-        "US short-term Treasuries",
-        "S&P 500",
-        "Nasdaq 100"
+        "US dollar index"
       ],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "FOMC statement signals monetary policy stance affecting markets",
+      "confidence": "high",
+      "one_line_reason": "FOMC statement released by Federal Reserve",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -233,16 +233,13 @@
         "US"
       ],
       "affected": [
-        "US dollar index",
-        "US long Treasury proxy",
-        "S&P 500",
-        "Nasdaq 100"
+        "US long Treasury proxy"
       ],
       "direction": "unclear",
       "horizon": "weeks",
-      "novelty": "follow_up",
-      "confidence": "medium",
-      "one_line_reason": "Economic projections from FOMC meeting guide rate expectations",
+      "novelty": "new",
+      "confidence": "high",
+      "one_line_reason": "Economic projections released from December FOMC meeting",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -262,19 +259,18 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "2c305426071c0833",
-      "event_type": "corporate",
+      "event_type": "regulation",
       "region": [
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials"
+        "US banks"
       ],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "First Bancorp application approval impacts bank sector sentiment",
+      "one_line_reason": "First Bancorp application approved by Federal Reserve",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -299,14 +295,13 @@
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials"
+        "US banks"
       ],
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "FedNow rule enables instant payments via intermediaries for banks",
+      "one_line_reason": "FedNow rule finalized for bank intermediaries",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -339,7 +334,7 @@
       "horizon": "months",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Regulatory threshold change for mortgage appraisals",
+      "one_line_reason": "Regulatory threshold change for mortgage appraisal exemptions",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -372,7 +367,7 @@
       "horizon": "months",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "New consumer lending rule thresholds announced",
+      "one_line_reason": "New dollar thresholds for consumer lending rules",
       "classifier": "validated_model_json",
       "model_provider": "openrouter",
       "model_name": "openrouter/free",
@@ -430,9 +425,7 @@
       "region": [
         "US"
       ],
-      "affected": [
-        "US banks"
-      ],
+      "affected": [],
       "direction": "unclear",
       "horizon": "intraday",
       "novelty": "new",
@@ -457,7 +450,7 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "82acfac704767e41",
-      "event_type": "liquidity",
+      "event_type": "central_bank",
       "region": [
         "US"
       ],
