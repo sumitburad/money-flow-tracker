@@ -38,17 +38,21 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "6588a23670175bbf",
-      "event_type": "central_bank",
+      "event_type": "regulation",
       "region": [
         "US"
       ],
-      "affected": [],
+      "affected": [
+        "US banks"
+      ],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "months",
       "novelty": "new",
-      "confidence": "low",
-      "one_line_reason": "Official headline metadata only; market reaction not independently confirmed",
-      "classifier": "deterministic_rules_NOT_AI",
+      "confidence": "high",
+      "one_line_reason": "Fed proposes updating banking regulation thresholds for economy changes",
+      "classifier": "validated_model_json",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -65,17 +69,21 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "e8e89a794beb02e9",
-      "event_type": "central_bank",
+      "event_type": "regulation",
       "region": [
         "US"
       ],
-      "affected": [],
+      "affected": [
+        "US banks"
+      ],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
-      "confidence": "low",
-      "one_line_reason": "Official headline metadata only; market reaction not independently confirmed",
-      "classifier": "deterministic_rules_NOT_AI",
+      "confidence": "high",
+      "one_line_reason": "Fed enforcement action against former Heritage State Bank employee",
+      "classifier": "validated_model_json",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -92,17 +100,21 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "1a73ddddbdcb317e",
-      "event_type": "central_bank",
+      "event_type": "regulation",
       "region": [
         "US"
       ],
-      "affected": [],
+      "affected": [
+        "US banks"
+      ],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
-      "confidence": "low",
-      "one_line_reason": "Official headline metadata only; market reaction not independently confirmed",
-      "classifier": "deterministic_rules_NOT_AI",
+      "confidence": "high",
+      "one_line_reason": "Fed terminates enforcement action against Peoples-Marion Bancorp and bank",
+      "classifier": "validated_model_json",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -119,17 +131,21 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "b9b90917810b54ff",
-      "event_type": "central_bank",
+      "event_type": "regulation",
       "region": [
         "US"
       ],
-      "affected": [],
+      "affected": [
+        "US banks"
+      ],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
-      "confidence": "low",
-      "one_line_reason": "Official headline metadata only; market reaction not independently confirmed",
-      "classifier": "deterministic_rules_NOT_AI",
+      "confidence": "high",
+      "one_line_reason": "Fed enforcement actions against former employees of three banks",
+      "classifier": "validated_model_json",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -157,11 +173,11 @@
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
-      "confidence": "high",
-      "one_line_reason": "Final rules modernizing bank capital requirements directly impact US banking and financial institutions.",
+      "confidence": "medium",
+      "one_line_reason": "Final regulatory capital rules aim to strengthen banking system resilience",
       "classifier": "validated_model_json",
-      "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -183,18 +199,19 @@
         "US"
       ],
       "affected": [
-        "S&P 500",
         "US dollar index",
-        "US long Treasury proxy"
+        "US short-term Treasuries",
+        "S&P 500",
+        "Nasdaq 100"
       ],
       "direction": "unclear",
-      "horizon": "intraday",
+      "horizon": "days",
       "novelty": "new",
-      "confidence": "high",
-      "one_line_reason": "Federal Reserve policy statements alter interest rate outlooks and broadly influence domestic equity and debt markets.",
+      "confidence": "medium",
+      "one_line_reason": "FOMC statement signals monetary policy stance affecting markets",
       "classifier": "validated_model_json",
-      "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -216,18 +233,19 @@
         "US"
       ],
       "affected": [
-        "S&P 500",
         "US dollar index",
-        "US long Treasury proxy"
+        "US long Treasury proxy",
+        "S&P 500",
+        "Nasdaq 100"
       ],
       "direction": "unclear",
-      "horizon": "days",
-      "novelty": "new",
-      "confidence": "high",
-      "one_line_reason": "Economic projections from the central bank guide market expectations for growth and monetary policy.",
+      "horizon": "weeks",
+      "novelty": "follow_up",
+      "confidence": "medium",
+      "one_line_reason": "Economic projections from FOMC meeting guide rate expectations",
       "classifier": "validated_model_json",
-      "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -244,7 +262,7 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "2c305426071c0833",
-      "event_type": "regulation",
+      "event_type": "corporate",
       "region": [
         "US"
       ],
@@ -253,13 +271,13 @@
         "US financials"
       ],
       "direction": "unclear",
-      "horizon": "weeks",
+      "horizon": "days",
       "novelty": "new",
-      "confidence": "high",
-      "one_line_reason": "Regulatory approval of an application benefits the involved banking entity within the sector.",
+      "confidence": "medium",
+      "one_line_reason": "First Bancorp application approval impacts bank sector sentiment",
       "classifier": "validated_model_json",
-      "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -287,11 +305,11 @@
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
-      "confidence": "high",
-      "one_line_reason": "Allowing intermediaries for instant payment services enhances operational flexibility for domestic banks and credit unions.",
+      "confidence": "medium",
+      "one_line_reason": "FedNow rule enables instant payments via intermediaries for banks",
       "classifier": "validated_model_json",
-      "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -314,16 +332,17 @@
       ],
       "affected": [
         "US banks",
-        "US financials"
+        "US financials",
+        "US real estate"
       ],
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Federal agencies set mortgage loan appraisal exemption thresholds affecting banking compliance.",
+      "one_line_reason": "Regulatory threshold change for mortgage appraisals",
       "classifier": "validated_model_json",
-      "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -346,16 +365,17 @@
       ],
       "affected": [
         "US banks",
-        "US financials"
+        "US financials",
+        "US consumer discretionary"
       ],
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Updated dollar thresholds for lending and leasing rules affect consumer credit regulation.",
+      "one_line_reason": "New consumer lending rule thresholds announced",
       "classifier": "validated_model_json",
-      "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -377,17 +397,19 @@
         "US"
       ],
       "affected": [
-        "US long Treasury proxy",
-        "US short-term Treasuries"
+        "US banks",
+        "US financials",
+        "US short-term Treasuries",
+        "US dollar index"
       ],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "weeks",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Minutes of discount rate meetings show central bank discussions without clear market bias.",
+      "one_line_reason": "Discount rate meeting minutes released",
       "classifier": "validated_model_json",
-      "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -408,15 +430,17 @@
       "region": [
         "US"
       ],
-      "affected": [],
+      "affected": [
+        "US banks"
+      ],
       "direction": "unclear",
       "horizon": "intraday",
       "novelty": "new",
-      "confidence": "high",
-      "one_line_reason": "Academic competition announcement does not impact financial markets.",
+      "confidence": "low",
+      "one_line_reason": "Educational competition winners announced",
       "classifier": "validated_model_json",
-      "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -439,16 +463,17 @@
       ],
       "affected": [
         "US banks",
-        "US financials"
+        "US financials",
+        "US short-term Treasuries"
       ],
       "direction": "unclear",
       "horizon": "weeks",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Survey results on bank reserve balance strategies provide insights into banking system liquidity.",
+      "one_line_reason": "Survey on bank reserve management strategies released",
       "classifier": "validated_model_json",
-      "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_provider": "openrouter",
+      "model_name": "openrouter/free",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"

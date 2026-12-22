@@ -1,20 +1,20 @@
-# Global Money-Flow Brief | 2026-12-22T04:28:46.348560+05:30
+# Global Money-Flow Brief | 2026-12-22T14:16:45.286711+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
-## Executive summary (rule-based, no AI used)
-Money flow across the tracked markets is mixed in all three windows (month, week and latest day).
+## Executive summary (AI-written, rule-checked)
+Mixed flows persist; size and style attract money while bonds and crypto see outflows; risk tone improves to risk‑on weekly.
 
-Over the week, money appears to be moving into Size and style and Crypto and out of Bonds and credit. Over the month, money appears to be moving into Size and style and out of Crypto and Real estate (REITs). Among sectors and themes this week, inflow is visible in AI and big-data theme, US technology, US financials, Nifty Pharma ETF (PHARMABEES) and US energy and outflow in US consumer staples. Flow is improving in Real estate (REITs) and weakening in Size and style. The risk-tone checklist reads mixed over the month and risk-on over the last week, so the short-term mood is improving.
+Day shows mixed participation with crypto leading outflows. Week sees inflows into size and style and crypto, while bonds and credit face outflows. Month favors size and style but crypto and global real estate see outflows. Equity sectors show AI theme, technology, financials, pharma gaining weekly; consumer staples losing. Markets show S&P five hundred, Nasdaq one hundred, Euro area, emerging markets inflows weekly; India and Korea outflows. Risk tone mixed monthly, risk‑on weekly, shift improving.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: mixed over the last month and risk-on over the last week (the short-term picture is improving).
 
 ## Where money is flowing
 **Data — supportive evidence:**
-- Nifty 50: Bullish (Steady); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/%5ENSEI/history/)
-- Nifty IT: Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/%5ECNXIT/history/)
-- Nifty 500: Bullish (Steady); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/%5ECRSLDX/history/)
+- US real estate: Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/XLRE/history/)
+- US communications: Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/XLC/history/)
+- Nifty IT ETF (ITBEES): Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/ITBEES.NS/history/)
 **Data — opposing evidence:**
 - No qualifying directional signal; data may be incomplete.
 
@@ -37,4 +37,4 @@ Risk tone, from a checklist of market groups: mixed over the last month and risk
 - US economic growth (GDP): 2026-12-23 (tomorrow). Date from FRED's release calendar.
 - Fed interest-rate decision (FOMC): 2027-01-27 (in 36 days). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-22T04:28:46.348560+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-22T14:16:45.286711+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._

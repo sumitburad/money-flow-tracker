@@ -1,6 +1,6 @@
 {
  "schema": "recent-1",
- "latest_session": "2026-12-21",
+ "latest_session": "2026-12-22",
  "notice": "Built from the dashboard's own dated daily snapshots. Words and counts only. It describes what already happened and is not a signal to buy or sell.",
  "buckets": [
   {
@@ -1101,6 +1101,52 @@
   },
   {
    "session": "2026-12-21",
+   "run_day": "2026-12-21",
+   "tone": {
+    "month": "mixed",
+    "week": "mixed"
+   },
+   "buckets": {
+    "markets": {
+     "week": "outflow_led",
+     "month": "mixed"
+    },
+    "sectors": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "size_style": {
+     "week": "inflow_led",
+     "month": "mixed"
+    },
+    "bonds": {
+     "week": "outflow_led",
+     "month": "mixed"
+    },
+    "currencies": {
+     "week": "not_applicable",
+     "month": "not_applicable"
+    },
+    "metals": {
+     "week": "mixed",
+     "month": "outflow_led"
+    },
+    "energy": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "crypto": {
+     "week": "inflow_led",
+     "month": "outflow_led"
+    },
+    "real_estate": {
+     "week": "mixed",
+     "month": "outflow_led"
+    }
+   }
+  },
+  {
+   "session": "2026-12-22",
    "run_day": "2026-12-22",
    "tone": {
     "month": "mixed",
@@ -1147,7 +1193,7 @@
   }
  ],
  "changes": {
-  "since": "2026-12-19",
+  "since": "2026-12-21",
   "tone": [
    {
     "window": "week",
@@ -1157,11 +1203,25 @@
   ],
   "groups": [
    {
+    "id": "markets",
+    "name": "Country and regional markets",
+    "window": "week",
+    "from": "outflow_led",
+    "to": "mixed"
+   },
+   {
     "id": "size_style",
     "name": "Size and style",
     "window": "month",
     "from": "mixed",
     "to": "inflow_led"
+   },
+   {
+    "id": "metals",
+    "name": "Metals",
+    "window": "month",
+    "from": "outflow_led",
+    "to": "mixed"
    }
   ],
   "week_turned_inflow": [
@@ -1198,49 +1258,49 @@
    "id": "metals",
    "name": "Metals",
    "verdict": "mixed",
-   "sessions": 18
+   "sessions": 19
   },
   {
    "id": "energy",
    "name": "Energy commodities",
    "verdict": "mixed",
-   "sessions": 5
+   "sessions": 6
   },
   {
    "id": "bonds",
    "name": "Bonds and credit",
    "verdict": "outflow_led",
+   "sessions": 4
+  },
+  {
+   "id": "sectors",
+   "name": "Equity sectors and themes",
+   "verdict": "mixed",
+   "sessions": 4
+  },
+  {
+   "id": "real_estate",
+   "name": "Real estate (REITs)",
+   "verdict": "mixed",
+   "sessions": 4
+  },
+  {
+   "id": "size_style",
+   "name": "Size and style",
+   "verdict": "inflow_led",
+   "sessions": 4
+  },
+  {
+   "id": "crypto",
+   "name": "Crypto",
+   "verdict": "inflow_led",
    "sessions": 3
   },
   {
    "id": "markets",
    "name": "Country and regional markets",
    "verdict": "mixed",
-   "sessions": 3
-  },
-  {
-   "id": "sectors",
-   "name": "Equity sectors and themes",
-   "verdict": "mixed",
-   "sessions": 3
-  },
-  {
-   "id": "real_estate",
-   "name": "Real estate (REITs)",
-   "verdict": "mixed",
-   "sessions": 3
-  },
-  {
-   "id": "size_style",
-   "name": "Size and style",
-   "verdict": "inflow_led",
-   "sessions": 3
-  },
-  {
-   "id": "crypto",
-   "name": "Crypto",
-   "verdict": "inflow_led",
-   "sessions": 2
+   "sessions": 1
   }
  ],
  "persistent": {
@@ -1250,12 +1310,7 @@
    {
     "id": "pharmabees",
     "name": "Nifty Pharma ETF (PHARMABEES)",
-    "sessions": 7
-   },
-   {
-    "id": "naturalgas",
-    "name": "Natural gas",
-    "sessions": 6
+    "sessions": 8
    },
    {
     "id": "dollar_etf",
@@ -1270,38 +1325,43 @@
   ],
   "outflow": [
    {
+    "id": "euro_etf",
+    "name": "Euro (ETF proxy)",
+    "sessions": 9
+   },
+   {
     "id": "us_banks",
     "name": "US banks",
     "sessions": 9
    },
    {
-    "id": "euro_etf",
-    "name": "Euro (ETF proxy)",
-    "sessions": 8
+    "id": "china",
+    "name": "China equities proxy",
+    "sessions": 6
    },
    {
-    "id": "us_financials",
-    "name": "US financials",
-    "sessions": 7
+    "id": "korea",
+    "name": "South Korea equities (ETF proxy)",
+    "sessions": 6
    },
    {
-    "id": "us_growth",
-    "name": "US growth stocks",
-    "sessions": 7
-   },
-   {
-    "id": "us_utilities",
-    "name": "US utilities",
-    "sessions": 7
-   },
-   {
-    "id": "us_value",
-    "name": "US value stocks",
-    "sessions": 7
+    "id": "uk",
+    "name": "UK equities",
+    "sessions": 6
    },
    {
     "id": "us_energy",
     "name": "US energy",
+    "sessions": 6
+   },
+   {
+    "id": "us_financials",
+    "name": "US financials",
+    "sessions": 6
+   },
+   {
+    "id": "us_growth",
+    "name": "US growth stocks",
     "sessions": 6
    },
    {
@@ -1317,6 +1377,16 @@
    {
     "id": "russell2000",
     "name": "US small-cap stocks",
+    "sessions": 6
+   },
+   {
+    "id": "us_utilities",
+    "name": "US utilities",
+    "sessions": 6
+   },
+   {
+    "id": "us_value",
+    "name": "US value stocks",
     "sessions": 6
    }
   ]
