@@ -1012,11 +1012,11 @@
    "run_day": "2026-12-23",
    "tone": {
     "month": "mixed",
-    "week": "risk_on"
+    "week": "mixed"
    },
    "buckets": {
     "markets": {
-     "week": "inflow_led",
+     "week": "mixed",
      "month": "mixed"
     },
     "sectors": {
@@ -1024,8 +1024,8 @@
      "month": "mixed"
     },
     "size_style": {
-     "week": "inflow_led",
-     "month": "inflow_led"
+     "week": "mixed",
+     "month": "mixed"
     },
     "bonds": {
      "week": "mixed",
@@ -1048,7 +1048,7 @@
      "month": "outflow_led"
     },
     "real_estate": {
-     "week": "mixed",
+     "week": "inflow_led",
      "month": "inflow_led"
     }
    }
@@ -1056,14 +1056,27 @@
  ],
  "changes": {
   "since": "2026-12-22",
-  "tone": [],
+  "tone": [
+   {
+    "window": "week",
+    "from": "risk_on",
+    "to": "mixed"
+   }
+  ],
   "groups": [
    {
-    "id": "markets",
-    "name": "Country and regional markets",
+    "id": "size_style",
+    "name": "Size and style",
     "window": "week",
-    "from": "mixed",
-    "to": "inflow_led"
+    "from": "inflow_led",
+    "to": "mixed"
+   },
+   {
+    "id": "size_style",
+    "name": "Size and style",
+    "window": "month",
+    "from": "inflow_led",
+    "to": "mixed"
    },
    {
     "id": "bonds",
@@ -1082,6 +1095,13 @@
    {
     "id": "real_estate",
     "name": "Real estate (REITs)",
+    "window": "week",
+    "from": "mixed",
+    "to": "inflow_led"
+   },
+   {
+    "id": "real_estate",
+    "name": "Real estate (REITs)",
     "window": "month",
     "from": "outflow_led",
     "to": "inflow_led"
@@ -1089,20 +1109,32 @@
   ],
   "week_turned_inflow": [
    {
-    "id": "korea",
-    "name": "South Korea equities (ETF proxy)",
-    "from": "outflow",
-    "to": "inflow"
-   },
-   {
-    "id": "taiwan",
-    "name": "Taiwan equities (ETF proxy)",
+    "id": "global_reit",
+    "name": "Global ex-US real estate (REITs)",
     "from": "unclear",
     "to": "inflow"
    },
    {
-    "id": "us_highyield",
-    "name": "US high-yield credit proxy",
+    "id": "semis",
+    "name": "Semiconductors",
+    "from": "unclear",
+    "to": "inflow"
+   },
+   {
+    "id": "us_banks",
+    "name": "US banks",
+    "from": "unclear",
+    "to": "inflow"
+   },
+   {
+    "id": "us_communications",
+    "name": "US communications",
+    "from": "unclear",
+    "to": "inflow"
+   },
+   {
+    "id": "us_healthcare",
+    "name": "US healthcare",
     "from": "unclear",
     "to": "inflow"
    }
@@ -1129,16 +1161,10 @@
    "sessions": 4
   },
   {
-   "id": "real_estate",
-   "name": "Real estate (REITs)",
+   "id": "markets",
+   "name": "Country and regional markets",
    "verdict": "mixed",
-   "sessions": 4
-  },
-  {
-   "id": "size_style",
-   "name": "Size and style",
-   "verdict": "inflow_led",
-   "sessions": 4
+   "sessions": 2
   },
   {
    "id": "bonds",
@@ -1147,14 +1173,20 @@
    "sessions": 1
   },
   {
-   "id": "markets",
-   "name": "Country and regional markets",
+   "id": "crypto",
+   "name": "Crypto",
+   "verdict": "mixed",
+   "sessions": 1
+  },
+  {
+   "id": "real_estate",
+   "name": "Real estate (REITs)",
    "verdict": "inflow_led",
    "sessions": 1
   },
   {
-   "id": "crypto",
-   "name": "Crypto",
+   "id": "size_style",
+   "name": "Size and style",
    "verdict": "mixed",
    "sessions": 1
   }

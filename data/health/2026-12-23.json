@@ -1,9 +1,188 @@
 {
-  "as_of_ist": "2026-12-23T19:45:50.497275+05:30",
-  "run_slot": "primary",
-  "completed_at_utc": "2026-12-23T14:19:39.320426+00:00",
+  "as_of_ist": "2026-12-23T21:21:11.704141+05:30",
+  "run_slot": "manual",
+  "completed_at_utc": "2026-12-23T15:55:29.287795+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
+  "rebuilt_days": {
+    "sp500": [
+      "2026-12-22"
+    ],
+    "nasdaq100": [
+      "2026-12-22"
+    ],
+    "nifty50": [
+      "2026-12-22"
+    ],
+    "niftybank": [
+      "2026-12-22"
+    ],
+    "niftyit": [
+      "2026-12-22"
+    ],
+    "nifty500": [
+      "2026-12-22"
+    ],
+    "niftymid": [
+      "2026-12-18",
+      "2026-12-21"
+    ],
+    "niftysmall": [
+      "2026-12-18",
+      "2026-12-21"
+    ],
+    "china": [
+      "2026-12-22"
+    ],
+    "hongkong": [
+      "2026-12-22"
+    ],
+    "europe": [
+      "2026-12-22"
+    ],
+    "japan": [
+      "2026-12-22",
+      "2026-12-23"
+    ],
+    "uk": [
+      "2026-12-22"
+    ],
+    "em": [
+      "2026-12-22"
+    ],
+    "russell2000": [
+      "2026-12-22"
+    ],
+    "us_growth": [
+      "2026-12-22"
+    ],
+    "us_value": [
+      "2026-12-22"
+    ],
+    "semis": [
+      "2026-12-22"
+    ],
+    "us_technology": [
+      "2026-12-22"
+    ],
+    "us_financials": [
+      "2026-12-22"
+    ],
+    "us_banks": [
+      "2026-12-22"
+    ],
+    "us_healthcare": [
+      "2026-12-22"
+    ],
+    "us_energy": [
+      "2026-12-22"
+    ],
+    "us_industrials": [
+      "2026-12-22"
+    ],
+    "us_staples": [
+      "2026-12-22"
+    ],
+    "us_consumer": [
+      "2026-12-22"
+    ],
+    "us_utilities": [
+      "2026-12-22"
+    ],
+    "us_realestate": [
+      "2026-12-22"
+    ],
+    "us_materials": [
+      "2026-12-22"
+    ],
+    "us_communications": [
+      "2026-12-22"
+    ],
+    "us_treasury": [
+      "2026-12-22"
+    ],
+    "us_credit": [
+      "2026-12-22"
+    ],
+    "us_highyield": [
+      "2026-12-22"
+    ],
+    "vix": [
+      "2026-12-22"
+    ],
+    "indiavix": [
+      "2026-12-22"
+    ],
+    "taiwan": [
+      "2026-12-22"
+    ],
+    "korea": [
+      "2026-12-22"
+    ],
+    "brazil": [
+      "2026-12-22"
+    ],
+    "india_etf": [
+      "2026-12-22"
+    ],
+    "ai_theme": [
+      "2026-12-22"
+    ],
+    "global_reit": [
+      "2026-12-22"
+    ],
+    "us_short_treasury": [
+      "2026-12-22"
+    ],
+    "us_tips": [
+      "2026-12-22"
+    ],
+    "em_bonds": [
+      "2026-12-22"
+    ],
+    "dollar_etf": [
+      "2026-12-22"
+    ],
+    "euro_etf": [
+      "2026-12-22"
+    ],
+    "yen_etf": [
+      "2026-12-22"
+    ],
+    "pound_etf": [
+      "2026-12-22"
+    ],
+    "gold_etf": [
+      "2026-12-22"
+    ],
+    "silver_etf": [
+      "2026-12-22"
+    ],
+    "niftybees": [
+      "2026-12-18",
+      "2026-12-21"
+    ],
+    "bankbees": [
+      "2026-12-18",
+      "2026-12-21"
+    ],
+    "itbees": [
+      "2026-12-18",
+      "2026-12-21"
+    ],
+    "psubnkbees": [
+      "2026-12-18",
+      "2026-12-21"
+    ],
+    "infrabees": [
+      "2026-12-18",
+      "2026-12-21"
+    ],
+    "goldbees": [
+      "2026-12-18",
+      "2026-12-21"
+    ]
+  },
   "status": "degraded",
   "items_configured": 73,
   "price_proxies_current": 73,
@@ -60,10 +239,10 @@
   "institutional_flow_status": "not_configured",
   "ai_classification": {
     "model_configured": true,
-    "model_calls": 6,
-    "model_classified": 15,
-    "rule_fallback": 15,
-    "rejected_model_responses": 3,
+    "model_calls": 9,
+    "model_classified": 5,
+    "rule_fallback": 25,
+    "rejected_model_responses": 8,
     "providers_used": [
       "gemini"
     ],
@@ -72,13 +251,89 @@
       "gemini-3.5-flash"
     ],
     "failure_reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x2)",
-      "gemini: no answer within 75 seconds"
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x4)",
+      "gemini: no answer within 75 seconds",
+      "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use...",
+      "openrouter: the provider reported: Provider timed out after 10951ms"
+    ],
+    "free_pool": [
+      "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "particle-ai/particle-1:free",
+      "google/gemma-4-31b-it:free"
+    ],
+    "pool_thinking": [
+      "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "particle-ai/particle-1:free",
+      "google/gemma-4-31b-it:free"
+    ],
+    "pool_counts": {
+      "free models with an unknown size that are not on a preferred list": 6,
+      "free models whose name says they are small": 1,
+      "models on the avoid list": 2,
+      "free models seen": 14
+    },
+    "pool_seen": [
+      {
+        "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "result": "asked first, thinks briefly"
+      },
+      {
+        "id": "particle-ai/particle-1:free",
+        "result": "backup, thinks briefly"
+      },
+      {
+        "id": "google/gemma-4-31b-it:free",
+        "result": "backup, thinks briefly"
+      },
+      {
+        "id": "google/gemma-4-26b-a4b-it:free",
+        "result": "spare, thinks"
+      },
+      {
+        "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+        "result": "spare, thinks"
+      },
+      {
+        "id": "prime-intellect/intellect-4:free",
+        "result": "size unknown"
+      },
+      {
+        "id": "~recursive/flint-latest:free",
+        "result": "size unknown"
+      },
+      {
+        "id": "recursive/flint-v1.1:free",
+        "result": "size unknown"
+      },
+      {
+        "id": "scaledown/toolcall:free",
+        "result": "size unknown"
+      },
+      {
+        "id": "liquid/lfm-3-1.7b:free",
+        "result": "too small"
+      },
+      {
+        "id": "nvidia/nemotron-3.5-super-vl:free",
+        "result": "on the avoid list"
+      },
+      {
+        "id": "~z-ai/glm-latest:free",
+        "result": "size unknown"
+      },
+      {
+        "id": "z-ai/glm-5.3:free",
+        "result": "size unknown"
+      },
+      {
+        "id": "nvidia/nemotron-3.5-lightning:free",
+        "result": "on the avoid list"
+      }
     ],
     "model_results": [
       {
         "model": "gemini-3.5-flash",
-        "accepted": 15,
+        "accepted": 5,
         "rejected": 0,
         "empty": 0
       }
@@ -87,28 +342,31 @@
     "no_ai_is_not_model_inference": false
   },
   "flow_windows": {
-    "items_with_signal": 54,
+    "items_with_signal": 52,
     "items_in_rotation": 61,
     "items_without_volume": [
+      "sp500",
       "nifty50",
       "niftybank",
       "niftyit",
       "nifty500",
       "hongkong",
       "japan",
+      "uk",
       "dollar",
       "usdinr",
       "eurusd",
       "usdjpy",
       "usdcny",
       "gbpusd",
-      "platinum"
+      "platinum",
+      "pound_etf"
     ]
   },
   "regime": {
     "status": "ok",
     "label": "mixed",
-    "short_term_label": "risk_on",
+    "short_term_label": "mixed",
     "checks_with_data": {
       "week": 8,
       "month": 8
@@ -157,7 +415,7 @@
     "from_listed_publishers": 400,
     "kept": 36,
     "company_stories": 14,
-    "seconds": 10.2,
+    "seconds": 10.3,
     "slowest_answer_seconds": 0.4,
     "errors": [],
     "advisories": [],
@@ -184,7 +442,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 28
+          "usable": 29
         },
         {
           "id": "cnbc_economy",
@@ -219,7 +477,7 @@
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 36,
-          "usable": 12
+          "usable": 11
         },
         {
           "id": "marketwatch_top",
@@ -267,29 +525,105 @@
     },
     "dropped": {
       "older_than_limit": 128,
-      "same_headline_again": 20,
+      "same_headline_again": 21,
       "unusable_headline": 1
     },
     "top_other_sites": []
   },
   "executive_summary": {
-    "method": "ai_validated",
+    "method": "rules_only",
     "providers_tried": [
-      "gemini"
+      "gemini",
+      "openrouter"
     ],
-    "rejected_answers": 1,
+    "rejected_answers": 4,
     "reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use...",
+      "openrouter: the provider reported: Provider timed out after 13520ms"
     ],
     "ai_configured": true,
     "empty_reply_retries": 0,
-    "models_seen": [
-      "gemini-3.5-flash"
+    "models_seen": [],
+    "free_pool": [
+      "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "particle-ai/particle-1:free",
+      "google/gemma-4-31b-it:free"
+    ],
+    "pool_thinking": [
+      "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "particle-ai/particle-1:free",
+      "google/gemma-4-31b-it:free"
+    ],
+    "pool_counts": {
+      "free models with an unknown size that are not on a preferred list": 6,
+      "free models whose name says they are small": 1,
+      "models on the avoid list": 2,
+      "free models seen": 14
+    },
+    "pool_seen": [
+      {
+        "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "result": "asked first, thinks briefly"
+      },
+      {
+        "id": "particle-ai/particle-1:free",
+        "result": "backup, thinks briefly"
+      },
+      {
+        "id": "google/gemma-4-31b-it:free",
+        "result": "backup, thinks briefly"
+      },
+      {
+        "id": "google/gemma-4-26b-a4b-it:free",
+        "result": "spare, thinks"
+      },
+      {
+        "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+        "result": "spare, thinks"
+      },
+      {
+        "id": "prime-intellect/intellect-4:free",
+        "result": "size unknown"
+      },
+      {
+        "id": "~recursive/flint-latest:free",
+        "result": "size unknown"
+      },
+      {
+        "id": "recursive/flint-v1.1:free",
+        "result": "size unknown"
+      },
+      {
+        "id": "scaledown/toolcall:free",
+        "result": "size unknown"
+      },
+      {
+        "id": "liquid/lfm-3-1.7b:free",
+        "result": "too small"
+      },
+      {
+        "id": "nvidia/nemotron-3.5-super-vl:free",
+        "result": "on the avoid list"
+      },
+      {
+        "id": "~z-ai/glm-latest:free",
+        "result": "size unknown"
+      },
+      {
+        "id": "z-ai/glm-5.3:free",
+        "result": "size unknown"
+      },
+      {
+        "id": "nvidia/nemotron-3.5-lightning:free",
+        "result": "on the avoid list"
+      }
     ],
     "model_results": [
       {
         "model": "gemini-3.5-flash",
-        "accepted": 16,
+        "accepted": 5,
         "rejected": 0,
         "empty": 0
       }
