@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23T10:20:00.897963+05:30",
+  "as_of": "2026-12-23T19:45:50.497275+05:30",
   "items": [
     {
       "id": "sp500",
@@ -10,31 +10,31 @@
       "symbol": "^GSPC",
       "asset_type": "equity",
       "proxy_is_not_direct_flow": true,
-      "observation_date": "2026-12-22",
+      "observation_date": "2026-12-21",
       "price_source": "https://finance.yahoo.com/quote/%5EGSPC/history/",
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-21",
         "day": {
-          "price": "down",
+          "price": "up",
           "volume": "down",
-          "signal": "outflow_fading"
+          "signal": "inflow_fading"
         },
         "week": {
+          "price": "up",
+          "volume": "up",
+          "signal": "inflow"
+        },
+        "month": {
           "price": "up",
           "volume": "flat",
           "signal": "unclear"
         },
-        "month": {
-          "price": "flat",
-          "volume": "flat",
-          "signal": "unclear"
-        },
-        "trend": "weakening"
+        "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:35.005324+00:00",
+      "collected_at_utc": "2026-12-23T14:19:22.100684+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -43,14 +43,14 @@
           "state": "supportive",
           "evidence": "Up-session versus down-session volume over 20 observations; NOT net institutional flow",
           "source": "https://finance.yahoo.com/quote/%5EGSPC/history/",
-          "observed_at": "2026-12-22",
+          "observed_at": "2026-12-21",
           "method": "volume_participation_proxy"
         },
         "price_trend": {
           "state": "neutral",
           "evidence": "Close and 50/200-session trend confirmation",
           "source": "https://finance.yahoo.com/quote/%5EGSPC/history/",
-          "observed_at": "2026-12-22",
+          "observed_at": "2026-12-21",
           "method": "price_trend"
         },
         "breadth": {
@@ -91,21 +91,21 @@
       "symbol": "^NDX",
       "asset_type": "equity",
       "proxy_is_not_direct_flow": true,
-      "observation_date": "2026-12-22",
+      "observation_date": "2026-12-21",
       "price_source": "https://finance.yahoo.com/quote/%5ENDX/history/",
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-21",
         "day": {
-          "price": "down",
+          "price": "flat",
           "volume": "down",
-          "signal": "outflow_fading"
+          "signal": "unclear"
         },
         "week": {
           "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "volume": "up",
+          "signal": "inflow"
         },
         "month": {
           "price": "up",
@@ -115,7 +115,7 @@
         "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:35.115384+00:00",
+      "collected_at_utc": "2026-12-23T14:19:22.334316+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Moderate",
@@ -124,14 +124,14 @@
           "state": "supportive",
           "evidence": "Up-session versus down-session volume over 20 observations; NOT net institutional flow",
           "source": "https://finance.yahoo.com/quote/%5ENDX/history/",
-          "observed_at": "2026-12-22",
+          "observed_at": "2026-12-21",
           "method": "volume_participation_proxy"
         },
         "price_trend": {
           "state": "neutral",
           "evidence": "Close and 50/200-session trend confirmation",
           "source": "https://finance.yahoo.com/quote/%5ENDX/history/",
-          "observed_at": "2026-12-22",
+          "observed_at": "2026-12-21",
           "method": "price_trend"
         },
         "breadth": {
@@ -177,26 +177,26 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-23",
         "day": {
-          "price": "down",
-          "volume": "down",
-          "signal": "outflow_fading"
+          "price": "flat",
+          "volume": "not_available",
+          "signal": "not_available"
         },
         "week": {
           "price": "down",
-          "volume": "flat",
-          "signal": "unclear"
+          "volume": "not_available",
+          "signal": "not_available"
         },
         "month": {
           "price": "flat",
-          "volume": "down",
-          "signal": "unclear"
+          "volume": "not_available",
+          "signal": "not_available"
         },
-        "trend": "weakening"
+        "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-23T04:55:35.216558+00:00",
+      "collected_at_utc": "2026-12-23T14:19:22.581266+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -207,7 +207,7 @@
           "source": null
         },
         "price_trend": {
-          "state": "neutral",
+          "state": "supportive",
           "evidence": "Close and 50/200-session trend confirmation",
           "source": "https://finance.yahoo.com/quote/%5ENSEI/history/",
           "observed_at": "2026-12-23",
@@ -252,26 +252,26 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-23",
         "day": {
-          "price": "down",
-          "volume": "down",
-          "signal": "outflow_fading"
+          "price": "flat",
+          "volume": "not_available",
+          "signal": "not_available"
         },
         "week": {
           "price": "down",
-          "volume": "flat",
-          "signal": "unclear"
+          "volume": "not_available",
+          "signal": "not_available"
         },
         "month": {
-          "price": "down",
-          "volume": "down",
-          "signal": "outflow_fading"
+          "price": "flat",
+          "volume": "not_available",
+          "signal": "not_available"
         },
-        "trend": "mixed"
+        "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-23T04:55:35.320206+00:00",
+      "collected_at_utc": "2026-12-23T14:19:22.766599+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -282,7 +282,7 @@
           "source": null
         },
         "price_trend": {
-          "state": "neutral",
+          "state": "supportive",
           "evidence": "Close and 50/200-session trend confirmation",
           "source": "https://finance.yahoo.com/quote/%5ENSEBANK/history/",
           "observed_at": "2026-12-23",
@@ -327,26 +327,26 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-23",
         "day": {
-          "price": "flat",
-          "volume": "down",
-          "signal": "unclear"
+          "price": "down",
+          "volume": "not_available",
+          "signal": "not_available"
         },
         "week": {
           "price": "down",
-          "volume": "down",
-          "signal": "outflow_fading"
+          "volume": "not_available",
+          "signal": "not_available"
         },
         "month": {
-          "price": "up",
-          "volume": "up",
-          "signal": "inflow"
+          "price": "flat",
+          "volume": "not_available",
+          "signal": "not_available"
         },
-        "trend": "mixed"
+        "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-23T04:55:35.448564+00:00",
+      "collected_at_utc": "2026-12-23T14:19:22.984735+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -402,26 +402,26 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-23",
         "day": {
-          "price": "down",
-          "volume": "down",
-          "signal": "outflow_fading"
+          "price": "flat",
+          "volume": "not_available",
+          "signal": "not_available"
         },
         "week": {
           "price": "down",
-          "volume": "down",
-          "signal": "outflow_fading"
+          "volume": "not_available",
+          "signal": "not_available"
         },
         "month": {
           "price": "flat",
-          "volume": "down",
-          "signal": "unclear"
+          "volume": "not_available",
+          "signal": "not_available"
         },
-        "trend": "weakening"
+        "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-23T04:55:35.554372+00:00",
+      "collected_at_utc": "2026-12-23T14:19:23.181669+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -432,7 +432,7 @@
           "source": null
         },
         "price_trend": {
-          "state": "neutral",
+          "state": "supportive",
           "evidence": "Close and 50/200-session trend confirmation",
           "source": "https://finance.yahoo.com/quote/%5ECRSLDX/history/",
           "observed_at": "2026-12-23",
@@ -476,11 +476,27 @@
       "price_source": "https://finance.yahoo.com/quote/MID150BEES.NS/history/",
       "freshness": "current",
       "flow_windows": {
-        "status": "not_available",
-        "reason": "Last completed session 2026-12-17 is too old"
+        "status": "ok",
+        "as_of": "2026-12-23",
+        "day": {
+          "price": "flat",
+          "volume": "down",
+          "signal": "unclear"
+        },
+        "week": {
+          "price": "down",
+          "volume": "down",
+          "signal": "outflow_fading"
+        },
+        "month": {
+          "price": "down",
+          "volume": "down",
+          "signal": "outflow_fading"
+        },
+        "trend": "improving"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:35.685049+00:00",
+      "collected_at_utc": "2026-12-23T14:19:23.400313+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -535,11 +551,27 @@
       "price_source": "https://finance.yahoo.com/quote/SMALLADD.NS/history/",
       "freshness": "current",
       "flow_windows": {
-        "status": "not_available",
-        "reason": "Last completed session 2026-12-17 is too old"
+        "status": "ok",
+        "as_of": "2026-12-23",
+        "day": {
+          "price": "up",
+          "volume": "down",
+          "signal": "inflow_fading"
+        },
+        "week": {
+          "price": "down",
+          "volume": "flat",
+          "signal": "unclear"
+        },
+        "month": {
+          "price": "flat",
+          "volume": "down",
+          "signal": "unclear"
+        },
+        "trend": "improving"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:35.789219+00:00",
+      "collected_at_utc": "2026-12-23T14:19:23.574463+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -616,7 +648,7 @@
         "trend": "steady"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:35.937270+00:00",
+      "collected_at_utc": "2026-12-23T14:19:23.901974+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -674,26 +706,26 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-23",
         "day": {
           "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "volume": "not_available",
+          "signal": "not_available"
         },
         "week": {
-          "price": "flat",
-          "volume": "flat",
-          "signal": "unclear"
+          "price": "up",
+          "volume": "not_available",
+          "signal": "not_available"
         },
         "month": {
-          "price": "flat",
-          "volume": "flat",
-          "signal": "unclear"
+          "price": "up",
+          "volume": "not_available",
+          "signal": "not_available"
         },
-        "trend": "improving"
+        "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-23T04:55:36.038513+00:00",
+      "collected_at_utc": "2026-12-23T14:19:24.137425+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -768,7 +800,7 @@
         "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:36.184322+00:00",
+      "collected_at_utc": "2026-12-23T14:19:24.377778+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -826,26 +858,26 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-23",
         "day": {
-          "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "price": "down",
+          "volume": "not_available",
+          "signal": "not_available"
         },
         "week": {
           "price": "up",
-          "volume": "up",
-          "signal": "inflow"
+          "volume": "not_available",
+          "signal": "not_available"
         },
         "month": {
           "price": "up",
-          "volume": "flat",
-          "signal": "unclear"
+          "volume": "not_available",
+          "signal": "not_available"
         },
-        "trend": "mixed"
+        "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-23T04:55:36.294978+00:00",
+      "collected_at_utc": "2026-12-23T14:19:24.629551+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -896,7 +928,7 @@
       "symbol": "^FTSE",
       "asset_type": "equity",
       "proxy_is_not_direct_flow": true,
-      "observation_date": "2026-12-21",
+      "observation_date": "2026-12-23",
       "price_source": "https://finance.yahoo.com/quote/%5EFTSE/history/",
       "freshness": "current",
       "flow_windows": {
@@ -919,24 +951,22 @@
         },
         "trend": "improving"
       },
-      "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:36.396893+00:00",
+      "volume_observed": false,
+      "collected_at_utc": "2026-12-23T14:19:24.871430+00:00",
       "label": "Neutral/Mixed",
-      "tag": "Strengthening",
+      "tag": "Steady",
       "agreement": "Weak",
       "families": {
         "money_flow": {
-          "state": "neutral",
-          "evidence": "Up-session versus down-session volume over 20 observations; NOT net institutional flow",
-          "source": "https://finance.yahoo.com/quote/%5EFTSE/history/",
-          "observed_at": "2026-12-21",
-          "method": "volume_participation_proxy"
+          "state": "not_available",
+          "evidence": "Trading volume insufficient; no measured fund flow",
+          "source": null
         },
         "price_trend": {
           "state": "supportive",
           "evidence": "Close and 50/200-session trend confirmation",
           "source": "https://finance.yahoo.com/quote/%5EFTSE/history/",
-          "observed_at": "2026-12-21",
+          "observed_at": "2026-12-23",
           "method": "price_trend"
         },
         "breadth": {
@@ -962,7 +992,7 @@
           "source": null
         }
       },
-      "reason": "Data: Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation. Reading: Neutral/Mixed under documented rules."
+      "reason": "Data: Trading volume insufficient; no measured fund flow; Close and 50/200-session trend confirmation. Reading: Neutral/Mixed under documented rules."
     },
     {
       "id": "em",
@@ -997,7 +1027,7 @@
         "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:36.590297+00:00",
+      "collected_at_utc": "2026-12-23T14:19:25.208161+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -1074,7 +1104,7 @@
         "trend": "steady"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:36.752457+00:00",
+      "collected_at_utc": "2026-12-23T14:19:25.477398+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -1151,7 +1181,7 @@
         "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:36.908368+00:00",
+      "collected_at_utc": "2026-12-23T14:19:25.792316+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -1228,7 +1258,7 @@
         "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:37.070891+00:00",
+      "collected_at_utc": "2026-12-23T14:19:26.126087+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -1305,7 +1335,7 @@
         "trend": "steady"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:37.227083+00:00",
+      "collected_at_utc": "2026-12-23T14:19:26.333328+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -1382,7 +1412,7 @@
         "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:37.403934+00:00",
+      "collected_at_utc": "2026-12-23T14:19:26.607124+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -1459,7 +1489,7 @@
         "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:37.544781+00:00",
+      "collected_at_utc": "2026-12-23T14:19:26.874468+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -1536,7 +1566,7 @@
         "trend": "improving"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:37.679031+00:00",
+      "collected_at_utc": "2026-12-23T14:19:27.128334+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -1613,7 +1643,7 @@
         "trend": "improving"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:37.834460+00:00",
+      "collected_at_utc": "2026-12-23T14:19:27.377921+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -1690,7 +1720,7 @@
         "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:37.989281+00:00",
+      "collected_at_utc": "2026-12-23T14:19:27.663014+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -1767,7 +1797,7 @@
         "trend": "improving"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:38.169544+00:00",
+      "collected_at_utc": "2026-12-23T14:19:27.882194+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -1844,7 +1874,7 @@
         "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:38.306853+00:00",
+      "collected_at_utc": "2026-12-23T14:19:28.125930+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -1921,7 +1951,7 @@
         "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:38.451103+00:00",
+      "collected_at_utc": "2026-12-23T14:19:28.448388+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -1998,7 +2028,7 @@
         "trend": "steady"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:38.601173+00:00",
+      "collected_at_utc": "2026-12-23T14:19:28.670690+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -2075,7 +2105,7 @@
         "trend": "steady"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:38.755485+00:00",
+      "collected_at_utc": "2026-12-23T14:19:28.857372+00:00",
       "label": "Bullish",
       "tag": "Strengthening",
       "agreement": "Moderate",
@@ -2152,7 +2182,7 @@
         "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:38.895572+00:00",
+      "collected_at_utc": "2026-12-23T14:19:29.068037+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -2229,7 +2259,7 @@
         "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:39.020116+00:00",
+      "collected_at_utc": "2026-12-23T14:19:29.329709+00:00",
       "label": "Bullish",
       "tag": "Strengthening",
       "agreement": "Moderate",
@@ -2306,7 +2336,7 @@
         "trend": "steady"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:39.201903+00:00",
+      "collected_at_utc": "2026-12-23T14:19:29.602566+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -2385,7 +2415,7 @@
         "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:39.421782+00:00",
+      "collected_at_utc": "2026-12-23T14:19:29.889312+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -2462,7 +2492,7 @@
         "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:39.580934+00:00",
+      "collected_at_utc": "2026-12-23T14:19:30.181998+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -2515,14 +2545,14 @@
       "symbol": "DX-Y.NYB",
       "asset_type": "currency",
       "proxy_is_not_direct_flow": true,
-      "observation_date": "2026-12-22",
+      "observation_date": "2026-12-23",
       "price_source": "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-21",
         "day": {
-          "price": "up",
+          "price": "down",
           "volume": "not_available",
           "signal": "not_available"
         },
@@ -2539,7 +2569,7 @@
         "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-23T04:55:39.688492+00:00",
+      "collected_at_utc": "2026-12-23T14:19:30.411333+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -2553,7 +2583,7 @@
           "state": "supportive",
           "evidence": "Close and 50/200-session trend confirmation",
           "source": "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
-          "observed_at": "2026-12-22",
+          "observed_at": "2026-12-23",
           "method": "price_trend"
         },
         "breadth": {
@@ -2614,7 +2644,7 @@
         "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-23T04:55:39.796802+00:00",
+      "collected_at_utc": "2026-12-23T14:19:30.572148+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -2687,7 +2717,7 @@
         "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-23T04:55:39.909699+00:00",
+      "collected_at_utc": "2026-12-23T14:19:30.766738+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -2760,7 +2790,7 @@
         "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-23T04:55:40.093219+00:00",
+      "collected_at_utc": "2026-12-23T14:19:30.993820+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -2833,7 +2863,7 @@
         "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-23T04:55:40.193267+00:00",
+      "collected_at_utc": "2026-12-23T14:19:31.258684+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -2906,7 +2936,7 @@
         "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-23T04:55:40.313665+00:00",
+      "collected_at_utc": "2026-12-23T14:19:31.543536+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -2955,7 +2985,7 @@
       "symbol": "GC=F",
       "asset_type": "metal",
       "proxy_is_not_direct_flow": true,
-      "observation_date": "2026-12-22",
+      "observation_date": "2026-12-23",
       "price_source": "https://finance.yahoo.com/quote/GC%3DF/history/",
       "freshness": "current",
       "flow_windows": {
@@ -2963,8 +2993,8 @@
         "as_of": "2026-12-22",
         "day": {
           "price": "down",
-          "volume": "down",
-          "signal": "outflow_fading"
+          "volume": "flat",
+          "signal": "unclear"
         },
         "week": {
           "price": "down",
@@ -2976,10 +3006,10 @@
           "volume": "down",
           "signal": "unclear"
         },
-        "trend": "weakening"
+        "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:40.439411+00:00",
+      "collected_at_utc": "2026-12-23T14:19:31.721192+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -2988,14 +3018,14 @@
           "state": "supportive",
           "evidence": "Up-session versus down-session volume over 20 observations; NOT net institutional flow",
           "source": "https://finance.yahoo.com/quote/GC%3DF/history/",
-          "observed_at": "2026-12-22",
+          "observed_at": "2026-12-23",
           "method": "volume_participation_proxy"
         },
         "price_trend": {
-          "state": "opposing",
+          "state": "neutral",
           "evidence": "Close and 50/200-session trend confirmation",
           "source": "https://finance.yahoo.com/quote/GC%3DF/history/",
-          "observed_at": "2026-12-22",
+          "observed_at": "2026-12-23",
           "method": "price_trend"
         },
         "breadth": {
@@ -3030,7 +3060,7 @@
       "symbol": "SI=F",
       "asset_type": "metal",
       "proxy_is_not_direct_flow": true,
-      "observation_date": "2026-12-22",
+      "observation_date": "2026-12-23",
       "price_source": "https://finance.yahoo.com/quote/SI%3DF/history/",
       "freshness": "current",
       "flow_windows": {
@@ -3038,39 +3068,39 @@
         "as_of": "2026-12-22",
         "day": {
           "price": "down",
-          "volume": "up",
-          "signal": "outflow"
+          "volume": "flat",
+          "signal": "unclear"
         },
         "week": {
           "price": "down",
-          "volume": "up",
-          "signal": "outflow"
+          "volume": "down",
+          "signal": "outflow_fading"
         },
         "month": {
           "price": "down",
           "volume": "up",
           "signal": "outflow"
         },
-        "trend": "steady"
+        "trend": "improving"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:40.552294+00:00",
+      "collected_at_utc": "2026-12-23T14:19:31.984018+00:00",
       "label": "Neutral/Mixed",
-      "tag": "Weakening",
+      "tag": "Strengthening",
       "agreement": "Weak",
       "families": {
         "money_flow": {
           "state": "opposing",
           "evidence": "Up-session versus down-session volume over 20 observations; NOT net institutional flow",
           "source": "https://finance.yahoo.com/quote/SI%3DF/history/",
-          "observed_at": "2026-12-22",
+          "observed_at": "2026-12-23",
           "method": "volume_participation_proxy"
         },
         "price_trend": {
-          "state": "opposing",
+          "state": "neutral",
           "evidence": "Close and 50/200-session trend confirmation",
           "source": "https://finance.yahoo.com/quote/SI%3DF/history/",
-          "observed_at": "2026-12-22",
+          "observed_at": "2026-12-23",
           "method": "price_trend"
         },
         "breadth": {
@@ -3105,47 +3135,47 @@
       "symbol": "HG=F",
       "asset_type": "metal",
       "proxy_is_not_direct_flow": true,
-      "observation_date": "2026-12-22",
+      "observation_date": "2026-12-23",
       "price_source": "https://finance.yahoo.com/quote/HG%3DF/history/",
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
         "as_of": "2026-12-22",
         "day": {
-          "price": "up",
-          "volume": "up",
-          "signal": "inflow"
+          "price": "down",
+          "volume": "flat",
+          "signal": "unclear"
         },
         "week": {
           "price": "up",
-          "volume": "up",
-          "signal": "inflow"
+          "volume": "down",
+          "signal": "inflow_fading"
         },
         "month": {
           "price": "down",
           "volume": "up",
           "signal": "outflow"
         },
-        "trend": "improving"
+        "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:40.651186+00:00",
+      "collected_at_utc": "2026-12-23T14:19:32.304782+00:00",
       "label": "Neutral/Mixed",
-      "tag": "Weakening",
+      "tag": "Steady",
       "agreement": "Weak",
       "families": {
         "money_flow": {
-          "state": "opposing",
+          "state": "neutral",
           "evidence": "Up-session versus down-session volume over 20 observations; NOT net institutional flow",
           "source": "https://finance.yahoo.com/quote/HG%3DF/history/",
-          "observed_at": "2026-12-22",
+          "observed_at": "2026-12-23",
           "method": "volume_participation_proxy"
         },
         "price_trend": {
-          "state": "opposing",
+          "state": "neutral",
           "evidence": "Close and 50/200-session trend confirmation",
           "source": "https://finance.yahoo.com/quote/HG%3DF/history/",
-          "observed_at": "2026-12-22",
+          "observed_at": "2026-12-23",
           "method": "price_trend"
         },
         "breadth": {
@@ -3180,7 +3210,7 @@
       "symbol": "PL=F",
       "asset_type": "metal",
       "proxy_is_not_direct_flow": true,
-      "observation_date": "2026-12-22",
+      "observation_date": "2026-12-23",
       "price_source": "https://finance.yahoo.com/quote/PL%3DF/history/",
       "freshness": "current",
       "flow_windows": {
@@ -3204,7 +3234,7 @@
         "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-23T04:55:40.752102+00:00",
+      "collected_at_utc": "2026-12-23T14:19:32.513579+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -3215,10 +3245,10 @@
           "source": null
         },
         "price_trend": {
-          "state": "opposing",
+          "state": "neutral",
           "evidence": "Close and 50/200-session trend confirmation",
           "source": "https://finance.yahoo.com/quote/PL%3DF/history/",
-          "observed_at": "2026-12-22",
+          "observed_at": "2026-12-23",
           "method": "price_trend"
         },
         "breadth": {
@@ -3253,15 +3283,15 @@
       "symbol": "BZ=F",
       "asset_type": "energy",
       "proxy_is_not_direct_flow": true,
-      "observation_date": "2026-12-22",
+      "observation_date": "2026-12-23",
       "price_source": "https://finance.yahoo.com/quote/BZ%3DF/history/",
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
         "as_of": "2026-12-22",
         "day": {
-          "price": "flat",
-          "volume": "down",
+          "price": "up",
+          "volume": "flat",
           "signal": "unclear"
         },
         "week": {
@@ -3270,14 +3300,14 @@
           "signal": "inflow_fading"
         },
         "month": {
-          "price": "flat",
+          "price": "up",
           "volume": "down",
-          "signal": "unclear"
+          "signal": "inflow_fading"
         },
-        "trend": "mixed"
+        "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:40.855774+00:00",
+      "collected_at_utc": "2026-12-23T14:19:32.735737+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -3286,14 +3316,14 @@
           "state": "supportive",
           "evidence": "Up-session versus down-session volume over 20 observations; NOT net institutional flow",
           "source": "https://finance.yahoo.com/quote/BZ%3DF/history/",
-          "observed_at": "2026-12-22",
+          "observed_at": "2026-12-23",
           "method": "volume_participation_proxy"
         },
         "price_trend": {
-          "state": "neutral",
+          "state": "opposing",
           "evidence": "Close and 50/200-session trend confirmation",
           "source": "https://finance.yahoo.com/quote/BZ%3DF/history/",
-          "observed_at": "2026-12-22",
+          "observed_at": "2026-12-23",
           "method": "price_trend"
         },
         "breadth": {
@@ -3328,7 +3358,7 @@
       "symbol": "CL=F",
       "asset_type": "energy",
       "proxy_is_not_direct_flow": true,
-      "observation_date": "2026-12-22",
+      "observation_date": "2026-12-23",
       "price_source": "https://finance.yahoo.com/quote/CL%3DF/history/",
       "freshness": "current",
       "flow_windows": {
@@ -3336,8 +3366,8 @@
         "as_of": "2026-12-22",
         "day": {
           "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "volume": "flat",
+          "signal": "unclear"
         },
         "week": {
           "price": "up",
@@ -3349,10 +3379,10 @@
           "volume": "down",
           "signal": "inflow_fading"
         },
-        "trend": "steady"
+        "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:40.956954+00:00",
+      "collected_at_utc": "2026-12-23T14:19:32.937882+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -3361,14 +3391,14 @@
           "state": "neutral",
           "evidence": "Up-session versus down-session volume over 20 observations; NOT net institutional flow",
           "source": "https://finance.yahoo.com/quote/CL%3DF/history/",
-          "observed_at": "2026-12-22",
+          "observed_at": "2026-12-23",
           "method": "volume_participation_proxy"
         },
         "price_trend": {
-          "state": "neutral",
+          "state": "opposing",
           "evidence": "Close and 50/200-session trend confirmation",
           "source": "https://finance.yahoo.com/quote/CL%3DF/history/",
-          "observed_at": "2026-12-22",
+          "observed_at": "2026-12-23",
           "method": "price_trend"
         },
         "breadth": {
@@ -3403,7 +3433,7 @@
       "symbol": "NG=F",
       "asset_type": "energy",
       "proxy_is_not_direct_flow": true,
-      "observation_date": "2026-12-22",
+      "observation_date": "2026-12-23",
       "price_source": "https://finance.yahoo.com/quote/NG%3DF/history/",
       "freshness": "current",
       "flow_windows": {
@@ -3411,8 +3441,8 @@
         "as_of": "2026-12-22",
         "day": {
           "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "volume": "flat",
+          "signal": "unclear"
         },
         "week": {
           "price": "down",
@@ -3427,7 +3457,7 @@
         "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:41.079374+00:00",
+      "collected_at_utc": "2026-12-23T14:19:33.155028+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -3436,14 +3466,14 @@
           "state": "neutral",
           "evidence": "Up-session versus down-session volume over 20 observations; NOT net institutional flow",
           "source": "https://finance.yahoo.com/quote/NG%3DF/history/",
-          "observed_at": "2026-12-22",
+          "observed_at": "2026-12-23",
           "method": "volume_participation_proxy"
         },
         "price_trend": {
-          "state": "supportive",
+          "state": "neutral",
           "evidence": "Close and 50/200-session trend confirmation",
           "source": "https://finance.yahoo.com/quote/NG%3DF/history/",
-          "observed_at": "2026-12-22",
+          "observed_at": "2026-12-23",
           "method": "price_trend"
         },
         "breadth": {
@@ -3483,11 +3513,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-22",
         "day": {
-          "price": "down",
+          "price": "up",
           "volume": "up",
-          "signal": "outflow"
+          "signal": "inflow"
         },
         "week": {
           "price": "up",
@@ -3499,12 +3529,12 @@
           "volume": "up",
           "signal": "outflow"
         },
-        "trend": "mixed"
+        "trend": "improving"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:41.193763+00:00",
+      "collected_at_utc": "2026-12-23T14:19:33.347049+00:00",
       "label": "Neutral/Mixed",
-      "tag": "Weakening",
+      "tag": "Steady",
       "agreement": "Weak",
       "families": {
         "money_flow": {
@@ -3560,26 +3590,26 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-22",
         "day": {
-          "price": "down",
-          "volume": "up",
-          "signal": "outflow"
-        },
-        "week": {
           "price": "up",
           "volume": "up",
           "signal": "inflow"
+        },
+        "week": {
+          "price": "up",
+          "volume": "down",
+          "signal": "inflow_fading"
         },
         "month": {
           "price": "down",
           "volume": "up",
           "signal": "outflow"
         },
-        "trend": "mixed"
+        "trend": "improving"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:41.317390+00:00",
+      "collected_at_utc": "2026-12-23T14:19:33.598647+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -3632,7 +3662,7 @@
       "symbol": "^VIX",
       "asset_type": "risk",
       "proxy_is_not_direct_flow": true,
-      "observation_date": "2026-12-22",
+      "observation_date": "2026-12-23",
       "price_source": "https://finance.yahoo.com/quote/%5EVIX/history/",
       "freshness": "current",
       "flow_windows": {
@@ -3640,7 +3670,7 @@
         "reason": "Risk gauge, not an investable money-flow candidate"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-23T04:55:41.434868+00:00",
+      "collected_at_utc": "2026-12-23T14:19:33.770176+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -3654,7 +3684,7 @@
           "state": "opposing",
           "evidence": "Close and 50/200-session trend confirmation",
           "source": "https://finance.yahoo.com/quote/%5EVIX/history/",
-          "observed_at": "2026-12-22",
+          "observed_at": "2026-12-23",
           "method": "price_trend"
         },
         "breadth": {
@@ -3697,7 +3727,7 @@
         "reason": "Risk gauge, not an investable money-flow candidate"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-23T04:55:41.531750+00:00",
+      "collected_at_utc": "2026-12-23T14:19:33.990518+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -3770,7 +3800,7 @@
         "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:41.668383+00:00",
+      "collected_at_utc": "2026-12-23T14:19:34.275773+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -3847,7 +3877,7 @@
         "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:41.807850+00:00",
+      "collected_at_utc": "2026-12-23T14:19:34.540177+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -3924,7 +3954,7 @@
         "trend": "steady"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:41.943004+00:00",
+      "collected_at_utc": "2026-12-23T14:19:34.825801+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -4001,7 +4031,7 @@
         "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:42.051407+00:00",
+      "collected_at_utc": "2026-12-23T14:19:35.020406+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -4078,7 +4108,7 @@
         "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:42.186214+00:00",
+      "collected_at_utc": "2026-12-23T14:19:35.258820+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -4155,7 +4185,7 @@
         "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:42.330437+00:00",
+      "collected_at_utc": "2026-12-23T14:19:35.570033+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -4232,7 +4262,7 @@
         "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:42.486514+00:00",
+      "collected_at_utc": "2026-12-23T14:19:35.834735+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -4309,7 +4339,7 @@
         "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:42.700840+00:00",
+      "collected_at_utc": "2026-12-23T14:19:36.093550+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -4386,7 +4416,7 @@
         "trend": "steady"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:42.846013+00:00",
+      "collected_at_utc": "2026-12-23T14:19:36.362639+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -4463,7 +4493,7 @@
         "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:43.012329+00:00",
+      "collected_at_utc": "2026-12-23T14:19:36.606309+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -4538,7 +4568,7 @@
         "trend": "improving"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:43.154097+00:00",
+      "collected_at_utc": "2026-12-23T14:19:36.822051+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -4613,7 +4643,7 @@
         "trend": "improving"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:43.259653+00:00",
+      "collected_at_utc": "2026-12-23T14:19:37.003837+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -4688,7 +4718,7 @@
         "trend": "improving"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:43.418252+00:00",
+      "collected_at_utc": "2026-12-23T14:19:37.287723+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -4763,7 +4793,7 @@
         "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:43.516575+00:00",
+      "collected_at_utc": "2026-12-23T14:19:37.479623+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -4838,7 +4868,7 @@
         "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:43.621049+00:00",
+      "collected_at_utc": "2026-12-23T14:19:37.669973+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -4893,17 +4923,33 @@
       "price_source": "https://finance.yahoo.com/quote/NIFTYBEES.NS/history/",
       "freshness": "current",
       "flow_windows": {
-        "status": "not_available",
-        "reason": "Last completed session 2026-12-17 is too old"
+        "status": "ok",
+        "as_of": "2026-12-23",
+        "day": {
+          "price": "flat",
+          "volume": "down",
+          "signal": "unclear"
+        },
+        "week": {
+          "price": "down",
+          "volume": "flat",
+          "signal": "unclear"
+        },
+        "month": {
+          "price": "down",
+          "volume": "down",
+          "signal": "outflow_fading"
+        },
+        "trend": "improving"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:43.735688+00:00",
+      "collected_at_utc": "2026-12-23T14:19:37.852227+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
       "families": {
         "money_flow": {
-          "state": "supportive",
+          "state": "neutral",
           "evidence": "Up-session versus down-session volume over 20 observations; NOT net institutional flow",
           "source": "https://finance.yahoo.com/quote/NIFTYBEES.NS/history/",
           "observed_at": "2026-12-23",
@@ -4954,11 +5000,27 @@
       "price_source": "https://finance.yahoo.com/quote/BANKBEES.NS/history/",
       "freshness": "current",
       "flow_windows": {
-        "status": "not_available",
-        "reason": "Last completed session 2026-12-17 is too old"
+        "status": "ok",
+        "as_of": "2026-12-23",
+        "day": {
+          "price": "flat",
+          "volume": "down",
+          "signal": "unclear"
+        },
+        "week": {
+          "price": "down",
+          "volume": "up",
+          "signal": "outflow"
+        },
+        "month": {
+          "price": "down",
+          "volume": "down",
+          "signal": "outflow_fading"
+        },
+        "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:43.853927+00:00",
+      "collected_at_utc": "2026-12-23T14:19:38.064822+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -5015,11 +5077,27 @@
       "price_source": "https://finance.yahoo.com/quote/ITBEES.NS/history/",
       "freshness": "current",
       "flow_windows": {
-        "status": "not_available",
-        "reason": "Last completed session 2026-12-17 is too old"
+        "status": "ok",
+        "as_of": "2026-12-23",
+        "day": {
+          "price": "down",
+          "volume": "down",
+          "signal": "outflow_fading"
+        },
+        "week": {
+          "price": "down",
+          "volume": "down",
+          "signal": "outflow_fading"
+        },
+        "month": {
+          "price": "up",
+          "volume": "flat",
+          "signal": "unclear"
+        },
+        "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:43.951576+00:00",
+      "collected_at_utc": "2026-12-23T14:19:38.259152+00:00",
       "label": "Bullish",
       "tag": "Strengthening",
       "agreement": "Moderate",
@@ -5077,11 +5155,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-23",
         "day": {
           "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "volume": "flat",
+          "signal": "unclear"
         },
         "week": {
           "price": "up",
@@ -5096,7 +5174,7 @@
         "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:44.049328+00:00",
+      "collected_at_utc": "2026-12-23T14:19:38.431804+00:00",
       "label": "Bullish",
       "tag": "Strengthening",
       "agreement": "Moderate",
@@ -5154,11 +5232,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-23",
         "day": {
-          "price": "down",
-          "volume": "down",
-          "signal": "outflow_fading"
+          "price": "flat",
+          "volume": "up",
+          "signal": "unclear"
         },
         "week": {
           "price": "down",
@@ -5166,14 +5244,14 @@
           "signal": "outflow_fading"
         },
         "month": {
-          "price": "flat",
+          "price": "down",
           "volume": "down",
-          "signal": "unclear"
+          "signal": "outflow_fading"
         },
-        "trend": "weakening"
+        "trend": "improving"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:44.170365+00:00",
+      "collected_at_utc": "2026-12-23T14:19:38.678592+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -5230,17 +5308,33 @@
       "price_source": "https://finance.yahoo.com/quote/PSUBNKBEES.NS/history/",
       "freshness": "current",
       "flow_windows": {
-        "status": "not_available",
-        "reason": "Last completed session 2026-12-17 is too old"
+        "status": "ok",
+        "as_of": "2026-12-23",
+        "day": {
+          "price": "up",
+          "volume": "down",
+          "signal": "inflow_fading"
+        },
+        "week": {
+          "price": "down",
+          "volume": "down",
+          "signal": "outflow_fading"
+        },
+        "month": {
+          "price": "down",
+          "volume": "down",
+          "signal": "outflow_fading"
+        },
+        "trend": "improving"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:44.288806+00:00",
+      "collected_at_utc": "2026-12-23T14:19:38.852433+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
       "families": {
         "money_flow": {
-          "state": "supportive",
+          "state": "neutral",
           "evidence": "Up-session versus down-session volume over 20 observations; NOT net institutional flow",
           "source": "https://finance.yahoo.com/quote/PSUBNKBEES.NS/history/",
           "observed_at": "2026-12-23",
@@ -5291,11 +5385,27 @@
       "price_source": "https://finance.yahoo.com/quote/INFRABEES.NS/history/",
       "freshness": "current",
       "flow_windows": {
-        "status": "not_available",
-        "reason": "Last completed session 2026-12-17 is too old"
+        "status": "ok",
+        "as_of": "2026-12-23",
+        "day": {
+          "price": "flat",
+          "volume": "down",
+          "signal": "unclear"
+        },
+        "week": {
+          "price": "down",
+          "volume": "up",
+          "signal": "outflow"
+        },
+        "month": {
+          "price": "down",
+          "volume": "down",
+          "signal": "outflow_fading"
+        },
+        "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:44.399132+00:00",
+      "collected_at_utc": "2026-12-23T14:19:39.092252+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -5352,17 +5462,33 @@
       "price_source": "https://finance.yahoo.com/quote/GOLDBEES.NS/history/",
       "freshness": "current",
       "flow_windows": {
-        "status": "not_available",
-        "reason": "Last completed session 2026-12-17 is too old"
+        "status": "ok",
+        "as_of": "2026-12-23",
+        "day": {
+          "price": "up",
+          "volume": "down",
+          "signal": "inflow_fading"
+        },
+        "week": {
+          "price": "down",
+          "volume": "down",
+          "signal": "outflow_fading"
+        },
+        "month": {
+          "price": "flat",
+          "volume": "down",
+          "signal": "unclear"
+        },
+        "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-23T04:55:44.511202+00:00",
+      "collected_at_utc": "2026-12-23T14:19:39.304766+00:00",
       "label": "Neutral/Mixed",
-      "tag": "Steady",
+      "tag": "Strengthening",
       "agreement": "Weak",
       "families": {
         "money_flow": {
-          "state": "opposing",
+          "state": "neutral",
           "evidence": "Up-session versus down-session volume over 20 observations; NOT net institutional flow",
           "source": "https://finance.yahoo.com/quote/GOLDBEES.NS/history/",
           "observed_at": "2026-12-23",
