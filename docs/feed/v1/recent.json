@@ -1009,10 +1009,10 @@
   },
   {
    "session": "2026-12-23",
-   "run_day": "2026-12-23",
+   "run_day": "2026-12-24",
    "tone": {
     "month": "mixed",
-    "week": "mixed"
+    "week": "risk_on"
    },
    "buckets": {
     "markets": {
@@ -1037,7 +1037,7 @@
     },
     "metals": {
      "week": "mixed",
-     "month": "mixed"
+     "month": "inflow_led"
     },
     "energy": {
      "week": "mixed",
@@ -1056,13 +1056,7 @@
  ],
  "changes": {
   "since": "2026-12-22",
-  "tone": [
-   {
-    "window": "week",
-    "from": "risk_on",
-    "to": "mixed"
-   }
-  ],
+  "tone": [],
   "groups": [
    {
     "id": "size_style",
@@ -1084,6 +1078,13 @@
     "window": "week",
     "from": "outflow_led",
     "to": "mixed"
+   },
+   {
+    "id": "metals",
+    "name": "Metals",
+    "window": "month",
+    "from": "mixed",
+    "to": "inflow_led"
    },
    {
     "id": "crypto",
@@ -1115,26 +1116,8 @@
     "to": "inflow"
    },
    {
-    "id": "semis",
-    "name": "Semiconductors",
-    "from": "unclear",
-    "to": "inflow"
-   },
-   {
-    "id": "us_banks",
-    "name": "US banks",
-    "from": "unclear",
-    "to": "inflow"
-   },
-   {
-    "id": "us_communications",
-    "name": "US communications",
-    "from": "unclear",
-    "to": "inflow"
-   },
-   {
-    "id": "us_healthcare",
-    "name": "US healthcare",
+    "id": "yen_etf",
+    "name": "Japanese yen (ETF proxy)",
     "from": "unclear",
     "to": "inflow"
    }
