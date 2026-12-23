@@ -1,0 +1,11 @@
+version: 1
+# Fund payouts the price source has not recorded yet.
+# On its payout day a fund's price drops by the cash it hands out. Yahoo normally corrects for this,
+# but it can record a payout days late (UUP pays once a year, just before Christmas). List such a
+# payout here and the page corrects for it itself. An entry is ignored as soon as Yahoo has the
+# payout, so an old one can stay. Take the amount from the fund company or a published notice.
+payouts:
+  - symbol: UUP
+    ex_date: 2026-12-21
+    amount: 0.71324
+    source: "https://www.gurufocus.com/news/9265565/uup-declares-071324-annual-distribution-exdividend-dec-21"
