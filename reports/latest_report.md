@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-22T17:30:03.062674+05:30
+# Global Money-Flow Brief | 2026-12-23T10:20:00.897963+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
-## Executive summary (rule-based, no AI used)
-Money flow across the tracked markets is mixed in all three windows (month, week and latest day).
+## Executive summary (AI-written, rule-checked)
+Money flows mixed across horizons; real estate gains daily, crypto retreats; weekly inflows favor size, style, and crypto; monthly size and real estate attract, metals and crypto see outflows; risk tone improving to risk-on weekly.
 
-Over the week, money appears to be moving into Size and style and Crypto and out of Bonds and credit. Over the month, money appears to be moving into Size and style and out of Crypto and Real estate (REITs). Among sectors and themes this week, inflow is visible in AI and big-data theme, US technology, US financials, Nifty Pharma ETF (PHARMABEES) and US energy and outflow in Nifty Bank ETF (BANKBEES), US consumer staples and Nifty Infrastructure ETF (INFRABEES). Flow is improving in Real estate (REITs) and weakening in Size and style. The risk-tone checklist reads mixed over the month and risk-on over the last week, so the short-term mood is improving.
+Day shows mixed flows with real estate drawing money and crypto seeing outflows. Week favors size and style plus crypto, while Japan, Taiwan, Korea, euro area and emerging market equities gain; India equities lose. Sectors see AI theme, US technology, financials, pharma and energy inflows; consumer staples outflows. Month favors size and style and global ex-US real estate; Taiwan and euro area equities gain. Metals and crypto see monthly outflows. Bonds show high-yield inflows but TIPS and investment-grade outflows. Risk tone mixed monthly, risk-on weekly, improving.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: mixed over the last month and risk-on over the last week (the short-term picture is improving).
@@ -33,8 +33,9 @@ Risk tone, from a checklist of market groups: mixed over the last month and risk
 - **Treasurer:** Separate liquidity changes from asset-specific flows; review stale-series alerts.
 
 ## Watch next
-- US personal income and spending (PCE inflation): 2026-12-23 (tomorrow). Date from FRED's release calendar.
-- US economic growth (GDP): 2026-12-23 (tomorrow). Date from FRED's release calendar.
-- Fed interest-rate decision (FOMC): 2027-01-27 (in 36 days). Date from a built-in list; confirm at https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.
+- US personal income and spending (PCE inflation): 2026-12-23 (today). Date from FRED's release calendar.
+- US economic growth (GDP): 2026-12-23 (today). Date from FRED's release calendar.
+- US jobs report: 2027-01-08 (in 16 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/news_release/empSit.htm.
+- US consumer price inflation (CPI): 2027-01-13 (in 21 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/news_release/cpi.htm.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-22T17:30:03.062674+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-23T10:20:00.897963+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
