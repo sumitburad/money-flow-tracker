@@ -59,7 +59,7 @@ Three more additive blocks in the feed (`regime`, `calendar`, `market_news`). Th
 
 ## What changed and what is persisting (2026-12-07)
 
-`scripts/sync_site.py` builds `docs/feed/v1/recent.json` (copied to `frontend/`) with `backend/recent_trend.py` from the dated feeds in `data/feed/v1/daily/`: one entry per market session (the newest run of a session wins) with the risk-tone labels and each group's week and month verdict for the last 30 sessions, the changes since the previous session, verdict streaks per group, and items with the same week signal in at least 6 of the last 10 sessions. Words, categories and counts of sessions only; unknown words are replaced with `not_enough_data`. It is a separate file, not part of the feed contract (schema `recent-1`), and building it can never stop a run. `scripts/check_published_data.py` checks that its two copies match and that it is for the same session as the feed.
+`scripts/sync_site.py` builds `docs/feed/v1/recent.json` (copied to `frontend/`) with `backend/recent_trend.py` from the dated feeds in `data/feed/v1/daily/`: one entry per market session (the newest run of a session wins) with the risk-tone labels and each group's week and month verdict for the last 30 sessions, the changes since the previous session, verdict streaks per group, and items with the same week signal in at least 6 of the last 10 sessions. Words, categories and counts of sessions only; unknown words are replaced with `not_enough_data`. It is a separate file, not part of the feed contract (schema `recent-1`), and building it can never stop a run. `scripts/check_published_data.py` checks that its two copies match and that it is for the same trading day as the feed (a weekend snapshot belongs to the Friday before).
 
 ## Reliability
 

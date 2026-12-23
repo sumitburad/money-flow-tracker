@@ -38,7 +38,7 @@ def _word(value, allowed, default):
     return value if value in allowed else default
 
 
-def _market_day(day: str) -> str | None:
+def market_day(day: str) -> str | None:
     """The trading day a snapshot belongs to: a Saturday or Sunday counts as the Friday before.
 
     Crypto and currencies carry weekend dates, which used to make a weekend look like a session
@@ -59,7 +59,7 @@ def _session(feed: dict) -> dict | None:
     day = regime.get("as_of")
     if not isinstance(day, str) or not re.match(r"^\d{4}-\d{2}-\d{2}$", day):
         return None
-    day = _market_day(day)
+    day = market_day(day)
     if day is None:
         return None
     buckets = {}
