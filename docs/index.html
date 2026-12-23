@@ -670,7 +670,7 @@ function missingClose(collected){
 // is late. Counts such rows for the newest session that had closed when the data was collected.
 // When every row lacks the day it may be a market holiday, so that is only mentioned.
 function pricesBehind(items,collected){
-  const markets=[["US",22.5,s=>/^\^(GSPC|NDX)$/.test(s)||/^[A-Z]+$/.test(s)],["India",10.5,s=>/\.NS$/.test(s)||s==="^NSEI"]];
+  const markets=[["US",22.5,s=>/^\^(GSPC|NDX)$/.test(s)||/^[A-Z]+$/.test(s)],["India",10.5,s=>/\.NS$|^\^(NSEI|NSEBANK|CNXIT|CRSLDX)$/.test(s)]];
   const out=[];
   for(const [name,hour,mine] of markets){
     let day=null;
