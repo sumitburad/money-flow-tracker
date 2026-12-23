@@ -666,13 +666,34 @@ function missingClose(collected){
   }
   return null;
 }
-function renderFreshness(iso){
+// The page can be collected after a close and still lack that day's prices, when the price source
+// is late. Counts such rows for the newest session that had closed when the data was collected.
+// When every row lacks the day it may be a market holiday, so that is only mentioned.
+function pricesBehind(items,collected){
+  const markets=[["US",22.5,s=>/^\^(GSPC|NDX)$/.test(s)||/^[A-Z]+$/.test(s)],["India",10.5,s=>/\.NS$/.test(s)||s==="^NSEI"]];
+  const out=[];
+  for(const [name,hour,mine] of markets){
+    let day=null;
+    for(let back=0;back<=4&&!day;back++){
+      const d=new Date(collected.getTime()-back*864e5),t=Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate());
+      if(![0,6].includes(new Date(t).getUTCDay())&&t+hour*36e5<=collected.getTime())day=new Date(t).toISOString().slice(0,10);
+    }
+    const rows=(items||[]).filter(i=>i&&mine(String(i.symbol||""))&&i.flow_windows);
+    const behind=rows.filter(i=>!(String(i.flow_windows.as_of||"")>=day)).length;
+    if(day&&behind)out.push({partial:behind<rows.length,
+      text:behind<rows.length?behind+" of "+rows.length+" "+name+" rows don't have the prices of "+fmtDay(day,true)+" yet":
+        "No "+name+" row has prices for "+fmtDay(day,true)+" (a market holiday, or the price source is late)"});
+  }
+  return out;
+}
+function renderFreshness(iso,items){
   const box=$("freshness");box.textContent="";
   const when=iso?new Date(iso):null;
   const known=when!==null&&!isNaN(when.getTime());
   const hours=known?(Date.now()-when.getTime())/36e5:Infinity;
   const missing=known?missingClose(when):null;
-  const level=!known||hours>48?"stale":missing?"late":"ok";
+  const behind=known?pricesBehind(items,when):[];
+  const level=!known||hours>48?"stale":missing||behind.some(b=>b.partial)?"late":"ok";
   box.className="fresh "+level;
   add(box,"span",{ok:"✓",late:"!",stale:"✕"}[level],"icon");
   const msg=add(box,"div",undefined,"msg");
@@ -681,9 +702,10 @@ function renderFreshness(iso){
     add(msg,"span","The data file did not load. Press Refresh now, then reload this page in a few minutes.");
   }else{
     add(msg,"strong",{ok:"Fresh",late:"Late",stale:"Stale"}[level]+" — updated "+ago(hours));
-    add(msg,"span","Collected "+fmtIst(when)+" IST. "+(level==="ok"?
-      "The next refresh starts by itself.":level==="late"?missing+" is not in yet. The next refresh starts by itself, or press Refresh now.":
-      "Scheduled refreshes were missed. Press Refresh now."));
+    add(msg,"span","Collected "+fmtIst(when)+" IST. "+(level==="stale"?
+      "Scheduled refreshes were missed. Press Refresh now.":
+      (missing?missing+" is not in yet. ":behind.map(b=>b.text+". ").join(""))+
+        "The next refresh starts by itself"+(level==="late"?", or press Refresh now.":".")));
   }
   const a=href(box,RUN_NOW_URL,"Refresh now");if(a)a.className="btn";
 }
@@ -1253,6 +1275,9 @@ function renderHealth(h,feed){
     (h.official_source_problems?" | Official-source problems this run: "+h.official_source_problems:""));
   const list=add(box,"ul",undefined,"hnotes");
   const note=(text,warn)=>add(list,"li",text,warn?"warn":"");
+  const rebuilt=Object.keys(h.rebuilt_days||{}).length;
+  if(rebuilt)note("Missing days: the price source left recent days out of its daily table for "+rebuilt+(rebuilt===1?" item":" items")+
+    ". They were rebuilt from its hourly prices, so trading volume on those days is an estimate.");
   const rg=h.regime;
   if(rg&&rg.status==="ok")note("Risk-on / risk-off banner: "+rg.checks_with_data.week+" of "+rg.checks_total+
     " checks had data for the week and "+rg.checks_with_data.month+" for the month.");
@@ -1762,7 +1787,7 @@ async function start(){
     if(!response.ok)throw Error("Feed was not published yet");
     const feed=await response.json();
     if(feed.schema_version!=="1.0"||!Array.isArray(feed.items))throw Error("Unsupported feed schema");
-    renderFreshness(feed.generated_at_utc);bannerShown=true;
+    renderFreshness(feed.generated_at_utc,feed.items);bannerShown=true;
     const asOf=new Date(feed.generated_at_utc);
     $("status").textContent="Data as of "+(isNaN(asOf.getTime())?feed.as_of_ist:fmtIst(asOf)+" IST")+" · "+feed.items.length+
       " markets and assets tracked · data check: "+({ok:"all sources read",degraded:"some sources missing, see Data quality"}[feed.health.status]||feed.health.status)+
