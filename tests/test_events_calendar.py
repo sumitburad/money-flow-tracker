@@ -208,3 +208,44 @@ def test_contract_rejects_bad_calendars(mutate, message):
     mutate(block)
     with pytest.raises(ValueError, match=message):
         validate_calendar(block)
+
+
+# ---------------------------------------------- the agencies' own dates, where FRED has none yet
+
+def test_january_dates_show_although_fred_lists_nothing_for_the_new_year():
+    page = Answer([row("Personal Income and Outlays", "2026-12-23"),
+                   row("Gross Domestic Product", "2026-12-23")])
+    block, health = build_calendar(config(), date(2026, 12, 22), http=FredFake([page]), api_key=SECRET)
+    shown = [(e["id"], e["date"]) for e in block["events"]]
+    assert shown == [("pce", "2026-12-23"), ("gdp", "2026-12-23"), ("jobs", "2027-01-08"),
+                     ("cpi", "2027-01-13"), ("ppi", "2027-01-14"), ("retail", "2027-01-15"),
+                     ("fomc", "2027-01-27"), ("pce", "2027-01-28"), ("gdp", "2027-01-28"),
+                     ("jobs", "2027-02-05")]
+    assert health["advisories"] == []
+    assert {e["source_url"].split("/")[2] for e in block["events"] if e["id"] == "jobs"} == {"www.bls.gov"}
+    validate_calendar(block)
+
+
+def test_fred_wins_when_it_has_its_own_date_for_the_same_release():
+    page = Answer([row("Employment Situation", "2027-01-11")])          # moved by the agency
+    block, _ = build_calendar(config(), date(2026, 12, 28), http=FredFake([page]), api_key=SECRET)
+    assert [e["date"] for e in block["events"] if e["id"] == "jobs"] == ["2027-01-11", "2027-02-05"]
+
+
+def test_a_release_without_any_date_is_still_reported_and_the_list_warns_when_it_ends():
+    cfg = config()
+    next(r for r in cfg["releases"] if r["id"] == "cpi")["agency_dates"] = []
+    _, health = build_calendar(cfg, date(2026, 12, 28), http=FredFake([Answer([])]), api_key=SECRET)
+    assert any("No upcoming date was found for: cpi." in a for a in health["advisories"])
+    _, health = build_calendar(config(), date(2027, 12, 1), http=FredFake([Answer([])]), api_key=SECRET)
+    assert any("release list ends 2027-12-31" in a for a in health["advisories"])
+
+
+def test_the_agency_dates_are_sound():
+    cfg = load_config()
+    for entry in cfg["releases"]:
+        days = [date.fromisoformat(d) for d in entry["agency_dates"]]
+        assert len(days) == 12 and days == sorted(days), entry["id"]
+        assert all(d.year == 2027 and d.weekday() < 5 for d in days)
+        assert [d.month for d in days] == list(range(1, 13))
+        assert entry["agency_url"].split("/")[2] in ("www.bls.gov", "www.bea.gov", "www.census.gov")

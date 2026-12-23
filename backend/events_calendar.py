@@ -6,6 +6,8 @@ shows when the next ones are due. It publishes dates only, never a forecast of t
 Where the dates come from
   * FRED's release calendar (needs the free FRED_API_KEY). The names in config/events.yaml
     must match FRED's release names; unmatched ones are reported, not guessed.
+  * The agencies' own published dates (same config file), used only for a release FRED has no
+    date for yet. FRED often lists next year's dates late.
   * A built-in Fed meeting list in the same config file. It carries a flag saying whether a
     person has checked it against federalreserve.gov (and on which day), and it warns when
     it runs out.
@@ -29,6 +31,7 @@ CONFIG_PATH = ROOT / "config" / "events.yaml"
 FAR_FUTURE = "9999-12-31"
 HEADERS = {"User-Agent": "money-flow-monitor/1.0 (research)"}
 TIMEOUT = (6, 40)
+SAME_RELEASE_DAYS = 14          # two dates for one monthly release this close are the same release
 IMPORTANCE_ORDER = {"high": 0, "medium": 1}
 NOTICE = ("Dates come from the agencies' own calendars and can change. Confirm on the agency's "
           "website before relying on one. Only dates are shown, never a forecast of the result.")
@@ -117,16 +120,48 @@ def build_calendar(cfg, today, *, http=HTTP, api_key=""):
             missing = [e["id"] for e in releases if e["id"] not in matched]
             fred.update(status="ok", note="Read live this refresh.")
             health["fred"] = {"status": "ok", "rows_seen": len(rows), "unmatched_releases": missing}
-            if missing:
-                advisories.append(
-                    "No upcoming FRED date was found for: " + ", ".join(missing) +
-                    ". Check the release names in config/events.yaml against FRED.")
         except Exception as exc:
             reason = type(exc).__name__ + ": " + redact(str(exc))[:80]
             fred.update(status="unavailable", note="FRED's calendar could not be read this run.",
                         error=type(exc).__name__)
             health["fred"] = {"status": "unavailable", "error": reason}
     sources.append(fred)
+
+    # ---- the agencies' own dates, where FRED has none yet
+    agency = cfg.get("agency_calendar")
+    if agency:
+        from_fred = {}
+        for event in events:
+            from_fred.setdefault(event["id"], []).append(date.fromisoformat(event["date"]))
+        added = set()
+        for entry in releases:
+            for text in entry.get("agency_dates", []):
+                day = date.fromisoformat(str(text))
+                known = from_fred.get(entry["id"], [])
+                # A FRED date close by is the same release (perhaps moved), so FRED wins.
+                if today <= day <= end and all(abs((day - d).days) > SAME_RELEASE_DAYS for d in known):
+                    events.append(_event(entry, day, today, "built_in_list", entry["agency_url"]))
+                    added.add(entry["id"])
+        covers = date.fromisoformat(str(agency["covers_through"]))
+        state = {"id": "agency_release_list", "url": "https://www.bls.gov/schedule/",
+                 "status": "ok", "checked_against_official_site": True,
+                 "covers_through": covers.isoformat(),
+                 "note": "Fills in where FRED has no date yet. Copied from the agencies' own pages on "
+                         "%s." % agency["checked_on"]}
+        if end > covers:
+            state["status"] = "needs_update"
+            state["note"] += " It has no dates after %s; add the next calendar." % covers.isoformat()
+            advisories.append("The agencies' release list ends %s. Add the next year's dates to "
+                              "config/events.yaml." % covers.isoformat())
+        sources.append(state)
+        health["filled_from_agencies"] = sorted(added)
+
+    # Only a release with no date from either source needs a person to look at it.
+    dated = {event["id"] for event in events}
+    undated = [e["id"] for e in releases if e["id"] not in dated]
+    if undated and health["fred"]["status"] == "ok":
+        advisories.append("No upcoming date was found for: " + ", ".join(undated) +
+                          ". Check the release names and dates in config/events.yaml.")
 
     # ---- built-in lists (Fed meetings)
     for item in cfg.get("built_in", []):

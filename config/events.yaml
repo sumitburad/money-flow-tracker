@@ -20,6 +20,17 @@ fred:
   page_size: 1000         # FRED's largest page
   max_pages: 4
 
+
+# The agencies' own published dates for 2027 ("agency_dates" below), used only where FRED's
+# calendar has no date yet. In December 2026 FRED listed nothing for January 2027, so the
+# jobs, CPI, PPI and retail dates dropped off the page as each December date passed.
+# Copied on 2026-12-23 from the Bureau of Labor Statistics, the Bureau of Economic Analysis and
+# the Census Bureau (agency_url). FRED wins wherever it has a date. When the 2028 calendars come
+# out, add their dates and move both days below.
+agency_calendar:
+  checked_on: "2026-12-23"
+  covers_through: "2027-12-31"
+
 releases:
   - id: cpi
     name: "US consumer price inflation (CPI)"
@@ -27,36 +38,54 @@ releases:
     category: inflation
     importance: high
     why: "Shows how fast consumer prices are rising. It shapes expectations for interest rates."
+    agency_url: "https://www.bls.gov/schedule/news_release/cpi.htm"
+    agency_dates: ["2027-01-13", "2027-02-11", "2027-03-10", "2027-04-13", "2027-05-12", "2027-06-10",
+                   "2027-07-14", "2027-08-11", "2027-09-14", "2027-10-14", "2027-11-10", "2027-12-10"]
   - id: pce
     name: "US personal income and spending (PCE inflation)"
     fred_release: "Personal Income and Outlays"
     category: inflation
     importance: high
     why: "Carries the PCE price index, the inflation gauge the Fed targets."
+    agency_url: "https://www.bea.gov/news/schedule"
+    agency_dates: ["2027-01-28", "2027-02-25", "2027-03-31", "2027-04-29", "2027-05-27", "2027-06-25",
+                   "2027-07-29", "2027-08-25", "2027-09-30", "2027-10-28", "2027-11-24", "2027-12-22"]
   - id: ppi
     name: "US producer prices (PPI)"
     fred_release: "Producer Price Index"
     category: inflation
     importance: medium
     why: "Prices at the factory gate; an early hint for consumer prices."
+    agency_url: "https://www.bls.gov/schedule/2027/home.htm"
+    agency_dates: ["2027-01-14", "2027-02-12", "2027-03-12", "2027-04-14", "2027-05-13", "2027-06-11",
+                   "2027-07-15", "2027-08-10", "2027-09-10", "2027-10-15", "2027-11-12", "2027-12-15"]
   - id: jobs
     name: "US jobs report"
     fred_release: "Employment Situation"
     category: growth
     importance: high
     why: "Jobs added and the unemployment rate. A key read on the strength of the economy."
+    agency_url: "https://www.bls.gov/schedule/news_release/empSit.htm"
+    agency_dates: ["2027-01-08", "2027-02-05", "2027-03-05", "2027-04-02", "2027-05-07", "2027-06-04",
+                   "2027-07-02", "2027-08-06", "2027-09-03", "2027-10-08", "2027-11-05", "2027-12-03"]
   - id: gdp
     name: "US economic growth (GDP)"
     fred_release: "Gross Domestic Product"
     category: growth
     importance: medium
     why: "The size and growth of the US economy for the latest quarter."
+    agency_url: "https://www.bea.gov/news/schedule"
+    agency_dates: ["2027-01-28", "2027-02-25", "2027-03-31", "2027-04-29", "2027-05-27", "2027-06-25",
+                   "2027-07-29", "2027-08-25", "2027-09-30", "2027-10-28", "2027-11-24", "2027-12-22"]
   - id: retail
     name: "US retail sales"
     fred_release: "Advance Monthly Sales for Retail and Food Services"
     category: growth
     importance: medium
     why: "How much US shoppers spent last month."
+    agency_url: "https://www.census.gov/retail/release_schedule.html"
+    agency_dates: ["2027-01-15", "2027-02-17", "2027-03-16", "2027-04-16", "2027-05-14", "2027-06-16",
+                   "2027-07-16", "2027-08-16", "2027-09-16", "2027-10-15", "2027-11-16", "2027-12-15"]
 
 built_in:
   - id: fomc

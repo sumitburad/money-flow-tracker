@@ -1,13 +1,13 @@
 """Decide whether a scheduled refresh is needed. Uses only the Python standard library.
 
-The daily workflow has two main slots and two backup slots (times are IST):
+The page needs two refreshes a day, each after a market close:
 
-    07:37  morning   -> always runs
-    10:07  morning backup -> runs only if the morning refresh is missing or needed a retry
-    19:07  evening   -> always runs
-    21:37  evening backup -> same rule as the morning backup
+    after 04:00 IST  the US close of the night before is in  (22:30 UTC)
+    after 16:00 IST  the India close of the day is in        (10:30 UTC)
 
-A backup run costs about one minute when it is not needed, so the safety net is cheap.
+GitHub starts scheduled runs late, often by 3 to 8 hours, so one well-timed slot is not enough.
+The workflow therefore has several staggered slots, and every one asks the same question here:
+has a good snapshot been collected since the latest close? If yes, it stops within seconds.
 A click on "Run workflow" always runs.
 
 Usage (inside the workflow):
@@ -26,14 +26,27 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 IST = timezone(timedelta(hours=5, minutes=30))
-# cron text (UTC) -> session. Keep in step with .github/workflows/daily.yml.
-PRIMARY = {"7 2 * * *": "morning", "37 13 * * *": "evening"}
-BACKUP = {"37 4 * * *": "morning", "7 16 * * *": "evening"}
-EVENING_STARTS_AT_HOUR = 13  # IST hour when the evening session begins
+# cron text (UTC) -> the close it is meant to follow. Keep in step with .github/workflows/daily.yml.
+SLOTS = {"37 17 * * *": "US", "37 19 * * *": "US", "7 21 * * *": "US",
+         "43 22 * * *": "US", "37 0 * * *": "US", "7 2 * * *": "US",
+         "37 6 * * *": "India", "43 10 * * *": "India",
+         "37 13 * * *": "India", "7 16 * * *": "India"}
+# When each close is in the data (UTC). Same times as session_complete_after_utc in
+# config/flow_windows.yaml.
+CLOSES = (("India", 10, 30), ("US", 22, 30))
 
 
-def session_of(moment_ist):
-    return "morning" if moment_ist.hour < EVENING_STARTS_AT_HOUR else "evening"
+def latest_close(now_utc):
+    """(market, moment) of the newest close whose data is already available."""
+    found = []
+    for back in (0, 1):
+        day = now_utc - timedelta(days=back)
+        for market, hour, minute in CLOSES:
+            moment = day.replace(hour=hour, minute=minute, second=0, microsecond=0)
+            if moment <= now_utc:
+                found.append((moment, market))
+    moment, market = max(found)
+    return market, moment
 
 
 def read_status(path):
@@ -55,27 +68,26 @@ def decide(event, schedule, status, now_utc):
     """Return (run: bool, slot: str, reason: str)."""
     if event != "schedule":
         return True, "manual", "You started this run yourself, so it always runs."
-    if schedule in PRIMARY:
-        return True, "primary", "Main %s slot: always runs." % PRIMARY[schedule]
-    if schedule not in BACKUP:
-        return True, "primary", "Unrecognised schedule %r: running to be safe." % schedule
-    session = BACKUP[schedule]
-    now_ist = now_utc.astimezone(IST)
+    now_utc = now_utc.astimezone(timezone.utc)
+    market, close = latest_close(now_utc)
     last = parse_stamp((status or {}).get("as_of_ist"))
-    if (status and last and status.get("status") in ("ok", "degraded")
-            and last.astimezone(IST).date() == now_ist.date()
-            and session_of(last.astimezone(IST)) == session):
-        if not status.get("needs_retry"):
-            return (False, "backup",
-                    "The %s refresh already worked today (%s IST). Nothing to do."
-                    % (session, last.astimezone(IST).strftime("%H:%M")))
-        if status.get("run_slot") == "backup":
-            return (False, "backup",
-                    "The backup already ran once for this %s session. Not repeating." % session)
-        return (True, "backup",
-                "The %s refresh worked but a data source needed a retry. Trying again." % session)
+    good = bool(last and status.get("status") in ("ok", "degraded"))
+    if schedule not in SLOTS:
+        return True, "primary", "Unrecognised schedule %r: running to be safe." % schedule
+    if not good or last < close:
+        return (True, "primary",
+                "No good refresh since the latest %s close (%s IST), so this run is needed."
+                % (market, close.astimezone(IST).strftime("%d %b %H:%M")))
+    if not status.get("needs_retry"):
+        return (False, "backup",
+                "The refresh after the latest %s close already worked (%s IST). Nothing to do."
+                % (market, last.astimezone(IST).strftime("%d %b %H:%M")))
+    if status.get("run_slot") == "backup":
+        return (False, "backup",
+                "A repeat already ran once since the latest %s close. Not repeating." % market)
     return (True, "backup",
-            "No successful %s refresh found today, so this backup run is needed." % session)
+            "The refresh after the latest %s close worked but a data source needed a retry. "
+            "Trying again." % market)
 
 
 def main(argv=None):

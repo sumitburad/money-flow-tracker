@@ -3,10 +3,10 @@
 Plain-language steps for the owner are in `START_HERE.md` at the repository root. Links and steps for every free provider and key are in `docs/CONNECT_DATA_PROVIDERS.md`. This page is the technical companion.
 
 ## Normal operation
-- `Daily money-flow refresh` (`.github/workflows/daily.yml`) runs from schedules at 02:07 and 13:37 UTC (07:37 and 19:07 IST), every day. Backup schedules at 04:37 and 16:07 UTC (10:07 and 21:37 IST) run only if `docs/status.json` does not already show a complete snapshot for that morning or evening session (`scripts/should_run.py`). A skipped backup still costs about one billed minute.
+- `Daily money-flow refresh` (`.github/workflows/daily.yml`) has six staggered slots for the US close (17:37, 19:37, 21:07, 22:43, 00:37 and 02:07 UTC) and four for the India close (06:37, 10:43, 13:37 and 16:07 UTC). `scripts/should_run.py` runs only the first one that starts after a close is in the data (22:30 UTC for the US, 10:30 UTC for India) and lets the others stop within seconds. The spread is there because GitHub started these runs about 2.5 to 8 hours late in December 2026, so with one slot the US close missed the 09:15 IST open on 5 of 10 trading days. Standard runners are free while the repository is public.
 - **Run workflow** (workflow_dispatch) starts a run by hand. A manual run always runs. A push or merge to `main` does not start a run.
 - Steps: gate, collect (up to 3 whole attempts, 60 s and 120 s apart), validate the feed, top up history (`--mode update`, may fail without failing the run), sync the dashboard files, commit and push (`scripts/commit_and_push.sh`, up to 4 attempts, see **Publishing safely** below), write a plain-language run summary, upload artifacts on failure.
-- GitHub's scheduling is best-effort. Use the feed's **actual collection time** (`generated_at_utc`, and `collected_at_utc` per item), never the scheduled time, for freshness. The dashboard banner is green to 20 hours, amber to 48 hours, red beyond that.
+- GitHub's scheduling is best-effort. Use the feed's **actual collection time** (`generated_at_utc`, and `collected_at_utc` per item), never the scheduled time, for freshness. The dashboard banner is green when the page holds the newest weekday US or India close (two hours are allowed to collect it), amber when that close is missing, and red after 48 hours without a refresh.
 - PRs run `Global monitor checks` (`.github/workflows/tests.yml`).
 - `Load official history` (`.github/workflows/history.yml`) is manual only. It loads or repairs `data/history/v1/`.
 
