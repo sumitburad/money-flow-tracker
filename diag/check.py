@@ -1,23 +1,30 @@
-"""Temporary check: which days does the price source leave empty, and is UUP's payout corrected?
-Prints dates and yes/no answers only, never a price, volume or percentage."""
-import pandas as pd, yfinance as yf
-print("yfinance", yf.__version__, pd.Timestamp.now("UTC"))
+"""Temporary check 2: do hourly bars agree with the daily bars closely enough to fill a missing day?
+Prints dates, counts and yes/no answers only, never a price or volume."""
+import time, warnings; warnings.filterwarnings("ignore")
+import pandas as pd, yaml, yfinance as yf
+from concurrent.futures import ThreadPoolExecutor
 def flat(f):
     if isinstance(f.columns, pd.MultiIndex): f.columns = f.columns.get_level_values(0)
     return f
-for s in ["UUP","EEM","KBE","HYG","TLT","^GSPC","^NSEI","NIFTYBEES.NS","GOLDBEES.NS","PHARMABEES.NS","RELIANCE.NS"]:
+u = yaml.safe_load(open("config/universe.yaml")); assets = u.get("assets") or u.get("items") or u
+print(pd.Timestamp.now("UTC"), len(assets))
+cols = "id | tz | missing daily days hourly has | days compared | close within .3% | volume within 10% | within 25% | median vol ratio bucket"
+print(cols)
+for a in assets:
+    s = a["symbol"]
     try:
-        f = flat(yf.download(s, period="2y", interval="1d", auto_adjust=False, actions=True, progress=False, threads=False, timeout=15))
-        c, a = f["Close"], f["Adj Close"]
-        div = f["Dividends"] if "Dividends" in f else pd.Series(dtype=float)
-        print(s, "| rows", len(f), "| adj empty where close is not:", int((a.isna() & c.notna()).sum()),
-              "| adj<=0:", int((a <= 0).sum()),
-              "| payout dates seen:", [d.date().isoformat() for d in div[div > 0].index[-3:]],
-              "| last day adj differs from close:", next((d.date().isoformat() for d in reversed(f.index) if pd.notna(c[d]) and abs(a[d]/c[d]-1) > 1e-6), None))
-        print("    last days:", [(d.date().isoformat(), "close" if pd.notna(c[d]) else "EMPTY") for d in f.index[-6:]])
-        h = yf.Ticker(s).history(period="1mo", interval="1d", auto_adjust=False)
-        print("    history():", [(d.date().isoformat(), "close" if pd.notna(v) else "EMPTY") for d, v in h["Close"].tail(6).items()])
-        i = flat(yf.download(s, period="5d", interval="60m", auto_adjust=False, progress=False, threads=False, timeout=15))
-        print("    hourly days:", sorted({d.date().isoformat() for d in i.dropna(subset=["Close"]).index}))
+        t = yf.Ticker(s)
+        d = t.history(period="2mo", interval="1d", auto_adjust=False)
+        h = t.history(period="1mo", interval="60m", auto_adjust=False).dropna(subset=["Close"])
+        g = h.groupby(h.index.date); hc, hv = g["Close"].last(), g["Volume"].sum()
+        d.index = [x.date() for x in d.index]; ok = d.dropna(subset=["Close"])
+        first, last = min(hc.index), max(hc.index)
+        miss = [x.isoformat() for x in hc.index if x not in ok.index]
+        both = [x for x in hc.index if x in ok.index and x not in (first, last)]
+        pc = sum(abs(hc[x] / ok.loc[x, "Close"] - 1) < .003 for x in both)
+        vr = [hv[x] / ok.loc[x, "Volume"] for x in both if ok.loc[x, "Volume"] > 0 and hv[x] > 0]
+        med = pd.Series(vr).median() if vr else float("nan")
+        b = "none" if not vr else "<.75" if med < .75 else ".75-.9" if med < .9 else ".9-1.1" if med <= 1.1 else ">1.1"
+        print(a["id"], "|", h.index.tz, "|", miss, "|", len(both), "|", pc, "|", sum(abs(v-1) < .1 for v in vr), "|", sum(abs(v-1) < .25 for v in vr), "|", b)
     except Exception as e:
-        print(s, "failed", type(e).__name__, str(e)[:120])
+        print(a["id"], "failed", type(e).__name__, str(e)[:100])
