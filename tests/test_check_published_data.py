@@ -223,7 +223,7 @@ def test_a_weekend_snapshot_matches_its_friday_and_an_older_one_is_still_caught(
     feed = json.loads((root / "data/feed/v1/latest.json").read_text(encoding="utf-8"))
 
     def digest_problems(session, as_of):
-        feed["regime"]["as_of"] = as_of
+        feed["regime"] = {"as_of": as_of}
         text = json.dumps(feed, indent=2) + "\n"
         for relative in ("data/feed/v1/latest.json", "docs/feed/v1/latest.json",
                          "frontend/feed/v1/latest.json",
