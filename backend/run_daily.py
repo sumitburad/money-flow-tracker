@@ -28,11 +28,14 @@ import yaml
 
 from backend.events_calendar import (brief_lines, build_calendar,
                                      load_config as load_events_config)
-from backend.flow_windows import (build_rotation, completed_closes, compute_flow_windows,
+from backend.flow_windows import (bar_is_complete, build_rotation, completed_closes,
+                                  compute_flow_windows, load_config as load_flow_config,
                                   not_available as flow_not_available)
 from backend.market_news import (build_market_news, digest_market_news,
                                  load_config as load_news_config)
 from backend.net import HTTP, scrub_secrets
+from backend.price_repair import (add_unrecorded_payouts, can_fill, fill_missing_days,
+                                  load_payouts, missing_weekdays)
 from backend.regime import (build_regime, health_of as regime_health,
                             load_config as load_regime_config, regime_sentence)
 
@@ -200,19 +203,45 @@ def payout_adjusted(frame):
     return frame.assign(Close=adjusted.where(close.notna()))
 
 
+REBUILT_DAYS: dict[str, list[str]] = {}   # item -> days this run rebuilt (dates only)
+
+
+def repair_prices(frame, asset, yf):
+    """Fill days and payouts the daily table lacks (see backend/price_repair.py). Never fatal."""
+    try:
+        now = now_utc()
+        flow_cfg = load_flow_config()
+        done = lambda day: bar_is_complete(day, asset, now, flow_cfg)  # noqa: E731
+        if can_fill(asset) and missing_weekdays(frame, now.date(), done):
+            hourly = yf.Ticker(asset["symbol"]).history(
+                period="1mo", interval="60m", auto_adjust=False, timeout=15)
+            frame, filled = fill_missing_days(frame, hourly, now.date(), done)
+            if filled:
+                REBUILT_DAYS[asset["id"]] = [day.isoformat() for day in filled]
+                LOG.info("%s: %d missing day(s) rebuilt from hourly bars", asset["id"], len(filled))
+    except Exception as exc:
+        LOG.warning("%s: missing days not rebuilt (%s)", asset.get("id"), type(exc).__name__)
+    try:
+        frame = add_unrecorded_payouts(frame, asset["symbol"], load_payouts())
+    except Exception as exc:
+        LOG.warning("%s: listed payouts not applied (%s)", asset.get("id"), type(exc).__name__)
+    return frame
+
+
 def fetch_yfinance(asset):
     """Uses only transient historical values; NEVER exports vendor quotes."""
     import yfinance as yf
     symbol = asset["symbol"]
     frame = yf.download(symbol, period="2y", interval="1d",
-                        auto_adjust=False, progress=False, threads=False,
-                        timeout=15)
+                        auto_adjust=False, actions=True, progress=False,
+                        threads=False, timeout=15)
     if frame is None or frame.empty:
         raise ValueError("no historical observations")
     if isinstance(frame.columns, pd.MultiIndex):
         frame.columns = frame.columns.get_level_values(0)
     if "Close" not in frame:
         raise ValueError("Close column missing")
+    frame = repair_prices(frame, asset, yf)
     frame = payout_adjusted(frame)
     frame = frame.dropna(subset=["Close"]).sort_index()
     if len(frame) < 2:
@@ -823,6 +852,7 @@ def main():
         # fallback or nothing was used: the backup schedule slot then tries again.
         "needs_retry": bool(official_problems),
         "official_source_problems": len(official_problems),
+        "rebuilt_days": dict(REBUILT_DAYS),
         "status": "degraded" if errors or fresh < len(items) else "ok",
         "items_configured": len(items), "price_proxies_current": fresh,
         "macro_series_available": len(macro),
