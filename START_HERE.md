@@ -5,8 +5,8 @@ You do not need to read or write any code. This page lists every step that needs
 ## What happens on its own
 
 - Twice a day the system collects official money-flow data (US interest rates, dollar and rupee rates, central-bank balance sheets, futures positions, official news headlines), the dates of coming releases (inflation, jobs, Fed meetings) and market and company news headlines from major business publishers. It also reads daily prices and volumes in memory to work out where money is moving in and out, then updates the dashboard.
-- Times (India): **7:37 am** and **7:07 pm**, every day.
-- If one of those runs is late or fails, a **backup run** starts by itself at **10:07 am** or **9:37 pm**. The backup only does real work if the main run did not finish properly.
+- Two refreshes a day: one **overnight**, after the US market closes (4:00 am India time) and meant to finish before India opens at 9:15 am, and one in the **afternoon**, after the India close is in (4:00 pm).
+- GitHub starts scheduled runs late, often by 3 to 8 hours. So the system has several start times for each refresh. The first one after a market close does the work, and the others stop within seconds. GitHub gives no guarantee, so a refresh can still be late, and the banner at the top then says which market close is missing.
 - Every data source is tried three times, and the whole collection is tried up to three times, before the system gives up for that run. If it still fails, the dashboard keeps showing the previous good data, clearly dated.
 - It never places an order, never saves or publishes share prices, and never stores a password.
 
@@ -163,8 +163,8 @@ Open the dashboard. The banner at the top tells you how fresh the data is:
 
 | Banner | Meaning | What to do |
 |---|---|---|
-| Green **Fresh** | Updated in the last 20 hours | Nothing |
-| Amber **Late** | 20 to 48 hours old, so a run was missed | Press **Refresh now** |
+| Green **Fresh** | It has the newest US and India market closes (a new close gets two hours to arrive) | Nothing |
+| Amber **Late** | The newest US or India market close is not in yet. The banner says which one | Wait for the next run, or press **Refresh now** |
 | Red **Stale** | More than 2 days old, or the data file could not be read | Press **Refresh now** |
 
 ## Refresh right now (one click)

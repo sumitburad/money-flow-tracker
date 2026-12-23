@@ -652,12 +652,27 @@ function ago(hours){
   if(hours<48)return unit(Math.round(hours),"hour");
   return unit(Math.round(hours/24),"day");
 }
+/* The newest weekday close that should be on the page by now but is not. A close is ready at 22:30 UTC
+   (US) or 10:30 UTC (India), the times in config/flow_windows.yaml; two hours are allowed to collect it. */
+function missingClose(collected){
+  const now=Date.now();
+  for(let back=0;back<=4;back++){
+    const d=new Date(now-back*864e5),day=Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate());
+    if([0,6].includes(new Date(day).getUTCDay()))continue;
+    for(const [name,hour] of [["US",22.5],["India",10.5]]){
+      const ready=day+hour*36e5;
+      if(ready+2*36e5<=now)return collected.getTime()<ready?"The "+name+" market close of "+fmtDay(new Date(day).toISOString().slice(0,10),true):null;
+    }
+  }
+  return null;
+}
 function renderFreshness(iso){
   const box=$("freshness");box.textContent="";
   const when=iso?new Date(iso):null;
   const known=when!==null&&!isNaN(when.getTime());
   const hours=known?(Date.now()-when.getTime())/36e5:Infinity;
-  const level=!known?"stale":hours<=20?"ok":hours<=48?"late":"stale";
+  const missing=known?missingClose(when):null;
+  const level=!known||hours>48?"stale":missing?"late":"ok";
   box.className="fresh "+level;
   add(box,"span",{ok:"✓",late:"!",stale:"✕"}[level],"icon");
   const msg=add(box,"div",undefined,"msg");
@@ -667,7 +682,8 @@ function renderFreshness(iso){
   }else{
     add(msg,"strong",{ok:"Fresh",late:"Late",stale:"Stale"}[level]+" — updated "+ago(hours));
     add(msg,"span","Collected "+fmtIst(when)+" IST. "+(level==="ok"?
-      "The next refresh starts by itself.":"A scheduled refresh was missed. Press Refresh now."));
+      "The next refresh starts by itself.":level==="late"?missing+" is not in yet. The next refresh starts by itself, or press Refresh now.":
+      "Scheduled refreshes were missed. Press Refresh now."));
   }
   const a=href(box,RUN_NOW_URL,"Refresh now");if(a)a.className="btn";
 }
@@ -744,7 +760,8 @@ function renderRegime(feed){
 
 /* ---------- coming events ---------- */
 const EVENT_CATEGORY={inflation:"Inflation",growth:"Growth and jobs",central_bank:"Central bank"};
-const SOURCE_NAME={fred_release_calendar:"FRED release calendar",built_in_fomc_list:"Built-in Fed meeting list"};
+const SOURCE_NAME={fred_release_calendar:"FRED release calendar",built_in_fomc_list:"Built-in Fed meeting list",
+  agency_release_list:"US statistics agencies' own calendars"};
 function istToday(){return new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Kolkata"}).format(new Date())}
 function daysUntil(iso){
   return Math.round((Date.parse(String(iso)+"T00:00:00Z")-Date.parse(istToday()+"T00:00:00Z"))/864e5);
@@ -757,7 +774,7 @@ function renderEvents(feed){
     body.className="";add(body,"p","The calendar appears after the next refresh.","note");return;
   }
   const sources=Array.isArray(c.sources)?c.sources:[];
-  const unchecked=sources.some(s=>s.checked_against_official_site===false);
+  const unchecked=sources.some(s=>s.id==="built_in_fomc_list"&&s.checked_against_official_site===false);
   const upcoming=c.events.map(e=>({e,d:daysUntil(e.date)})).filter(x=>x.d>=0);
   if(!upcoming.length){
     body.className="";
@@ -773,7 +790,7 @@ function renderEvents(feed){
       const chips=add(card,"div",undefined,"chips");
       add(chips,"span",EVENT_CATEGORY[e.category]||e.category,"sig sig-flat");
       add(chips,"span",e.importance==="high"?"● High importance":"○ Medium importance","sig sig-na");
-      if(e.basis==="built_in_list"&&unchecked)add(chips,"span","! Confirm the date on the official site","sig sig-out2");
+      if(e.id==="fomc"&&e.basis==="built_in_list"&&unchecked)add(chips,"span","! Confirm the date on the official site","sig sig-out2");
       const src=add(card,"div",undefined,"srcnote");
       href(src,e.source_url,"Source: "+(e.basis==="fred_release_calendar"?"FRED release calendar":"official calendar page"));
     });
@@ -1411,8 +1428,8 @@ function renderToday(feed){
     const mood=MOOD[r.label]||MOOD.not_enough_data,t=r.windows.month.tally||{};
     knowItem(r.label==="risk_on"?"🟢":r.label==="risk_off"?"🟠":"⚪",
       "Market mood is "+mood[0].toLowerCase()+": "+mood[1]+". "+(t.risk_on+t.risk_off+t.neutral>0?
-      (r.label==="risk_on"?t.risk_on:r.label==="risk_off"?t.risk_off:Math.max(t.risk_on||0,t.risk_off||0))+" of "+r.checks.length+
-      " simple checks point that way over the month.":""));
+      (r.label==="risk_on"||r.label==="risk_off"?t[r.label]+" of "+r.checks.length+" simple checks point that way over the month.":
+       "Over the month, "+t.risk_on+" of "+r.checks.length+" simple checks lean towards taking risk and "+t.risk_off+" towards playing safe."):""));
   }
   const rows=buildRows(feed.items);
   rows.forEach(r=>r.ids.forEach(id=>{ROW_NAME[id]=r.name}));
@@ -1624,13 +1641,14 @@ function fiiDrivers(feed){
   out.push({name:"US dollar",now:dl?"Price "+PW[dl[0]]+" this week, "+PW[dl[1]]+" this month":"No recent reading",
     effect:!dl?"na":both(dl,"up","up")?"head":both(dl,"down","down")?"tail":"flat",
     why:"When the dollar strengthens, global funds pull money back to the US and out of emerging markets."});
-  const fx=firstMacro(feed,["DEXINUS"],30);
-  if(fx){const pct=(fx.last-fx.prev)/fx.prev*100;
-    out.push({name:"Rupee against the dollar",now:"₹"+fx.last.toFixed(2)+" per dollar on "+fmtDay(fx.lastDate)+", against ₹"+fx.prev.toFixed(2)+" on "+fmtDay(fx.prevDate)+
-      " (rupee "+(pct<0?"stronger":"weaker")+" by "+Math.abs(pct).toFixed(1)+"%)",effect:pct<=-0.3?"tail":pct>=0.3?"head":"flat",
-      why:"A sliding rupee eats into foreign investors' returns, so they often sell ahead of it or because of it. A firm rupee invites them back."});}
-  else{const r=priceDirs(byId.usdinr);out.push({name:"Rupee against the dollar",now:r?"Dollar-to-rupee "+PW[r[0]]+" this week, "+PW[r[1]]+" this month":"No recent reading",
-    effect:!r?"na":both(r,"down","down")?"tail":both(r,"up","up")?"head":"flat",why:"A sliding rupee eats into foreign investors' returns."})}
+  // The daily market rate decides. The Fed's official rate comes out once a week, so it can be ten days
+  // old; it is shown with its date and never decides the reading.
+  const fx=priceDirs(byId.usdinr),off=feed.macro&&feed.macro.DEXINUS&&feed.macro.DEXINUS.latest;
+  const RS={up:"weaker",down:"stronger",flat:"little changed"};
+  out.push({name:"Rupee against the dollar",now:(fx&&RS[fx[0]]&&RS[fx[1]]?"Rupee "+RS[fx[0]]+" this week, "+RS[fx[1]]+" this month":"No recent reading")+
+      (off&&typeof off.value==="number"?". Last official rate: ₹"+off.value.toFixed(2)+" per dollar on "+fmtDay(off.observation_date):""),
+    effect:!(fx&&RS[fx[0]]&&RS[fx[1]])?"na":both(fx,"down","down")?"tail":both(fx,"up","up")?"head":"flat",
+    why:"A sliding rupee eats into foreign investors' returns, so they often sell ahead of it or because of it. A firm rupee invites them back."});
   const oil=priceDirs(byId.brent);
   out.push({name:"Crude oil (Brent)",now:oil?"Price "+PW[oil[0]]+" this week, "+PW[oil[1]]+" this month":"No recent reading",
     effect:!oil?"na":both(oil,"down","down")?"tail":both(oil,"up","up")?"head":"flat",
@@ -1683,7 +1701,7 @@ function renderFii(fd,ft){
   const tb=add(t,"tbody");
   fd.forEach(x=>{const tr=add(tb,"tr");add(add(tr,"td"),"strong",x.name);add(tr,"td",x.now);
     const w=WIND[x.effect]||WIND.na;add(add(tr,"td"),"span",w[0],"wind "+w[1]);add(tr,"td",x.why)});
-  add(host,"p","Read from this page's own data with fixed rules: a rate move of 0.05 points or more, a rupee move of 0.3% or more, and a price or money-flow direction that agrees for both the week and the month. Anything smaller or split counts as neutral. Not financial advice.","note");
+  add(host,"p","Read from this page's own data with fixed rules: a rate move of 0.05 points or more, and a price or money-flow direction that agrees for both the week and the month. Anything smaller or split counts as neutral. Not financial advice.","note");
 }
 
 /* ---------- companies in the news ---------- */

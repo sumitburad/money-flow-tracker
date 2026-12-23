@@ -8,7 +8,7 @@ A free-tier, scheduled, **read-only** public-market research monitor driven by t
 
 - GitHub account: repository \`sumitburad/money-flow-tracker\`.
 - Automated checks: \`.github/workflows/tests.yml\` on PRs.
-- Research: `.github/workflows/daily.yml` runs at about **07:37 IST** and **19:07 IST** every day, with backup slots at **10:07 IST** and **21:37 IST** that only do work when the main run did not leave a complete snapshot. Each source is tried three times and the whole collection up to three times. `workflow_dispatch` (the **Run workflow** button) starts a run in one click. GitHub schedules may be delayed. A push or merge to `main` does not start a run.
+- Research: `.github/workflows/daily.yml` refreshes twice a day: once after the US close (04:00 IST) and once after the India close (16:00 IST). Several staggered slots cover GitHub's late starts, and only the first one after each close does the work. Each source is tried three times and the whole collection up to three times. `workflow_dispatch` (the **Run workflow** button) starts a run in one click. GitHub schedules may be delayed. A push or merge to `main` does not start a run.
 - History: `.github/workflows/history.yml` (**Load official history**, one click) loads `data/history/v1/`. See the section below.
 - Dashboard: `docs/index.html` with `docs/feed/v1/latest.json`. `scripts/sync_site.py` copies the page, feed, status and history files into `frontend/`, and Vercel deploys `main` automatically (the Vercel site requires Vercel sign-in). GitHub Pages is not used. The page shows a Fresh / Late / Stale banner from the feed's own collection time.
 - Executive text: \`briefs/YYYY-MM-DD/executive.md\` and \`reports/latest_report.md\`.
@@ -59,14 +59,14 @@ Three more additive blocks in the feed (`regime`, `calendar`, `market_news`). Th
 
 ## What changed and what is persisting (2026-12-07)
 
-`scripts/sync_site.py` builds `docs/feed/v1/recent.json` (copied to `frontend/`) with `backend/recent_trend.py` from the dated feeds in `data/feed/v1/daily/`: one entry per market session (the newest run of a session wins) with the risk-tone labels and each group's week and month verdict for the last 30 sessions, the changes since the previous session, verdict streaks per group, and items with the same week signal in at least 6 of the last 10 sessions. Words, categories and counts of sessions only; unknown words are replaced with `not_enough_data`. It is a separate file, not part of the feed contract (schema `recent-1`), and building it can never stop a run. `scripts/check_published_data.py` checks that its two copies match and that it is for the same session as the feed.
+`scripts/sync_site.py` builds `docs/feed/v1/recent.json` (copied to `frontend/`) with `backend/recent_trend.py` from the dated feeds in `data/feed/v1/daily/`: one entry per market session (the newest run of a session wins) with the risk-tone labels and each group's week and month verdict for the last 30 sessions, the changes since the previous session, verdict streaks per group, and items with the same week signal in at least 6 of the last 10 sessions. Words, categories and counts of sessions only; unknown words are replaced with `not_enough_data`. It is a separate file, not part of the feed contract (schema `recent-1`), and building it can never stop a run. `scripts/check_published_data.py` checks that its two copies match and that it is for the same trading day as the feed (a weekend snapshot belongs to the Friday before).
 
 ## Reliability
 
 - Every web request goes through one shared client (`backend/net.py`): three tries with growing waits, `Retry-After` honoured, and a host is skipped for the rest of the run after two fully failed calls.
 - The workflow retries the whole collection up to three times, then validates the feed, tops up history, syncs the dashboard and pushes with its own retries.
 - Publishing is guarded (`scripts/commit_and_push.sh`, `scripts/check_published_data.py`): runs start from the newest `main`, a run never merges its data files with another run's (if both changed the same file it publishes nothing), and the feed, its copies and the status file are checked to belong to one run right before every push. See "Publishing safely" in `docs/RUNBOOK.md`.
-- Backup schedules run only if `docs/status.json` does not show a complete snapshot for that session (`scripts/should_run.py`).
+- A scheduled slot runs only if `docs/status.json` shows no good snapshot since the latest market close (`scripts/should_run.py`).
 - Every run writes a plain-language summary to its run page (`scripts/summarize_run.py`).
 - Secrets live only in GitHub Actions secrets. They are redacted from error text and scrubbed from every JSON file written.
 

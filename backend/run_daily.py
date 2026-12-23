@@ -182,6 +182,24 @@ def momentum_tag(close, volume):
     return "Steady"
 
 
+def payout_adjusted(frame):
+    """Closes corrected for dividends, so a fund's payout day is not read as selling.
+
+    On its payout day a fund's price drops by the cash it hands out, although nobody sold
+    (UUP, the dollar fund, pays once a year; on 21 Dec 2026 that drop was shown as money leaving
+    the dollar). Yahoo's "Adj Close" removes it. Where it is missing the plain close is kept.
+    Indexes, currencies and futures pay nothing, so the two are the same for them.
+    """
+    if "Adj Close" not in frame or "Close" not in frame:
+        return frame
+    adjusted = pd.to_numeric(frame["Adj Close"], errors="coerce")
+    close = pd.to_numeric(frame["Close"], errors="coerce")
+    # Mixing the two scales inside one series would invent a price jump, so it is all or nothing.
+    if not ((adjusted > 0) | close.isna()).all():
+        return frame
+    return frame.assign(Close=adjusted.where(close.notna()))
+
+
 def fetch_yfinance(asset):
     """Uses only transient historical values; NEVER exports vendor quotes."""
     import yfinance as yf
@@ -195,6 +213,7 @@ def fetch_yfinance(asset):
         frame.columns = frame.columns.get_level_values(0)
     if "Close" not in frame:
         raise ValueError("Close column missing")
+    frame = payout_adjusted(frame)
     frame = frame.dropna(subset=["Close"]).sort_index()
     if len(frame) < 2:
         raise ValueError("fewer than two observations")

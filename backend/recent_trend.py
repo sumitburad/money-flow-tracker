@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import json
 import re
+from datetime import date, timedelta
 from pathlib import Path
 
 SCHEMA = "recent-1"
@@ -37,6 +38,19 @@ def _word(value, allowed, default):
     return value if value in allowed else default
 
 
+def market_day(day: str) -> str | None:
+    """The trading day a snapshot belongs to: a Saturday or Sunday counts as the Friday before.
+
+    Crypto and currencies carry weekend dates, which used to make a weekend look like a session
+    of its own and count the Friday twice.
+    """
+    try:
+        d = date.fromisoformat(day)
+    except ValueError:
+        return None
+    return (d - timedelta(days=max(0, d.weekday() - 4))).isoformat()
+
+
 def _session(feed: dict) -> dict | None:
     """The parts of one dated feed this digest needs, or None if it is too old."""
     regime, rotation = feed.get("regime"), feed.get("rotation")
@@ -44,6 +58,9 @@ def _session(feed: dict) -> dict | None:
         return None
     day = regime.get("as_of")
     if not isinstance(day, str) or not re.match(r"^\d{4}-\d{2}-\d{2}$", day):
+        return None
+    day = market_day(day)
+    if day is None:
         return None
     buckets = {}
     for b in rotation.get("buckets") or []:

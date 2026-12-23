@@ -296,7 +296,11 @@ def breadth_from_equal_weight(asset_id, run_day, *, download=None):
             raise ValueError("equal-weight ETF quote unavailable")
         if getattr(df.columns, "nlevels", 1) > 1:
             df.columns = df.columns.get_level_values(0)
+        # Payout-adjusted closes: the two funds pay dividends on different days.
         c = df["Close"].dropna()
+        adjusted = df["Adj Close"].reindex(c.index) if "Adj Close" in df else None
+        if adjusted is not None and (adjusted > 0).all():
+            c = adjusted
         if len(c) < 23:
             raise ValueError("equal-weight comparison requires 22 observations")
         latest_date = c.index[-1].date()

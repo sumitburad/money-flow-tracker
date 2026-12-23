@@ -13,6 +13,8 @@ What "belong together" means (every rule below is true by construction for a hea
      it comes from the same run as the data file (same collection time), and the dated
      health report matches it.
   4. The history folders on the website match data/history/v1 file for file.
+  5. The what-changed digest, when there is one, has two identical copies and is for the same
+     trading day as the data file (a weekend snapshot belongs to the Friday before).
 
 Usage:  python3 scripts/check_published_data.py [--root path/to/repository]
 Prints plain sentences. Exit code 0 = fine, 1 = something does not match.
@@ -28,6 +30,7 @@ from pathlib import Path
 CODE_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(CODE_ROOT))
 from backend.feed_contract import load_feed  # noqa: E402
+from backend.recent_trend import market_day  # noqa: E402
 
 # Keep these in step with scripts/sync_site.py (a test compares the two).
 FEED_COPIES = ("data/feed/v1/latest.json", "docs/feed/v1/latest.json",
@@ -208,8 +211,9 @@ def run_checks(root):
             return
         digest = _json_object(first, "The what-changed digest (%s)" % RECENT_COPIES[0], problems)
         regime = feed.get("regime") if isinstance(feed, dict) else None
+        # The digest files a weekend snapshot under its Friday, so compare trading days.
         if digest is not None and isinstance(regime, dict) and regime.get("as_of") \
-                and digest.get("latest_session") != regime.get("as_of"):
+                and digest.get("latest_session") != market_day(str(regime.get("as_of"))):
             problems.append("The what-changed digest is for session %s but the data file is for %s."
                             % (digest.get("latest_session"), regime.get("as_of")))
     section("the what-changed digest copies match each other and the data file",

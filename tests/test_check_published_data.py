@@ -214,3 +214,27 @@ def test_it_runs_as_a_plain_command(tmp_path, published_tree):
 def test_the_checked_in_files_pass_the_check():
     """The repository as it stands must itself be publishable."""
     assert checker.check(ROOT) == []
+
+
+def test_a_weekend_snapshot_matches_its_friday_and_an_older_one_is_still_caught(
+        tmp_path, published_tree):
+    published_tree(tmp_path)
+    root = tmp_path
+    feed = json.loads((root / "data/feed/v1/latest.json").read_text(encoding="utf-8"))
+
+    def digest_problems(session, as_of):
+        feed["regime"] = {"as_of": as_of}
+        text = json.dumps(feed, indent=2) + "\n"
+        for relative in ("data/feed/v1/latest.json", "docs/feed/v1/latest.json",
+                         "frontend/feed/v1/latest.json",
+                         "data/feed/v1/daily/%s.json" % feed["run_date_ist"]):
+            put(root, relative, text)
+        for relative in ("docs/feed/v1/recent.json", "frontend/feed/v1/recent.json"):
+            put(root, relative, json.dumps({"latest_session": session}) + "\n")
+        return [p for p in checker.check(root) if "digest" in p]
+
+    assert digest_problems("2026-11-20", "2026-11-20") == []
+    assert digest_problems("2026-11-20", "2026-11-21") == []   # Saturday
+    assert digest_problems("2026-11-20", "2026-11-22") == []   # Sunday
+    assert len(digest_problems("2026-11-20", "2026-11-19")) == 1
+    assert len(digest_problems("2026-11-20", "2026-11-23")) == 1   # Monday

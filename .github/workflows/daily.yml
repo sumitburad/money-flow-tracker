@@ -1,15 +1,24 @@
 name: Daily money-flow refresh
 
-# Runs by itself every day (times below are IST), or when you press "Run workflow".
-#   07:37 morning refresh (after the US market close)
-#   10:07 morning backup  - only runs if the morning refresh is missing or needed a retry
-#   19:07 evening refresh
-#   21:37 evening backup  - same rule
-# The cron lines are in UTC, which is IST minus 5 h 30 min.
+# Runs by itself every day, or when you press "Run workflow".
+#   Overnight: after the US close is in (04:00 IST), aiming to finish before India opens at 09:15.
+#   Afternoon: after the India close is in (16:00 IST).
+# GitHub starts scheduled runs late, often by 3 to 8 hours, so there are several staggered slots
+# for each. scripts/should_run.py lets only the first one after a close do the work; the others
+# stop within seconds. Times are UTC, which is IST minus 5 h 30 min.
+# If you change a time, change SLOTS in scripts/should_run.py too (a test checks they match).
 on:
   schedule:
+    # after the US close (22:30 UTC)
+    - cron: "37 17 * * *"
+    - cron: "37 19 * * *"
+    - cron: "7 21 * * *"
+    - cron: "43 22 * * *"
+    - cron: "37 0 * * *"
     - cron: "7 2 * * *"
-    - cron: "37 4 * * *"
+    # after the India close (10:30 UTC)
+    - cron: "37 6 * * *"
+    - cron: "43 10 * * *"
     - cron: "37 13 * * *"
     - cron: "7 16 * * *"
   workflow_dispatch:
