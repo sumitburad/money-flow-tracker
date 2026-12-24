@@ -951,7 +951,7 @@ function renderTrends(feed){
   const block=feed.macro_trends,host=$("trends-body");host.textContent="";
   $("trends").hidden=!block;if(!block)return;
   const e=block.explanation,story=add(host,"div",undefined,"tstory");
-  if(e.method==="ai_validated")add(story,"span","✓ Explained by AI · "+e.provider+" · "+e.model+" · rule-checked","badge ai");
+  if(e.method==="ai_validated")add(story,"span","✓ Explained by AI · "+e.provider+" · "+e.model+" · rule-checked"+(e.written_at_utc?" · written "+fmtIst(new Date(e.written_at_utc))+" IST":""),"badge ai");
   else add(story,"span","• Explained by fixed rules · no AI answer was used this time","badge rules");
   add(story,"h3",e.headline);add(story,"p",e.story);
   const grid=add(host,"div",undefined,"tgrid");
@@ -1527,6 +1527,7 @@ function renderHealth(h,feed){
   const mt=h.macro_trends;
   if(mt){
     if((mt.problems||[]).length)note("Big trends: something is missing this time ("+mt.problems.join("; ")+").",true);
+    else if(mt.kept_earlier_ai_text)note("Big trends: no AI answered this time, so the page keeps its last AI explanation, which still fits the figures.");
     else if(mt.method==="ai_validated")note("Big trends: explained by AI and it passed the safety checks.");
     else note("Big trends: explained by fixed rules"+((mt.reasons||[]).length?", because the AI answer could not be used ("+mt.reasons.join("; ")+")":"")+".",true);
   }

@@ -191,6 +191,7 @@ def test_figures_advice_and_predictions_are_refused(folder, field, text, why):
     "Its policymakers expect a higher rate next year, then a lower rate in the years after that.",
     "Forecasters expect a weaker rupee by the end of September next year.",
     "Risky assets often do better when money is cheap.",
+    "Crypto has often done well in times of cheap money.",
     "Shares have often been held back by higher US rates, which make deposits more attractive.",
     "The Fed cut rates late last year, then raised rates twice this autumn and winter.",
     "Foreign investors were net sellers in autumn, then foreign money returned in force.",
@@ -198,6 +199,25 @@ def test_figures_advice_and_predictions_are_refused(folder, field, text, why):
 def test_true_sentences_are_not_mistaken_for_contradictions(folder, text):
     block, health = build(folder, http=Http({**GOOD, "story": text}), env=KEY)
     assert health["method"] == "ai_validated", health["reasons"]
+
+
+def test_the_last_ai_text_is_kept_only_while_it_still_fits(folder):
+    old, _ = build(folder, http=Http(GOOD), env=KEY)
+    assert old["explanation"]["written_at_utc"] == NOW.isoformat()
+    later = datetime(2026, 12, 27, tzinfo=timezone.utc)
+
+    def again(previous, when=later):
+        return mt.build_macro_trends(when, folder=folder, env={}, previous=previous)
+    block, health = again(old)
+    validate_macro_trends(block)
+    assert block["explanation"] == old["explanation"] and health["kept_earlier_ai_text"]
+    turned, renewed, unclean = (copy.deepcopy(old) for _ in range(3))
+    turned["trends"][1]["direction"] = "weaker"
+    renewed["trends"][1]["forecast"]["published"] = "2026-10-01"
+    unclean["explanation"]["story"] = "The Fed kept rates steady."
+    for previous in (turned, renewed, unclean, None, {}, {"explanation": 3}, build(folder)[0]):
+        assert again(previous)[0]["explanation"]["method"] == "rules_only"
+    assert again(old, datetime(2027, 1, 5, tzinfo=timezone.utc))[0]["explanation"]["method"] == "rules_only"
 
 
 def test_the_next_ai_is_told_why_the_last_answer_was_refused(folder):

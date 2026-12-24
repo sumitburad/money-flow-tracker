@@ -29,7 +29,9 @@ from backend.exec_summary import _check_text, _words, ask_ai
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG_PATH = ROOT / "config" / "macro_trends.yaml"
 HISTORY = ROOT / "data" / "history" / "v1" / "fred"
+LATEST = ROOT / "docs" / "feed" / "v1" / "latest.json"
 POINTS = 5
+KEEP_AI_DAYS = 7            # an AI text that still fits is kept this long when no AI answers
 TREND_IDS = ("fed_rate", "rupee", "foreign_flows")
 EFFECTS = ("helps", "weighs", "none")
 DIRECTIONS = {"fed_rate": ("rising", "falling", "steady"),
@@ -48,7 +50,7 @@ FIELDS = {"headline", "story", "trends", "assets", "watch"}
 HEDGE = re.compile(r"\b(tend(?:s|ed)?|often|usually|typically|historically|generally|can|may|"
                    r"in the past|has (?:sometimes|mostly)|have (?:sometimes|mostly))\b", re.I)
 # Advice words are already refused by the shared check; these are the softer ways of saying it.
-PUSH = re.compile(r"\b(opportunit\w*|(?<!more )(?<!less )attractive|(?<!money is )(?<!borrowing is )cheap(?! (?:money|loans|borrowing)\b)|undervalued|overvalued|bargain|time to|consider|"
+PUSH = re.compile(r"\b(opportunit\w*|(?<!more )(?<!less )attractive|(?:looks?|seems?|still|now|relatively) cheap|cheap (?:shares|stocks|prices?|valuations?|gold)|undervalued|overvalued|bargain|time to|consider|"
                   r"avoid|hold on|book profits?|accumulate|exit|enter|stay invested|safe bet|you)\b", re.I)
 
 
@@ -504,7 +506,32 @@ def rules_text(trends, assets):
             "watch": watch}
 
 
-def build_macro_trends(now, *, cfg=None, folder=None, http=requests, env=None, sleep=time.sleep, first=None):
+def last_ai_text(previous, trends, facts, now):
+    """The AI text already on the page, when it still fits: same directions, same forecasts, written
+    in the last week, and it passes today's checks. Free AIs are often busy for one refresh."""
+    try:
+        old = previous["explanation"]
+        age = now - datetime.fromisoformat(old["written_at_utc"])
+        key = lambda rows: [(t["id"], t["direction"], t["forecast"].get("published"),  # noqa: E731
+                             len(t["forecast"].get("points", []))) for t in rows]
+        if old["method"] != "ai_validated" or not timedelta(0) <= age <= timedelta(days=KEEP_AI_DAYS) or (
+                key(previous["trends"]) != key(trends)):
+            return None
+        return {**check_answer({k: old[k] for k in FIELDS}, facts), "method": "ai_validated",
+                "provider": old["provider"], "model": old["model"], "written_at_utc": old["written_at_utc"]}
+    except (KeyError, TypeError, ValueError, AttributeError):
+        return None
+
+
+def published_block(path=LATEST):
+    try:
+        return json.loads(Path(path).read_text(encoding="utf-8")).get("macro_trends")
+    except (OSError, ValueError, AttributeError):
+        return None
+
+
+def build_macro_trends(now, *, cfg=None, folder=None, http=requests, env=None, sleep=time.sleep, first=None,
+                       previous=None):
     """(block for the feed or None, health). Never raises: this section is extra."""
     health = {"status": "not_available", "method": "rules_only", "providers_tried": [], "rejected_answers": 0,
               "reasons": [], "ai_configured": False, "empty_reply_retries": 0, "models_seen": [], "problems": []}
@@ -516,7 +543,7 @@ def build_macro_trends(now, *, cfg=None, folder=None, http=requests, env=None, s
             return None, health
         assets = build_assets(cfg, trends)
         facts = digest(trends, assets, today)
-        text, method, provider, model = rules_text(trends, assets), "rules_only", None, None
+        text = {**rules_text(trends, assets), "method": "rules_only", "provider": None, "model": None}
         try:
             found = ask_ai(prompt(facts), lambda answer: check_answer(answer, facts), seconds=AI_SECONDS, coach=True,
                            env=os.environ if env is None else env, http=http, sleep=sleep, health=health, first=first)
@@ -524,13 +551,17 @@ def build_macro_trends(now, *, cfg=None, folder=None, http=requests, env=None, s
             found = None
             health["reasons"].append("AI step failed: " + type(exc).__name__)
         if found:
-            text, provider, model, _asked = found
-            method = "ai_validated"
-        health.update(status="ok" if len(trends) == len(TREND_IDS) else "partial", method=method)
+            clean, provider, model, _asked = found
+            text = {**clean, "method": "ai_validated", "provider": provider, "model": model}
+        else:
+            kept = last_ai_text(previous, trends, facts, now)
+            text, health["kept_earlier_ai_text"] = kept or text, bool(kept)
+        text.setdefault("written_at_utc", now.isoformat())
+        health.update(status="ok" if len(trends) == len(TREND_IDS) else "partial", method=text["method"])
         health["reasons"], health["models_seen"] = health["reasons"][:6], health["models_seen"][:4]
         return {"schema": "macro-trends-1", "as_of": today.isoformat(), "generated_at_utc": now.isoformat(),
                 "trends": trends, "assets": assets,
-                "explanation": {**text, "method": method, "provider": provider, "model": model},
+                "explanation": text,
                 "notice": NOTICE, "human_review_required": True}, health
     except Exception as exc:
         health["problems"].append(type(exc).__name__)
