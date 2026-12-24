@@ -1,17 +1,195 @@
 {
-  "as_of_ist": "2026-12-23T10:20:00.897963+05:30",
+  "as_of_ist": "2026-12-23T21:21:11.704141+05:30",
   "run_slot": "manual",
-  "completed_at_utc": "2026-12-23T04:55:44.523887+00:00",
+  "completed_at_utc": "2026-12-23T15:55:29.287795+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
+  "rebuilt_days": {
+    "sp500": [
+      "2026-12-22"
+    ],
+    "nasdaq100": [
+      "2026-12-22"
+    ],
+    "nifty50": [
+      "2026-12-22"
+    ],
+    "niftybank": [
+      "2026-12-22"
+    ],
+    "niftyit": [
+      "2026-12-22"
+    ],
+    "nifty500": [
+      "2026-12-22"
+    ],
+    "niftymid": [
+      "2026-12-18",
+      "2026-12-21"
+    ],
+    "niftysmall": [
+      "2026-12-18",
+      "2026-12-21"
+    ],
+    "china": [
+      "2026-12-22"
+    ],
+    "hongkong": [
+      "2026-12-22"
+    ],
+    "europe": [
+      "2026-12-22"
+    ],
+    "japan": [
+      "2026-12-22",
+      "2026-12-23"
+    ],
+    "uk": [
+      "2026-12-22"
+    ],
+    "em": [
+      "2026-12-22"
+    ],
+    "russell2000": [
+      "2026-12-22"
+    ],
+    "us_growth": [
+      "2026-12-22"
+    ],
+    "us_value": [
+      "2026-12-22"
+    ],
+    "semis": [
+      "2026-12-22"
+    ],
+    "us_technology": [
+      "2026-12-22"
+    ],
+    "us_financials": [
+      "2026-12-22"
+    ],
+    "us_banks": [
+      "2026-12-22"
+    ],
+    "us_healthcare": [
+      "2026-12-22"
+    ],
+    "us_energy": [
+      "2026-12-22"
+    ],
+    "us_industrials": [
+      "2026-12-22"
+    ],
+    "us_staples": [
+      "2026-12-22"
+    ],
+    "us_consumer": [
+      "2026-12-22"
+    ],
+    "us_utilities": [
+      "2026-12-22"
+    ],
+    "us_realestate": [
+      "2026-12-22"
+    ],
+    "us_materials": [
+      "2026-12-22"
+    ],
+    "us_communications": [
+      "2026-12-22"
+    ],
+    "us_treasury": [
+      "2026-12-22"
+    ],
+    "us_credit": [
+      "2026-12-22"
+    ],
+    "us_highyield": [
+      "2026-12-22"
+    ],
+    "vix": [
+      "2026-12-22"
+    ],
+    "indiavix": [
+      "2026-12-22"
+    ],
+    "taiwan": [
+      "2026-12-22"
+    ],
+    "korea": [
+      "2026-12-22"
+    ],
+    "brazil": [
+      "2026-12-22"
+    ],
+    "india_etf": [
+      "2026-12-22"
+    ],
+    "ai_theme": [
+      "2026-12-22"
+    ],
+    "global_reit": [
+      "2026-12-22"
+    ],
+    "us_short_treasury": [
+      "2026-12-22"
+    ],
+    "us_tips": [
+      "2026-12-22"
+    ],
+    "em_bonds": [
+      "2026-12-22"
+    ],
+    "dollar_etf": [
+      "2026-12-22"
+    ],
+    "euro_etf": [
+      "2026-12-22"
+    ],
+    "yen_etf": [
+      "2026-12-22"
+    ],
+    "pound_etf": [
+      "2026-12-22"
+    ],
+    "gold_etf": [
+      "2026-12-22"
+    ],
+    "silver_etf": [
+      "2026-12-22"
+    ],
+    "niftybees": [
+      "2026-12-18",
+      "2026-12-21"
+    ],
+    "bankbees": [
+      "2026-12-18",
+      "2026-12-21"
+    ],
+    "itbees": [
+      "2026-12-18",
+      "2026-12-21"
+    ],
+    "psubnkbees": [
+      "2026-12-18",
+      "2026-12-21"
+    ],
+    "infrabees": [
+      "2026-12-18",
+      "2026-12-21"
+    ],
+    "goldbees": [
+      "2026-12-18",
+      "2026-12-21"
+    ]
+  },
   "status": "degraded",
   "items_configured": 73,
   "price_proxies_current": 73,
-  "macro_series_available": 10,
-  "macro_series_current": 10,
+  "macro_series_available": 11,
+  "macro_series_current": 11,
   "macro_series_stale": [],
   "macro_series_unavailable": [
-    "ECB_ILM_TOTAL_ASSETS",
     "PBOC_TOTAL_ASSETS",
     "RBI_SYSTEM_LIQUIDITY"
   ],
@@ -25,9 +203,9 @@
     },
     "EU": {
       "series_id": "ECB_ILM_TOTAL_ASSETS",
-      "status": "not_available",
-      "observation_date": null,
-      "source": "https://data.ecb.europa.eu/data/datasets/ILM/ILM.W.U2.C.T000000.Z5.Z01",
+      "status": "current",
+      "observation_date": "2026-12-18",
+      "source": "https://data-api.ecb.europa.eu/service/data/ILM/W.U2.C.T000000.Z5.Z01",
       "note": "Not a complete cross-border money flow measurement"
     },
     "JP": {
@@ -61,22 +239,22 @@
   "institutional_flow_status": "not_configured",
   "ai_classification": {
     "model_configured": true,
-    "model_calls": 10,
-    "model_classified": 15,
-    "rule_fallback": 15,
-    "rejected_model_responses": 7,
+    "model_calls": 9,
+    "model_classified": 5,
+    "rule_fallback": 25,
+    "rejected_model_responses": 8,
     "providers_used": [
-      "openrouter"
+      "gemini"
     ],
     "empty_reply_retries": 0,
     "models_seen": [
-      "nvidia/nemotron-3-ultra-550b-a55b:free"
+      "gemini-3.5-flash"
     ],
     "failure_reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x3)",
-      "gemini: HTTP 429 (busy, or the daily free limit is used up): You exceeded your current quota, please check your plan and billing details. For mor... (x2)",
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x4)",
+      "gemini: no answer within 75 seconds",
       "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use...",
-      "gemini: no answer within 75 seconds"
+      "openrouter: the provider reported: Provider timed out after 10951ms"
     ],
     "free_pool": [
       "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -154,8 +332,8 @@
     ],
     "model_results": [
       {
-        "model": "nvidia/nemotron-3-ultra-550b-a55b",
-        "accepted": 15,
+        "model": "gemini-3.5-flash",
+        "accepted": 5,
         "rejected": 0,
         "empty": 0
       }
@@ -167,19 +345,28 @@
     "items_with_signal": 52,
     "items_in_rotation": 61,
     "items_without_volume": [
+      "sp500",
+      "nifty50",
+      "niftybank",
+      "niftyit",
+      "nifty500",
+      "hongkong",
+      "japan",
+      "uk",
       "dollar",
       "usdinr",
       "eurusd",
       "usdjpy",
       "usdcny",
       "gbpusd",
-      "platinum"
+      "platinum",
+      "pound_etf"
     ]
   },
   "regime": {
     "status": "ok",
     "label": "mixed",
-    "short_term_label": "risk_on",
+    "short_term_label": "mixed",
     "checks_with_data": {
       "week": 8,
       "month": 8
@@ -188,10 +375,6 @@
   },
   "missing": [],
   "errors": [
-    {
-      "source": "ecb_assets",
-      "error": "HTTPError;HTTPError"
-    },
     {
       "source": "institutional_flows",
       "error": "Authorized NSE broker feed or final NSDL access unavailable"
@@ -224,24 +407,21 @@
     ]
   },
   "market_news": {
-    "status": "partial",
+    "status": "ok",
     "queries_asked": 14,
-    "queries_answered": 12,
+    "queries_answered": 14,
     "queries_skipped": 0,
-    "articles_seen": 340,
-    "from_listed_publishers": 340,
-    "kept": 30,
+    "articles_seen": 400,
+    "from_listed_publishers": 400,
+    "kept": 36,
     "company_stories": 14,
-    "seconds": 9.8,
-    "slowest_answer_seconds": 0.2,
-    "errors": [
-      "The Economic Times (et_markets): the feed answered HTTP 403 (it said: Access Denied Access Denied You don't have permission to access on this server. Reference )",
-      "The Economic Times (et_stocks): the feed answered HTTP 403 (it said: Access Denied Access Denied You don't have permission to access on this server. Reference )"
-    ],
+    "seconds": 10.3,
+    "slowest_answer_seconds": 0.4,
+    "errors": [],
     "advisories": [],
     "feeds": {
       "asked": 14,
-      "answered": 12,
+      "answered": 14,
       "results": [
         {
           "id": "cnbc_finance",
@@ -262,14 +442,14 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 25
+          "usable": 29
         },
         {
           "id": "cnbc_economy",
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 1
+          "usable": 3
         },
         {
           "id": "cnbc_energy",
@@ -290,14 +470,14 @@
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 40,
-          "usable": 29
+          "usable": 30
         },
         {
           "id": "wsj_economy",
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 36,
-          "usable": 7
+          "usable": 11
         },
         {
           "id": "marketwatch_top",
@@ -309,25 +489,23 @@
         {
           "id": "et_markets",
           "publisher": "The Economic Times",
-          "status": "failed",
-          "items": 0,
-          "usable": 0,
-          "error": "the feed answered HTTP 403 (it said: Access Denied Access Denied You don't have permission to access on this server. Reference )"
+          "status": "ok",
+          "items": 50,
+          "usable": 30
         },
         {
           "id": "et_stocks",
           "publisher": "The Economic Times",
-          "status": "failed",
-          "items": 0,
-          "usable": 0,
-          "error": "the feed answered HTTP 403 (it said: Access Denied Access Denied You don't have permission to access on this server. Reference )"
+          "status": "ok",
+          "items": 50,
+          "usable": 30
         },
         {
           "id": "businessline",
           "publisher": "BusinessLine",
           "status": "ok",
           "items": 60,
-          "usable": 30
+          "usable": 29
         },
         {
           "id": "mint_markets",
@@ -346,28 +524,28 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 139,
-      "same_headline_again": 8
+      "older_than_limit": 128,
+      "same_headline_again": 21,
+      "unusable_headline": 1
     },
     "top_other_sites": []
   },
   "executive_summary": {
-    "method": "ai_validated",
+    "method": "rules_only",
     "providers_tried": [
       "gemini",
       "openrouter"
     ],
-    "rejected_answers": 3,
+    "rejected_answers": 4,
     "reasons": [
       "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "gemini: HTTP 429 (busy, or the daily free limit is used up): You exceeded your current quota, please check your plan and billing details. For mor...",
-      "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use..."
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "gemini: HTTP 404 (no model was available): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use...",
+      "openrouter: the provider reported: Provider timed out after 13520ms"
     ],
     "ai_configured": true,
     "empty_reply_retries": 0,
-    "models_seen": [
-      "nvidia/nemotron-3-ultra-550b-a55b:free"
-    ],
+    "models_seen": [],
     "free_pool": [
       "nvidia/nemotron-3-ultra-550b-a55b:free",
       "particle-ai/particle-1:free",
@@ -444,8 +622,8 @@
     ],
     "model_results": [
       {
-        "model": "nvidia/nemotron-3-ultra-550b-a55b",
-        "accepted": 16,
+        "model": "gemini-3.5-flash",
+        "accepted": 5,
         "rejected": 0,
         "empty": 0
       }

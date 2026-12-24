@@ -1,20 +1,20 @@
-# Global Money-Flow Brief | 2026-12-23T10:20:00.897963+05:30
+# Global Money-Flow Brief | 2026-12-23T21:21:11.704141+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
-## Executive summary (AI-written, rule-checked)
-Money flows mixed across horizons; real estate gains daily, crypto retreats; weekly inflows favor size, style, and crypto; monthly size and real estate attract, metals and crypto see outflows; risk tone improving to risk-on weekly.
+## Executive summary (rule-based, no AI used)
+Money flow across the tracked markets is mixed in all three windows (month, week and latest day).
 
-Day shows mixed flows with real estate drawing money and crypto seeing outflows. Week favors size and style plus crypto, while Japan, Taiwan, Korea, euro area and emerging market equities gain; India equities lose. Sectors see AI theme, US technology, financials, pharma and energy inflows; consumer staples outflows. Month favors size and style and global ex-US real estate; Taiwan and euro area equities gain. Metals and crypto see monthly outflows. Bonds show high-yield inflows but TIPS and investment-grade outflows. Risk tone mixed monthly, risk-on weekly, improving.
+Over the week, money appears to be moving into Real estate (REITs). Over the month, money appears to be moving into Real estate (REITs) and out of Crypto. Among sectors and themes this week, inflow is visible in Semiconductors, AI and big-data theme, US banks, US healthcare, Nifty Pharma ETF (PHARMABEES) and US communications and outflow in none. Flow is improving in Crypto and weakening in none. The risk-tone checklist reads mixed over both the month and the week.
 
 ## Risk tone
-Risk tone, from a checklist of market groups: mixed over the last month and risk-on over the last week (the short-term picture is improving).
+Risk tone, from a checklist of market groups: mixed over the last month and mixed over the last week.
 
 ## Where money is flowing
 **Data — supportive evidence:**
+- Nifty Smallcap 250 ETF proxy: Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/SMALLADD.NS/history/)
 - US real estate: Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/XLRE/history/)
 - US communications: Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/XLC/history/)
-- Nifty IT ETF (ITBEES): Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/ITBEES.NS/history/)
 **Data — opposing evidence:**
 - No qualifying directional signal; data may be incomplete.
 
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: mixed over the last month and risk
 - US jobs report: 2027-01-08 (in 16 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/news_release/empSit.htm.
 - US consumer price inflation (CPI): 2027-01-13 (in 21 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/news_release/cpi.htm.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-23T10:20:00.897963+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-23T21:21:11.704141+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._

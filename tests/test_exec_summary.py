@@ -242,6 +242,36 @@ def test_every_failure_ends_in_the_rule_summary_without_raising():
     assert summary["method"] == "rules_only"
 
 
+def test_a_free_model_that_is_down_is_followed_by_one_other_free_model():
+    for first in (Reply(status=404), Reply(status=503), requests.ReadTimeout("slow"),
+                  provider_problem("Provider timed out after 13520ms")):
+        http = FakeHttp(first, ai(GOOD))
+        summary, health = build_executive_summary(make_feed(), http=http, env=OPENROUTER_ONLY, now=NOW)
+        assert summary["method"] == "ai_validated" and len(http.calls) == 2
+        assert health["rejected_answers"] == 0
+    http = FakeHttp(Reply(status=503), Reply(status=503))
+    summary, _ = build_executive_summary(make_feed(), http=http, env=OPENROUTER_ONLY, now=NOW)
+    assert summary["method"] == "rules_only" and len(http.calls) == 2       # and never a third
+
+
+def provider_problem(message):
+    reply = Reply()
+    reply._body = {"error": {"message": message}}
+    return reply
+
+
+def test_when_everyone_fails_and_gemini_was_only_busy_it_is_asked_once_more_after_a_wait():
+    names, waits = gemini.models(""), []
+    http = FakeHttp(*[Reply(status=503)] * len(names), said(json.dumps(GOOD), model=names[0]))
+    summary, health = build_executive_summary(make_feed(), http=http, env=GEMINI_ONLY, now=NOW,
+                                              sleep=waits.append)
+    assert summary["provider"] == "gemini" and waits == [20]
+    assert [c["payload"]["model"] for c in http.calls] == [*names, names[0]]
+    http = FakeHttp(*[Reply(status=503)] * (len(names) + 1))
+    summary, _ = build_executive_summary(make_feed(), http=http, env=GEMINI_ONLY, now=NOW, sleep=waits.append)
+    assert summary["method"] == "rules_only" and not http.replies
+
+
 def test_a_busy_provider_gets_one_polite_retry_then_succeeds():
     waits = []
     http = FakeHttp(Reply(status=429), ai(GOOD))
@@ -365,14 +395,14 @@ def test_http_failures_are_explained_with_the_status_and_the_providers_own_words
     summary, health = build_executive_summary(make_feed(), http=http, env=OPENROUTER_ONLY, now=NOW)
     assert summary["method"] == "rules_only"
     assert health["reasons"][0] == "openrouter: HTTP 402 (no credit left): Insufficient credits"
-    http = FakeHttp(requests.ReadTimeout("slow"))
+    http = FakeHttp(requests.ReadTimeout("slow"), requests.ReadTimeout("slow"))
     _, health = build_executive_summary(make_feed(), http=http, env=OPENROUTER_ONLY, now=NOW)
     assert health["reasons"][0] == "openrouter: no answer within 75 seconds"
 
 
 def test_a_key_that_a_provider_echoes_back_never_reaches_the_published_reasons(monkeypatch):
     monkeypatch.setenv("OPENROUTER_API_KEY", ENV["OPENROUTER_API_KEY"])
-    http = FakeHttp(failing(400, "bad request for " + ENV["OPENROUTER_API_KEY"]))
+    http = FakeHttp(*[failing(400, "bad request for " + ENV["OPENROUTER_API_KEY"])] * 2)
     summary, health = build_executive_summary(make_feed(), http=http, env=OPENROUTER_ONLY, now=NOW)
     assert ENV["OPENROUTER_API_KEY"] not in json.dumps([summary, health])
     assert "***" in health["reasons"][0]

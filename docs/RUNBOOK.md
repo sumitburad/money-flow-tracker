@@ -96,3 +96,4 @@ Only the research feed and history files are intended for cross-project consumpt
 - Verify all narrative claims are traceable to source data or headlines.
 - Review 4–6 weeks of shadow runs and test hindsight/look-ahead barriers.
 - Human-review all LinkedIn/X text before posting. Nothing auto-posts.
+- **UUP's yearly payout (each December).** Yahoo can record it days late, and until then the drop looks like money leaving the dollar. If the US dollar row turns to outflow around 20 December, add the ex-date and amount to `config/payouts.yaml`. The entry is ignored once Yahoo has the payout.
