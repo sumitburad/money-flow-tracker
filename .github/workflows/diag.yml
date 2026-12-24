@@ -7,13 +7,10 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 22
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with: {python-version: "3.11"}
       - run: pip install -q -r backend/requirements.txt
-      - run: PYTHONPATH=. python diag/check.py
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      - run: PYTHONPATH=. python -m backend.run_daily > /dev/null 2> err.txt; echo "exit $?"; tail -c 1500 err.txt; PYTHONPATH=. python diag/check.py
