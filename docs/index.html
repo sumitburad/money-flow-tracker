@@ -166,6 +166,33 @@ footer{color:#718394;font-size:12px;margin-top:30px;border-top:1px solid #dbe6ec
 .strip td.cell span{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:5px;font-size:11px;font-weight:700;border:1px solid transparent}
 .strip thead th{font-size:10.5px;color:var(--ink-muted);font-weight:500;text-align:center}
 .strip td.cell span.latest{outline:2px solid #145c90;outline-offset:1px}
+/* --- big trends: real figures solid, forecasts dashed and hollow, never the same mark --- */
+.tstory{background:#112e42;color:#fff;border-radius:12px;padding:18px 20px;margin-bottom:12px}
+.tstory h3{margin:8px 0;font-size:19px;line-height:1.4;letter-spacing:-.01em}
+.tstory p{margin:6px 0 0;line-height:1.65;font-size:14.5px;color:#e3edf4;max-width:92ch}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px;align-items:stretch}
+.tcard{background:var(--surface-1);border:1px solid #dae4e9;border-radius:11px;padding:16px;min-width:0;display:flex;flex-direction:column}
+.tcard h3{font-size:15px;margin:0;line-height:1.35}
+.tcard .why{font-size:12.5px;color:var(--ink-2);line-height:1.5;margin:4px 0 0}
+.tcard .now{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin-top:10px}
+.tcard .now b{font-size:26px;font-weight:650;letter-spacing:-.02em;line-height:1.15}
+.tcard .now span{font-size:12.5px;color:var(--ink-2)}
+.tcard .means{font-size:13.5px;line-height:1.6;color:#25384a;margin:10px 0 0}
+.tcard .srcs{margin-top:auto;padding-top:8px}
+.tcard details table{font-size:12px;margin-top:6px}.tcard details td,.tcard details th{padding:5px 6px}
+.tkey{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:11.5px;color:var(--ink-2);margin-top:6px}
+.tkey span{display:inline-flex;align-items:center;gap:6px}
+.tkey svg{width:22px;height:10px;flex:none}
+.chart .val{font-size:11px;font-weight:650;fill:var(--ink);paint-order:stroke;stroke:var(--surface-1);stroke-width:3px;stroke-linejoin:round}
+.chart .fline{fill:none;stroke:var(--series-2);stroke-width:2;stroke-dasharray:5 4;stroke-linecap:round}
+.chart .fband{fill:var(--series-2);fill-opacity:.12;stroke:none}
+.chart .fdot{fill:var(--surface-1);stroke:var(--series-2);stroke-width:2}
+.chart .bar{fill:var(--series-1)}.chart .bar.part{fill-opacity:.55}
+.chart .base{stroke:var(--ink-muted);stroke-width:1}
+.tassets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px}
+.tassets .card h4{font-size:15px;margin:0 0 8px}
+.tassets .card p{font-size:13.5px;line-height:1.6;color:#25384a;margin:10px 0 0}
+.tpull{display:grid;grid-template-columns:1fr auto;gap:5px 10px;align-items:center;font-size:12.5px;color:var(--ink-2)}
 /* --- plain-language "start here" block (every colour also has a symbol and a word) --- */
 .disclaimer{background:#fff8e6;border:1px solid #f0d9a0;border-radius:10px;padding:10px 14px;font-size:13px;color:#5a4410;margin-bottom:14px;line-height:1.55}
 .disclaimer strong{color:#3d2e08}
@@ -231,6 +258,7 @@ abbr[title]{text-decoration:underline dotted #8aa0b2;text-underline-offset:3px;c
   <nav aria-label="Dashboard sections">
     <div class="navgroup"><span class="label">Start here</span>
       <a href="#today">Summary</a>
+      <a href="#trends">Big trends</a>
       <a href="#changes">What changed</a>
       <a href="#watch-h">Smart money watchlist</a>
       <a href="#fii-h">Early signs for foreign money</a>
@@ -261,6 +289,10 @@ abbr[title]{text-decoration:underline dotted #8aa0b2;text-underline-offset:3px;c
       <div class="card"><h3>What to know today</h3><ul id="know" class="know"><li>Loading…</li></ul></div>
       <div class="card"><h3>Dates to watch in the next 7 days</h3><ul id="weeklist" class="weeklist"><li>Loading…</li></ul></div>
     </div>
+  </section>
+  <section id="trends" hidden><h2>The big trends behind your money</h2>
+    <p class="note">Three forces that often move everything else: the price of money in the US, the rupee, and what foreign investors do in India. Solid blue is what has happened. Dashed orange is someone's published forecast, which can be wrong.</p>
+    <div id="trends-body"></div>
   </section>
   <section id="changes" hidden><h2>What changed since the last trading day</h2>
     <p class="note">Which assets turned, and which keep repeating, day after day, in the same names and order as the asset list below. Built from this page's own daily records. It describes what already happened; it is not a signal to buy or sell.</p>
@@ -784,6 +816,175 @@ function renderRegime(feed){
 const EVENT_CATEGORY={inflation:"Inflation",growth:"Growth and jobs",central_bank:"Central bank"};
 const SOURCE_NAME={fred_release_calendar:"FRED release calendar",built_in_fomc_list:"Built-in Fed meeting list",
   agency_release_list:"US statistics agencies' own calendars"};
+/* ---- The big trends: three small charts, each on its own scale. Solid = real, dashed = forecast. ---- */
+const TREND_STATE={rising:"↑ Last move was up",falling:"↓ Last move was down",stronger:"The rupee is stronger",weaker:"The rupee is weaker",
+  inflow:"↑ Net buying",outflow:"↓ Net selling",steady:"→ Steady"};
+const TREND_SHORT={fed_rate:{rising:"US rates rising",falling:"US rates falling",steady:"US rates steady"},
+  rupee:{stronger:"Rupee stronger",weaker:"Rupee weaker",steady:"Rupee steady"},
+  foreign_flows:{inflow:"Foreign net buying",outflow:"Foreign net selling",steady:"Foreign flows flat"}};
+const PULL={helps:["tail","▲ has tended to help"],weighs:["head","▼ has tended to weigh"],none:["flat","– little clear link"]};
+const crore=v=>(v<0?"−":"")+"₹"+Math.abs(Math.round(v)).toLocaleString("en-IN")+" crore";
+const croreShort=v=>(v<0?"−":v>0?"+":"")+"₹"+(Math.abs(v)>=1e5?(Math.abs(v)/1e5).toFixed(2)+" lakh cr":Math.round(Math.abs(v)/1e3)+"k cr");
+function trendValue(t,p,isForecast){
+  if(t.id==="foreign_flows")return crore(p.value);
+  if(t.id==="fed_rate")return isForecast?p.value.toFixed(1)+"%":p.low.toFixed(2)+"% to "+p.high.toFixed(2)+"%";
+  return "₹"+p.value.toFixed(isForecast?1:2);
+}
+function trendRange(t,p){const f=v=>t.id==="fed_rate"?v.toFixed(1)+"%":"₹"+v.toFixed(1);return f(p.low)+" to "+f(p.high)}
+function trendMarks(t){
+  const day=d=>Date.parse(d+"T00:00:00Z");
+  return {real:t.points.map(p=>({...p,t:day(p.date)})),
+    ahead:(t.forecast.available?t.forecast.points:[]).map(p=>({...p,t:day(p.date),ahead:true}))};
+}
+/* Every mark can be read by pointer, touch or the arrow keys. */
+function trendReader(host,s,W,HT,marks,t,at){
+  const tip=add(host,"div",undefined,"tip");tip.hidden=true;
+  const ring=svg(s,"circle",{r:7,fill:"none",stroke:"var(--ink)","stroke-width":1.5,visibility:"hidden"});
+  let current=marks.findIndex(m=>m.ahead)-1;if(current<0)current=marks.length-1;
+  function show(i){
+    current=Math.max(0,Math.min(marks.length-1,i));
+    const m=marks[current],[x,y]=at(m),r=s.getBoundingClientRect();
+    ring.setAttribute("cx",x);ring.setAttribute("cy",y);ring.setAttribute("visibility","visible");
+    tip.hidden=false;tip.textContent="";
+    add(tip,"strong",trendValue(t,m,m.ahead));
+    add(tip,"span",(m.ahead?"Forecast · ":"")+m.label+(m.part_month?" (part month)":""));
+    if(m.ahead)add(tip,"span",(t.id==="fed_rate"?"most between ":"answers from ")+trendRange(t,m));
+    tip.style.left=Math.min(Math.max(x/W*r.width,80),Math.max(80,host.clientWidth-80))+"px";
+    tip.style.top=(y/HT*r.height)+"px";
+  }
+  function hide(){ring.setAttribute("visibility","hidden");tip.hidden=true}
+  s.addEventListener("pointermove",e=>{
+    const r=s.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*W;
+    let best=0;marks.forEach((m,i)=>{if(Math.abs(at(m)[0]-x)<Math.abs(at(marks[best])[0]-x))best=i});show(best);
+  });
+  s.addEventListener("pointerleave",hide);s.addEventListener("blur",hide);
+  s.addEventListener("focus",()=>show(current));
+  s.addEventListener("keydown",e=>{const k=e.key==="ArrowLeft"?-1:e.key==="ArrowRight"?1:0;if(k){e.preventDefault();show(current+k)}});
+}
+function trendSvg(host,W,HT,t){
+  const last=t.points[t.points.length-1],f=t.forecast.available?t.forecast.points:[];
+  return svg(host,"svg",{viewBox:"0 0 "+W+" "+HT,role:"img",tabindex:"0","aria-label":t.title+". Latest, "+last.label+": "+
+    trendValue(t,last)+"."+(f.length?" Forecast for "+f[f.length-1].label+": "+trendValue(t,f[f.length-1],true)+".":" No forecast is shown.")+
+    " Use the left and right arrow keys to read values."});
+}
+function drawTrendLine(host,t){
+  const W=360,HT=210,L=40,R=20,T=20,B=26,{real,ahead}=trendMarks(t),marks=[...real,...ahead];
+  const fed=t.id==="fed_rate",asOf=Date.parse(t.as_of+"T00:00:00Z"),x0=marks[0].t,x1=marks[marks.length-1].t;
+  const all=marks.flatMap(m=>m.ahead?[m.low,m.high]:[m.value]),lo=Math.min(...all),hi=Math.max(...all);
+  const{ticks,step}=niceTicks(lo,hi,4),yMin=Math.min(lo,ticks[0]),yMax=Math.max(hi,ticks[ticks.length-1]);
+  const X=v=>L+(W-L-R)*((v-x0)/((x1-x0)||1)),Y=v=>T+(HT-T-B)*(1-(v-yMin)/((yMax-yMin)||1));
+  const s=trendSvg(host,W,HT,t),unit=fed?"percent":"inr_per_usd",at=m=>[X(m.t),Y(m.value)];
+  for(const v of ticks){
+    svg(s,"line",{x1:L,x2:W-R,y1:Y(v),y2:Y(v),class:"grid"});
+    svg(s,"text",{x:L-6,y:Y(v)+3.5,"text-anchor":"end",class:"ax"}).textContent=fmtValue(v,unit,Math.min(2,decimalsFor(step)));
+  }
+  const label=(m,x,anchor)=>svg(s,"text",{x:x,y:HT-7,"text-anchor":anchor,class:"ax"}).textContent=m;
+  label(fmtMonth(x0),L,"start");
+  const latest=real[real.length-1],end=fed?asOf:latest.t,P=(x,v)=>X(x).toFixed(1)+" "+Y(v).toFixed(1);
+  if(ahead.length){
+    label(fmtMonth(x1),W-R,"end");
+    if(X(end)-L>78&&W-R-X(end)>78)label("Now",X(end),"middle");
+    svg(s,"path",{class:"fband",d:"M"+P(end,latest.value)+ahead.map(m=>"L"+P(m.t,m.high)).join("")+
+      [...ahead].reverse().map(m=>"L"+P(m.t,m.low)).join("")+"Z"});
+    svg(s,"path",{class:"fline",d:"M"+P(end,latest.value)+ahead.map(m=>"L"+P(m.t,m.value)).join("")});
+    ahead.forEach(m=>svg(s,"circle",{cx:X(m.t),cy:Y(m.value),r:4,class:"fdot"}));
+  }else label(fmtMonth(end),W-R,"end");
+  /* The Fed's rate stays put between decisions, so it is drawn as steps, not slopes. */
+  svg(s,"path",{class:"line",d:"M"+P(real[0].t,real[0].value)+real.slice(1).map((m,i)=>
+    (fed?"L"+P(m.t,real[i].value):"")+"L"+P(m.t,m.value)).join("")+(fed?"L"+P(end,latest.value):"")});
+  real.forEach(m=>svg(s,"circle",{cx:X(m.t),cy:Y(m.value),r:4,class:"dot"}));
+  const tag=(m,dx,dy,anchor)=>svg(s,"text",{x:X(m.ahead?m.t:end)+dx,y:Y(m.value)+dy,"text-anchor":anchor,class:"val"})
+    .textContent=m.ahead||!fed?trendValue(t,m,m.ahead):m.low.toFixed(2)+"–"+m.high.toFixed(2)+"%";
+  /* A label goes on the side the line did not come from, so the two never cross. */
+  const came=real[Math.max(0,real.length-3)].value;
+  tag(latest,-4,came>latest.value?18:-10,"end");
+  if(ahead.length){const n=ahead.length,from=n>1?ahead[n-2].value:latest.value;tag(ahead[n-1],8,from>ahead[n-1].value?17:-10,"end")}
+  trendReader(host,s,W,HT,marks,t,at);
+}
+function drawTrendBars(host,t){
+  const W=360,HT=210,L=12,R=12,T=24,B=26,{real}=trendMarks(t),values=real.map(m=>m.value);
+  const lo=Math.min(0,...values),hi=Math.max(0,...values),pad=lo<0?16:0,slot=(W-L-R)/real.length,wide=24;
+  const Y=v=>T+(HT-T-B-pad)*(1-(v-lo)/((hi-lo)||1)),s=trendSvg(host,W,HT,t),mid=i=>L+slot*(i+.5);
+  real.forEach((m,i)=>{
+    const a=Y(0),b=Y(m.value),h=Math.abs(b-a),r=Math.min(4,h),x=mid(i)-wide/2,k=m.value>=0?1:-1;
+    svg(s,"path",{class:"bar"+(m.part_month?" part":""),d:"M"+x+" "+a+"V"+(b+k*r)+"Q"+x+" "+b+" "+(x+r)+" "+b+"H"+(x+wide-r)+
+      "Q"+(x+wide)+" "+b+" "+(x+wide)+" "+(b+k*r)+"V"+a+"Z"});
+    svg(s,"text",{x:mid(i),y:m.value>=0?b-6:b+13,"text-anchor":"middle",class:"val"}).textContent=croreShort(m.value);
+    svg(s,"text",{x:mid(i),y:HT-7,"text-anchor":"middle",class:"ax"}).textContent=m.label.split(" ")[0]+(m.part_month?" 1–"+Number(m.date.slice(8)):"");
+  });
+  svg(s,"line",{x1:L,x2:W-R,y1:Y(0),y2:Y(0),class:"base"});
+  trendReader(host,s,W,HT,real.map((m,i)=>({...m,i:i})),t,m=>[mid(m.i),Y(m.value)]);
+}
+function trendKey(card,t){
+  const key=add(card,"div",undefined,"tkey chart");
+  const item=(draw,text)=>{const box=add(key,"span");draw(svg(box,"svg",{viewBox:"0 0 22 10","aria-hidden":"true"}));box.append(text)};
+  if(t.id==="foreign_flows"){
+    item(s=>svg(s,"rect",{x:7,y:0,width:8,height:10,class:"bar"}),"Full month");
+    if(t.points.some(p=>p.part_month))item(s=>svg(s,"rect",{x:7,y:0,width:8,height:10,class:"bar part"}),"Month so far");
+    return;
+  }
+  item(s=>svg(s,"line",{x1:1,x2:21,y1:5,y2:5,class:"line"}),"Actual");
+  if(!t.forecast.available)return;
+  item(s=>svg(s,"line",{x1:1,x2:21,y1:5,y2:5,class:"fline"}),"Forecast");
+  item(s=>svg(s,"rect",{x:0,y:0,width:22,height:10,class:"fband"}),t.id==="fed_rate"?"Where most of them are":"Lowest to highest answer");
+}
+function trendSources(card,t){
+  const box=add(card,"div",undefined,"srcs"),f=t.forecast,a=t.actual;
+  let p=add(box,"p",undefined,"srcnote");p.append("Actual: ");href(p,a.url,a.source);
+  p.append(", to "+fmtDay(t.as_of)+"."+(a.detail?" "+a.detail:""));
+  if(t.stale||a.newer_due)add(box,"p","⚠ A newer figure should be out by now. It has not reached this page yet.","srcnote warn");
+  p=add(box,"p",undefined,"srcnote");
+  if(f.available){
+    p.append("Forecast: by "+f.who+", published "+fmtDay(f.published)+". "+f.detail+" ");href(p,f.url,f.source);
+    if(f.newer_due)add(box,"p","⚠ A newer forecast should be out by now, so read this one with care.","srcnote warn");
+  }else p.append("Forecast: "+f.reason);
+  const d=add(box,"details");add(d,"summary","See the numbers");
+  const tb=add(d,"table"),head=add(add(tb,"thead"),"tr");["When","Figure","Kind"].forEach(x=>add(head,"th",x));
+  const body=add(tb,"tbody"),{real,ahead}=trendMarks(t);
+  [...real,...ahead].forEach(m=>{
+    const tr=add(body,"tr");add(tr,"td",m.label);add(tr,"td",trendValue(t,m,m.ahead));
+    const kind=add(tr,"td",m.ahead?"Forecast, "+trendRange(t,m):m.part_month?"Month so far":"Actual");
+    if(m.url){kind.append(" · ");href(kind,m.url,m.reported_by)}
+  });
+}
+function renderTrends(feed){
+  const block=feed.macro_trends,host=$("trends-body");host.textContent="";
+  $("trends").hidden=!block;if(!block)return;
+  const e=block.explanation,story=add(host,"div",undefined,"tstory");
+  if(e.method==="ai_validated")add(story,"span","✓ Explained by AI · "+e.provider+" · "+e.model+" · rule-checked"+(e.written_at_utc?" · written "+fmtIst(new Date(e.written_at_utc))+" IST":""),"badge ai");
+  else add(story,"span","• Explained by fixed rules · no AI answer was used this time","badge rules");
+  add(story,"h3",e.headline);add(story,"p",e.story);
+  const grid=add(host,"div",undefined,"tgrid");
+  block.trends.forEach(t=>{
+    const card=add(grid,"div",undefined,"tcard"),last=t.points[t.points.length-1];
+    add(card,"h3",t.title);add(card,"p",t.why,"why");
+    const now=add(card,"div",undefined,"now");add(now,"b",t.id==="foreign_flows"?croreShort(last.value):
+      t.id==="fed_rate"?last.low.toFixed(2)+"–"+last.high.toFixed(2)+"%":trendValue(t,last));
+    add(now,"span",TREND_STATE[t.direction]+(t.id==="foreign_flows"?" in "+last.label+(last.part_month?" so far":""):""));
+    const chart=add(card,"div",undefined,"chart");
+    (t.id==="foreign_flows"?drawTrendBars:drawTrendLine)(chart,t);
+    trendKey(card,t);
+    add(card,"p",t.reading,"means");
+    if(e.trends[t.id]){const p=add(card,"p",undefined,"means");add(p,"strong","What it means: ");p.append(e.trends[t.id])}
+    if(t.if_right){const p=add(card,"p",undefined,"means");add(p,"strong","If the forecast proves right: ");p.append(t.if_right)}
+    trendSources(card,t);
+  });
+  add(host,"h3","How each kind of asset has tended to respond","th3");
+  add(host,"p","The tags are fixed rules based on how such assets have often behaved. They are not added up, because no simple sum can tell which force wins.","note");
+  const assets=add(host,"div",undefined,"tassets");
+  block.assets.forEach(a=>{
+    const card=add(assets,"div",undefined,"card");add(card,"h4",a.name);
+    const pulls=add(card,"div",undefined,"tpull");
+    block.trends.forEach(t=>{add(pulls,"span",TREND_SHORT[t.id][t.direction]);const w=PULL[a.effects[t.id]];add(pulls,"span",w[1],"wind "+w[0])});
+    add(card,"p",e.assets[a.id]);
+  });
+  if(e.watch.length){
+    add(host,"h3","What could change the picture","th3");
+    const list=add(add(host,"div",undefined,"card"),"ul",undefined,"know");
+    e.watch.forEach(w=>{const li=add(list,"li");add(li,"span","👀","ic");add(li,"span",w)});
+  }
+  add(host,"p",block.notice,"note");
+}
 function istToday(){return new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Kolkata"}).format(new Date())}
 function daysUntil(iso){
   return Math.round((Date.parse(String(iso)+"T00:00:00Z")-Date.parse(istToday()+"T00:00:00Z"))/864e5);
@@ -1323,6 +1524,13 @@ function renderHealth(h,feed){
     else note("Executive summary: rule-based, because the AI answer could not be used"+
       ((es.reasons||[]).length?" ("+es.reasons.join("; ")+")":"")+".",true);
   }
+  const mt=h.macro_trends;
+  if(mt){
+    if((mt.problems||[]).length)note("Big trends: something is missing this time ("+mt.problems.join("; ")+").",true);
+    else if(mt.kept_earlier_ai_text)note("Big trends: no AI answered this time, so the page keeps its last AI explanation, which still fits the figures.");
+    else if(mt.method==="ai_validated")note("Big trends: explained by AI and it passed the safety checks.");
+    else note("Big trends: explained by fixed rules"+((mt.reasons||[]).length?", because the AI answer could not be used ("+mt.reasons.join("; ")+")":"")+".",true);
+  }
   const plain=m=>String(m).replace(/:free$/,"");
   const pool=[es,ai].find(x=>x&&x.free_pool!==undefined);
   if(pool){
@@ -1794,6 +2002,7 @@ async function start(){
       ". Figures can lag by a trading day. Trading volume is a clue to money moving, not an exact count.";
     LAST_ITEMS=feed.items;
     renderToday(feed);
+    renderTrends(feed);
     renderRegime(feed);
     renderSummary(feed);
     renderEvents(feed);

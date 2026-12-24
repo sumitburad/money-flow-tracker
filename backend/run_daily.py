@@ -936,6 +936,15 @@ def main():
             now=current)
     except Exception as exc:     # the summary is a bonus: it must never stop the refresh
         health["executive_summary"] = {"method": "failed", "reasons": [type(exc).__name__]}
+    try:
+        from backend.macro_trends import build_macro_trends, published_block
+        # The AI that just answered is asked first, so a busy one does not cost time twice.
+        block, health["macro_trends"] = build_macro_trends(
+            current, first=health["executive_summary"].get("asked"), previous=published_block())
+        if block:
+            feed["macro_trends"] = block
+    except Exception as exc:
+        health["macro_trends"] = {"status": "not_available", "problems": [type(exc).__name__]}
     publish(feed, news, health)
     LOG.info("Published %s of %s current proxies, %s macro series",
              fresh, len(items), len(macro))

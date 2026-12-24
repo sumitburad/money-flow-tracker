@@ -33,7 +33,7 @@ URL = "https://%s/v1beta/openai/chat/completions" % HOST
 SECRET = "GEMINI_API_KEY"
 # "-latest" follows Google's newest Flash model, so a renamed model does not break the program. The
 # other two are fixed names for the same job, tried only if the first one fails.
-DEFAULT_MODELS = ("gemini-flash-latest", "gemini-3.5-flash", "gemini-2.5-flash")
+DEFAULT_MODELS = ("gemini-flash-latest", "gemini-3.5-flash", "gemini-3.5-flash-lite")
 MAX_MODELS = 3
 # Room for Gemini's brief thinking AND its answer (both count toward one limit).
 ANSWER_TOKENS = 4000

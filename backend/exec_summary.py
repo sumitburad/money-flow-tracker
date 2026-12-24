@@ -350,14 +350,14 @@ def _providers(env):
     return listed
 
 
-def _ask(url, key, model, extra, digest, http, attempt=0):
+def _ask(url, key, model, extra, messages, http, attempt=0):
     """One request. Returns (the answer as a dict, the model that really answered).
 
     On OpenRouter's free router the request names specific free models (backend/free_models.py);
     ``attempt`` makes a retry start with a different one. Gemini gets a few adjustments
     (backend/gemini.py). An empty or unreadable reply is counted against the model that sent it."""
     body = {"model": model, "temperature": 0.2, "max_tokens": answer_tokens(url, 1500),
-            "response_format": {"type": "json_object"}, "messages": _prompt(digest), **extra}
+            "response_format": {"type": "json_object"}, "messages": messages, **extra}
     response = http.post(
         url, headers={"Authorization": "Bearer " + key, "Content-Type": "application/json",
                       "User-Agent": "global-money-flow-research/2.0"},
@@ -380,32 +380,116 @@ def _ask(url, key, model, extra, digest, http, attempt=0):
         raise problem from None
 
 
-def _ask_with_one_retry(url, key, model, extra, digest, http, sleep, notes=None):
+def _ask_with_one_retry(url, key, model, extra, messages, http, sleep, notes=None):
     """At most two requests, so a free plan's daily allowance is safe.
 
     * HTTP 429 (busy): wait the time the provider asks for (at most 30 s) and try once more.
+    * OpenRouter's free models only: the model named first was down, timed out or refused the
+      request. Try once more, starting with a different model.
     * An empty or cut-off reply (a "thinking" model used its room up): try once more, starting
       with a different model and asking it to think less. ``notes["empty_reply_retries"]``
       counts these."""
     try:
-        return _ask(url, key, model, extra, digest, http)
+        return _ask(url, key, model, extra, messages, http)
     except requests.HTTPError as exc:
         response = getattr(exc, "response", None)
-        if getattr(response, "status_code", None) != 429:
+        status = getattr(response, "status_code", None)
+        if status in _OTHER_MODEL_MAY_WORK and _is_free_router(url, model):
+            return _ask(url, key, model, extra, messages, http, attempt=1)
+        if status != 429:
             raise
         try:
             wait = float((getattr(response, "headers", None) or {}).get("retry-after", 15))
         except (TypeError, ValueError):
             wait = 15.0
         sleep(min(max(wait, 1.0), 30.0))
-        return _ask(url, key, model, extra, digest, http)
+        return _ask(url, key, model, extra, messages, http)
+    except requests.Timeout:
+        if not _is_free_router(url, model):
+            raise
+        return _ask(url, key, model, extra, messages, http, attempt=1)
     except AIReplyError as exc:
+        if str(exc).startswith("the provider re") and _is_free_router(url, model):
+            return _ask(url, key, model, extra, messages, http, attempt=1)   # "Provider timed out"
         fields = think_less_fields(url)
         if not exc.empty or fields is None:
             raise
         if notes is not None:
             notes["empty_reply_retries"] = notes.get("empty_reply_retries", 0) + 1
-        return _ask(url, key, model, {**extra, **fields}, digest, http, attempt=1)
+        return _ask(url, key, model, {**extra, **fields}, messages, http, attempt=1)
+
+
+# Statuses that say "this model, just now", not "this key" (401, 402 and 403 would fail again).
+_OTHER_MODEL_MAY_WORK = (400, 404, 408, 500, 502, 503, 504)
+BUSY = (500, 502, 503, 504)
+BUSY_WAIT_SECONDS = 20
+
+
+def _is_free_router(url, model):
+    return "openrouter.ai" in str(url) and model == "openrouter/free"
+
+
+def ask_ai(messages, check, *, env, http, sleep, health, first=None, seconds=None, coach=False,
+           clock=time.monotonic):
+    """Ask the AIs in order until one answer passes ``check``. Never raises for an AI problem.
+
+    Returns (clean answer, provider, the model that answered, the model asked) or None. ``health``
+    collects what was tried and why it failed. ``first`` is a (provider, model) that just worked, asked before the others. When
+    everybody failed and Gemini was only busy, it is asked once more after a short wait. After ``seconds`` no
+    further AI is asked, so slow ones cannot eat the refresh's time. With ``coach`` the
+    next AI is told why the last answer was refused."""
+    started = clock()
+    late = lambda: seconds is not None and clock() - started > seconds  # noqa: E731
+    listed = _providers(env)
+    if first:
+        listed.sort(key=lambda entry: (entry[0], entry[4]) != tuple(first))
+    asking = list(messages)
+    refused, busy = set(), None    # refused: the key was turned away, so another model cannot help
+
+    def one(entry):
+        nonlocal busy, asking
+        provider, url, secret, model_var, default_model, extra = entry
+        key = env.get(secret, "").strip()
+        if not key or provider in refused:
+            return None
+        health["ai_configured"] = True
+        model = env.get(model_var, "").strip() or default_model
+        if provider not in health["providers_tried"]:
+            health["providers_tried"].append(provider)
+        used = None
+        try:
+            answer, used = _ask_with_one_retry(url, key, model, extra, asking, http, sleep, health)
+            if used and used not in health["models_seen"]:
+                health["models_seen"].append(used)
+            clean = check(answer)
+        except (ValueError, TypeError, KeyError, requests.RequestException) as exc:
+            if used:      # it answered but failed our checks (empty replies were counted where they were read)
+                POOL.record(used, "rejected")
+                if coach and isinstance(exc, ValueError):
+                    asking = [*messages, {"role": "user", "content": "An earlier answer was refused by our checks: "
+                              "%s. Write a full new answer that avoids this." % exc}]
+            health["rejected_answers"] += 1
+            health["reasons"].append(provider + ": " + failure_reason(exc))
+            if provider == "gemini":
+                if gemini.key_refused(exc):
+                    refused.add(provider)
+                elif busy is None and getattr(getattr(exc, "response", None), "status_code", None) in BUSY:
+                    busy = entry
+            return None
+        POOL.record(used, "accepted")
+        return clean, provider, used or model, model
+
+    for entry in listed:
+        if late():
+            health["reasons"].append("stopped asking: the time set aside for this was used up")
+            return None
+        found = one(entry)
+        if found:
+            return found
+    if busy and "gemini" not in refused and not late():
+        sleep(BUSY_WAIT_SECONDS)
+        return one(busy)
+    return None
 
 
 def build_executive_summary(feed, *, http=requests, env=None, macro_names=None, now=None,
@@ -423,34 +507,14 @@ def build_executive_summary(feed, *, http=requests, env=None, macro_names=None, 
                   "items_without_volume": 0}
         health["reasons"].append("digest: " + type(exc).__name__)
     summary = None
-    refused = set()      # providers whose key was turned away: another model of theirs cannot help
     if digest.get("groups"):
-        for provider, url, secret, model_var, default_model, extra in _providers(env):
-            key = env.get(secret, "").strip()
-            if not key or provider in refused:
-                continue
-            health["ai_configured"] = True
-            model = env.get(model_var, "").strip() or default_model
-            if provider not in health["providers_tried"]:
-                health["providers_tried"].append(provider)
-            used = None
-            try:
-                answer, used = _ask_with_one_retry(url, key, model, extra, digest, http, sleep, health)
-                if used and used not in health["models_seen"]:
-                    health["models_seen"].append(used)
-                clean = check_summary(answer, digest)
-            except (ValueError, TypeError, KeyError, requests.RequestException) as exc:
-                if used:      # it answered but failed our checks (empty replies were counted where they were read)
-                    POOL.record(used, "rejected")
-                health["rejected_answers"] += 1
-                health["reasons"].append(provider + ": " + failure_reason(exc))
-                if provider == "gemini" and gemini.key_refused(exc):
-                    refused.add(provider)
-                continue
-            POOL.record(used, "accepted")
-            summary = {**clean, "method": "ai_validated", "provider": provider, "model": used or model}
+        found = ask_ai(_prompt(digest), lambda answer: check_summary(answer, digest),
+                       env=env, http=http, sleep=sleep, health=health)
+        if found:
+            clean, provider, used, asked = found
+            summary = {**clean, "method": "ai_validated", "provider": provider, "model": used}
             health["method"] = "ai_validated"
-            break
+            health["asked"] = [provider, asked]
     if summary is None:
         summary = {**rules_summary(digest), "method": "rules_only", "provider": None, "model": None}
     summary.update(generated_at_utc=now.isoformat(), as_of_ist=feed.get("as_of_ist"),
