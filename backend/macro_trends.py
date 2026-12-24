@@ -24,6 +24,7 @@ from pathlib import Path
 import requests
 import yaml
 
+from backend import flow_news
 from backend.exec_summary import _check_text, _words, ask_ai
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -139,16 +140,24 @@ def rupee_points(rows):
     return points
 
 
+def _day_words(day):
+    return "%d %s" % (day.day, day.strftime("%b %Y"))
+
+
 def flow_points(months):
+    """``months`` as kept by backend/flow_news.py: oldest first, each with its outlet, date and link."""
     points = []
     for entry in months[-POINTS:]:
         year, month = (int(part) for part in str(entry["month"]).split("-"))
         first = date(year, month, 1)
         end = (first + timedelta(days=32)).replace(day=1) - timedelta(days=1)
-        to = entry.get("to")
-        point = {"date": (_iso(to, "month end") if to else end).isoformat(), "label": _month(first),
+        to = date.fromisoformat(entry["to"]) if entry.get("to") else None
+        point = {"date": (to or end).isoformat(), "label": _month(first),
                  "value": _number(entry["value"], "monthly flow"),
-                 "reported_by": str(entry["reported_by"]), "url": str(entry["url"])}
+                 "reported_by": "%s, %s" % (entry["outlet"], _day_words(date.fromisoformat(entry["reported_on"]))),
+                 "url": str(entry["url"])}
+        if entry.get("rounded"):
+            point["rounded"] = True
         if to and to < end:
             point["part_month"] = True
         points.append(point)
@@ -221,6 +230,7 @@ def _reading(trend, direction, points, forecast):
         return text
     word = lambda p: ("bought ₹%s crore more Indian shares than they sold" if p["value"] >= 0 else  # noqa: E731
                       "sold ₹%s crore more Indian shares than they bought") % rupees(abs(p["value"]))
+    say, word = word, lambda p: say(p).replace("₹", "about ₹", 1) if p.get("rounded") else say(p)
     part = " (up to %d %s)" % (date.fromisoformat(last["date"]).day, last["label"]) if last.get("part_month") else ""
     text = "Foreign investors %s in %s%s." % (word(last), last["label"], part)
     if len(points) > 1:
@@ -247,8 +257,9 @@ TITLES = {"fed_rate": ("US Federal Reserve rate", "percent",
                             "Bars above the line are net buying in a month. Bars below are net selling.")}
 
 
-def build_trends(cfg, today, folder=None):
-    """(trends, problems). A trend that cannot be built is left out and named in ``problems``."""
+def build_trends(cfg, today, folder=None, flows=None):
+    """(trends, problems). A trend that cannot be built is left out and named in ``problems``.
+    ``flows`` is (months, notes) from backend/flow_news.py; without it the typed starting months are used."""
     trends, problems = [], []
     official = {"fed_rate": ("DFF", fed_points, "US Federal Reserve daily effective rate, via FRED"),
                 "rupee": ("DEXINUS", rupee_points, "US Federal Reserve H.10 reference rate, via FRED")}
@@ -262,11 +273,13 @@ def build_trends(cfg, today, folder=None):
                 actual = {"source": source, "url": "https://fred.stlouisfed.org/series/" + sid, "kind": "official"}
                 forecast = _forecast(block["forecast"], today)
             else:
-                points = flow_points(block["months"])
+                months, notes = flows or (list(flow_news.starting_months(block["months"]).values()), [])
+                points = flow_points(months)
                 as_of = date.fromisoformat(points[-1]["date"])
                 actual = {"source": block["source"], "url": points[-1]["url"], "kind": "reported",
                           "detail": block["detail"],
-                          "newer_due": today > _iso(block["check_by"], "check_by")}
+                          "newer_due": (today - as_of).days > block["news"]["quiet_days"],
+                          "notes": notes + flow_news.gaps(months[-POINTS:], today)}
                 forecast = {"available": False, "reason": block["no_forecast"]}
             if len(points) < 2 or as_of > today:
                 raise ValueError("too few points or a date in the future")
@@ -537,14 +550,14 @@ def published_block(path=LATEST):
 
 
 def build_macro_trends(now, *, cfg=None, folder=None, http=requests, env=None, sleep=time.sleep, first=None,
-                       previous=None):
+                       previous=None, flows=None):
     """(block for the feed or None, health). Never raises: this section is extra."""
     health = {"status": "not_available", "method": "rules_only", "providers_tried": [], "rejected_answers": 0,
               "reasons": [], "ai_configured": False, "empty_reply_retries": 0, "models_seen": [], "problems": []}
     try:
         cfg = cfg or load_config()
         today = now.astimezone(timezone(timedelta(hours=5, minutes=30))).date()
-        trends, health["problems"] = build_trends(cfg, today, folder)
+        trends, health["problems"] = build_trends(cfg, today, folder, flows)
         if not trends:
             return None, health
         assets = build_assets(cfg, trends)

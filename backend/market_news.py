@@ -285,9 +285,16 @@ def _entry_time(entry):
     return None
 
 
+def _entry_text(entry):
+    """The text a feed carries with an entry, for reading a figure out of it. It is never published."""
+    parts = entry.get("content") or []
+    text = parts[0].get("value") if parts and isinstance(parts[0], dict) else ""
+    return str(text or entry.get("summary") or "")[:8000]
+
+
 def read_feed(http, spec, settings):
-    """One publisher feed as a list of ``{"title", "link", "seen"}`` rows (``seen`` is an aware UTC
-    time, or None when the entry gave none). Raises a plain-worded error when the answer is not a
+    """One publisher feed as a list of ``{"title", "link", "seen", "body"}`` rows (``seen`` is an aware
+    UTC time, or None when the entry gave none). Raises a plain-worded error when the answer is not a
     usable news feed: an HTTP error, a file larger than expected, entity declarations (a way to make a
     small file blow up when read) or a web page such as "access denied" instead of a feed."""
     response = http.get(spec["url"], timeout=tuple(settings["timeout_seconds"]), headers=FEED_HEADERS)
@@ -307,7 +314,8 @@ def read_feed(http, spec, settings):
         if not link:
             ident = str(entry.get("id") or "")
             link = ident if ident.startswith("https://") else ""
-        rows.append({"title": str(entry.get("title") or ""), "link": link, "seen": _entry_time(entry)})
+        rows.append({"title": str(entry.get("title") or ""), "link": link, "seen": _entry_time(entry),
+                     "body": _entry_text(entry)})
     return rows
 
 

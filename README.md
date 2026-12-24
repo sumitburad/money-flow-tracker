@@ -69,7 +69,7 @@ Three more additive blocks in the feed (`regime`, `calendar`, `market_news`). Th
 
 - **Fed rate**: the last five settings of the target range, read from `DFF`; forecast = the Fed policymakers' own median projection.
 - **Rupees per dollar**: month-end readings from `DEXINUS`; forecast = the median of the RBI's Survey of Professional Forecasters, with its lowest and highest answer.
-- **Foreign investors in Indian shares**: monthly net totals typed in from press reports of the depository figures. NSDL's terms do not allow its site to be copied, so nothing reads it. No published consensus exists, and the page says so.
+- **Foreign investors in Indian shares**: monthly net totals of the depository figures, picked up from news stories at each refresh (`backend/flow_news.py`; fixed rules, no AI). The outlet, date and link stand next to each figure. When stories disagree, or none is found, the last figure stays and the page says so. NSDL's terms do not allow its site to be copied, so nothing reads it. No published consensus exists, and the page says so.
 
 Real points and forecasts are separate lists and are drawn with different marks. Directions and the helps / weighs tags are fixed rules (`backend/macro_trends.py`, `config/macro_trends.yaml`); there is no net score. The AI gets the facts in words, without figures, and its text is used only if it has no figures, advice or prediction and speaks of each asset as a tendency. If no answer passes, the last AI text is kept for up to seven days while the directions and forecasts are unchanged; otherwise rule-written text is shown and labelled. The whole step is optional: if it fails, the refresh goes on without it.
 

@@ -826,7 +826,7 @@ const PULL={helps:["tail","▲ has tended to help"],weighs:["head","▼ has tend
 const crore=v=>(v<0?"−":"")+"₹"+Math.abs(Math.round(v)).toLocaleString("en-IN")+" crore";
 const croreShort=v=>(v<0?"−":v>0?"+":"")+"₹"+(Math.abs(v)>=1e5?(Math.abs(v)/1e5).toFixed(2)+" lakh cr":Math.round(Math.abs(v)/1e3)+"k cr");
 function trendValue(t,p,isForecast){
-  if(t.id==="foreign_flows")return crore(p.value);
+  if(t.id==="foreign_flows")return (p.rounded?"about ":"")+crore(p.value);
   if(t.id==="fed_rate")return isForecast?p.value.toFixed(1)+"%":p.low.toFixed(2)+"% to "+p.high.toFixed(2)+"%";
   return "₹"+p.value.toFixed(isForecast?1:2);
 }
@@ -933,6 +933,7 @@ function trendSources(card,t){
   let p=add(box,"p",undefined,"srcnote");p.append("Actual: ");href(p,a.url,a.source);
   p.append(", to "+fmtDay(t.as_of)+"."+(a.detail?" "+a.detail:""));
   if(t.stale||a.newer_due)add(box,"p","⚠ A newer figure should be out by now. It has not reached this page yet.","srcnote warn");
+  (a.notes||[]).forEach(x=>add(box,"p","⚠ "+x,"srcnote warn"));
   p=add(box,"p",undefined,"srcnote");
   if(f.available){
     p.append("Forecast: by "+f.who+", published "+fmtDay(f.published)+". "+f.detail+" ");href(p,f.url,f.source);
@@ -958,7 +959,7 @@ function renderTrends(feed){
   block.trends.forEach(t=>{
     const card=add(grid,"div",undefined,"tcard"),last=t.points[t.points.length-1];
     add(card,"h3",t.title);add(card,"p",t.why,"why");
-    const now=add(card,"div",undefined,"now");add(now,"b",t.id==="foreign_flows"?croreShort(last.value):
+    const now=add(card,"div",undefined,"now");add(now,"b",t.id==="foreign_flows"?(last.rounded?"about ":"")+croreShort(last.value):
       t.id==="fed_rate"?last.low.toFixed(2)+"–"+last.high.toFixed(2)+"%":trendValue(t,last));
     add(now,"span",TREND_STATE[t.direction]+(t.id==="foreign_flows"?" in "+last.label+(last.part_month?" so far":""):""));
     const chart=add(card,"div",undefined,"chart");
