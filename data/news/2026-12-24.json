@@ -11,17 +11,22 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "4c1818c2b31f7462",
-      "event_type": "central_bank",
+      "event_type": "regulation",
       "region": [
         "US"
       ],
-      "affected": [],
+      "affected": [
+        "US banks",
+        "US financials"
+      ],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "months",
       "novelty": "new",
-      "confidence": "low",
-      "one_line_reason": "Official headline metadata only; market reaction not independently confirmed",
-      "classifier": "deterministic_rules_NOT_AI",
+      "confidence": "high",
+      "one_line_reason": "Federal Reserve maintains additional bank capital requirements until final rules take effect.",
+      "classifier": "validated_model_json",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -38,17 +43,22 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "6588a23670175bbf",
-      "event_type": "central_bank",
+      "event_type": "regulation",
       "region": [
         "US"
       ],
-      "affected": [],
+      "affected": [
+        "US banks",
+        "US financials"
+      ],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "months",
       "novelty": "new",
-      "confidence": "low",
-      "one_line_reason": "Official headline metadata only; market reaction not independently confirmed",
-      "classifier": "deterministic_rules_NOT_AI",
+      "confidence": "high",
+      "one_line_reason": "Federal Reserve proposes updating banking regulation thresholds to reflect economic changes.",
+      "classifier": "validated_model_json",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -65,17 +75,21 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "e8e89a794beb02e9",
-      "event_type": "central_bank",
+      "event_type": "regulation",
       "region": [
         "US"
       ],
-      "affected": [],
+      "affected": [
+        "US banks"
+      ],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
-      "confidence": "low",
-      "one_line_reason": "Official headline metadata only; market reaction not independently confirmed",
-      "classifier": "deterministic_rules_NOT_AI",
+      "confidence": "high",
+      "one_line_reason": "Federal Reserve issues an enforcement action regarding a former bank employee.",
+      "classifier": "validated_model_json",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -92,17 +106,21 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "1a73ddddbdcb317e",
-      "event_type": "central_bank",
+      "event_type": "regulation",
       "region": [
         "US"
       ],
-      "affected": [],
+      "affected": [
+        "US banks"
+      ],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
-      "confidence": "low",
-      "one_line_reason": "Official headline metadata only; market reaction not independently confirmed",
-      "classifier": "deterministic_rules_NOT_AI",
+      "confidence": "high",
+      "one_line_reason": "Federal Reserve terminates an enforcement action against a banking organization.",
+      "classifier": "validated_model_json",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -119,17 +137,21 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "b9b90917810b54ff",
-      "event_type": "central_bank",
+      "event_type": "regulation",
       "region": [
         "US"
       ],
-      "affected": [],
+      "affected": [
+        "US banks"
+      ],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
-      "confidence": "low",
-      "one_line_reason": "Official headline metadata only; market reaction not independently confirmed",
-      "classifier": "deterministic_rules_NOT_AI",
+      "confidence": "high",
+      "one_line_reason": "Federal Reserve issues enforcement actions against former employees of multiple banks.",
+      "classifier": "validated_model_json",
+      "model_provider": "gemini",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -151,17 +173,16 @@
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials"
+        "US banks"
       ],
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal agencies issued final rules to modernize the regulatory capital framework for banks.",
+      "one_line_reason": "Federal agencies issued final rules to modernize the regulatory capital framework for banking systems.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-3.5-flash",
+      "model_name": "gemini-3.5-flash-lite",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -184,13 +205,13 @@
       ],
       "affected": [],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "intraday",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve issued an official Federal Open Market Committee statement.",
+      "one_line_reason": "The Federal Reserve issued a standard FOMC statement.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-3.5-flash",
+      "model_name": "gemini-3.5-flash-lite",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -213,13 +234,13 @@
       ],
       "affected": [],
       "direction": "unclear",
-      "horizon": "weeks",
+      "horizon": "days",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve released economic projections from the recent Federal Open Market Committee meeting.",
+      "one_line_reason": "The central bank released economic projections from the recent FOMC meeting.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-3.5-flash",
+      "model_name": "gemini-3.5-flash-lite",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -236,22 +257,21 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "2c305426071c0833",
-      "event_type": "regulation",
+      "event_type": "central_bank",
       "region": [
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials"
+        "US banks"
       ],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve Board approved an application by First Bancorp.",
+      "one_line_reason": "The Federal Reserve Board announced the approval of an application by First Bancorp.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-3.5-flash",
+      "model_name": "gemini-3.5-flash-lite",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -273,17 +293,16 @@
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials"
+        "US banks"
       ],
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve finalized a rule permitting banks to use intermediaries for instant payments.",
+      "one_line_reason": "The Federal Reserve finalized a rule allowing banks and credit unions to use intermediaries for instant payments.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-3.5-flash",
+      "model_name": "gemini-3.5-flash-lite",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -304,15 +323,12 @@
       "region": [
         "US"
       ],
-      "affected": [
-        "US banks",
-        "US real estate"
-      ],
+      "affected": [],
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal agencies announced dollar threshold adjustments for mortgage appraisal exemptions.",
+      "one_line_reason": "Federal Reserve announces dollar threshold updates for appraisal exemptions.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -336,15 +352,12 @@
       "region": [
         "US"
       ],
-      "affected": [
-        "US banks",
-        "US financials"
-      ],
+      "affected": [],
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Agencies announced updated dollar thresholds for consumer credit and leasing rule applicability.",
+      "one_line_reason": "Federal Reserve announces dollar thresholds for lending and leasing regulations.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -364,19 +377,16 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "f5859676338445cf",
-      "event_type": "rates",
+      "event_type": "central_bank",
       "region": [
         "US"
       ],
-      "affected": [
-        "US short-term Treasuries",
-        "US long Treasury proxy"
-      ],
+      "affected": [],
       "direction": "unclear",
-      "horizon": "weeks",
+      "horizon": "days",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve released discount rate meeting minutes detailing recent policy discussions.",
+      "one_line_reason": "Federal Reserve Board releases discount rate meeting minutes.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -402,10 +412,10 @@
       ],
       "affected": [],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "intraday",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve announced winners for an academic competition with no market impact.",
+      "one_line_reason": "Federal Reserve announces winners of student competition.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -430,17 +440,43 @@
         "US"
       ],
       "affected": [
-        "US banks",
-        "US short-term Treasuries"
+        "US banks"
       ],
       "direction": "unclear",
       "horizon": "weeks",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve released survey results regarding senior bank officer reserve balance strategies.",
+      "one_line_reason": "Federal Reserve releases senior financial officer survey regarding reserve balance management.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
+      "human_review_required": true
+    },
+    "confirmation": "too_early_or_unverified"
+  },
+  {
+    "headline_id": "04263de426832e06",
+    "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+    "publisher": "European Central Bank",
+    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+    "event_type": "other",
+    "impact": "unconfirmed",
+    "direction": "unclear",
+    "data": "Headline only",
+    "reading": "No verified causal market reaction",
+    "classification": {
+      "headline_id": "04263de426832e06",
+      "event_type": "other",
+      "region": [
+        "EU"
+      ],
+      "affected": [],
+      "direction": "unclear",
+      "horizon": "days",
+      "novelty": "new",
+      "confidence": "low",
+      "one_line_reason": "Official headline metadata only; market reaction not independently confirmed",
+      "classifier": "deterministic_rules_NOT_AI",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -809,33 +845,6 @@
     "classification": {
       "headline_id": "3371a38dfc9d9293",
       "event_type": "central_bank",
-      "region": [
-        "EU"
-      ],
-      "affected": [],
-      "direction": "unclear",
-      "horizon": "days",
-      "novelty": "new",
-      "confidence": "low",
-      "one_line_reason": "Official headline metadata only; market reaction not independently confirmed",
-      "classifier": "deterministic_rules_NOT_AI",
-      "human_review_required": true
-    },
-    "confirmation": "too_early_or_unverified"
-  },
-  {
-    "headline_id": "04d77f787450ffd0",
-    "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
-    "publisher": "European Central Bank",
-    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
-    "event_type": "rates",
-    "impact": "unconfirmed",
-    "direction": "unclear",
-    "data": "Headline only",
-    "reading": "No verified causal market reaction",
-    "classification": {
-      "headline_id": "04d77f787450ffd0",
-      "event_type": "other",
       "region": [
         "EU"
       ],
