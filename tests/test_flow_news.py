@@ -101,8 +101,11 @@ def test_a_held_figure_is_not_replaced_by_one_story_that_disagrees():
     assert "stays" in notes[0]
 
 
-def test_two_stories_that_agree_can_correct_a_held_figure():
-    months, notes = fn.decide([story("2026-12-06", NOV % "98,000"), story("2026-12-13", NOV % "98,010")], HELD)
+def test_only_two_outlets_that_agree_can_correct_a_held_figure():
+    twice = [story("2026-12-06", NOV % "98,000"), story("2026-12-13", NOV % "98,010")]
+    assert fn.decide(twice, HELD)[0] == HELD                             # one outlet repeating itself is not enough
+    twice[1]["outlet"] = "B"
+    months, notes = fn.decide(twice, HELD)
     assert months["2026-11"]["value"] == 98010 and months["2026-11"]["stories"] == 2 and not notes
 
 
@@ -181,7 +184,14 @@ def test_when_nothing_can_be_read_the_last_figures_stay_and_the_page_says_they_a
     assert all(f["status"] == "failed" for f in health["feeds"])
     trends, _ = mt.build_trends(mt.load_config(), now.date(), tmp_path, (months, notes))
     actual = trends[-1]["actual"]
-    assert actual["newer_due"] and "only counted up to day 18" in actual["notes"][0]
+    assert actual["newer_due"] and "counted only up to 18 Dec" in actual["notes"][0]
+
+
+def test_a_quarrel_over_a_month_the_page_no_longer_draws_is_not_mentioned():
+    assert fn.SHOWN == mt.POINTS
+    held = {k: {**HELD["2026-11"], "month": k} for k in ("2026-06", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12")}
+    _, notes = fn.decide([story("2026-12-20", "FPIs sold ₹9,000 crore of Indian shares in June")], held)
+    assert notes == []
 
 
 def test_a_missing_month_is_named():
