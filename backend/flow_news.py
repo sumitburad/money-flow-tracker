@@ -256,7 +256,7 @@ def fetch(cfg, http=None):
     for spec in cfg["feeds"]:
         row = {"id": spec["id"], "status": "ok", "stories": 0}
         try:
-            for entry in read_feed(http, spec, SETTINGS):
+            for entry in read_feed(http, spec, SETTINGS, with_text=True):
                 outlet = publisher_for(entry["link"], [{"domain": spec["domain"], "name": spec["name"]}])
                 if outlet and entry["seen"] and FOREIGN.search(entry["title"] + " " + entry.get("body", "")[:600]):
                     stories[entry["link"]] = {"title": strip_markup(entry["title"]), "body": entry.get("body", ""),

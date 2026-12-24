@@ -292,9 +292,9 @@ def _entry_text(entry):
     return str(text or entry.get("summary") or "")[:8000]
 
 
-def read_feed(http, spec, settings):
-    """One publisher feed as a list of ``{"title", "link", "seen", "body"}`` rows (``seen`` is an aware
-    UTC time, or None when the entry gave none). Raises a plain-worded error when the answer is not a
+def read_feed(http, spec, settings, with_text=False):
+    """One publisher feed as a list of ``{"title", "link", "seen"}`` rows (``seen`` is an aware UTC
+    time, or None when the entry gave none), and "body" only when ``with_text`` asks for it. Raises a plain-worded error when the answer is not a
     usable news feed: an HTTP error, a file larger than expected, entity declarations (a way to make a
     small file blow up when read) or a web page such as "access denied" instead of a feed."""
     response = http.get(spec["url"], timeout=tuple(settings["timeout_seconds"]), headers=FEED_HEADERS)
@@ -315,7 +315,7 @@ def read_feed(http, spec, settings):
             ident = str(entry.get("id") or "")
             link = ident if ident.startswith("https://") else ""
         rows.append({"title": str(entry.get("title") or ""), "link": link, "seen": _entry_time(entry),
-                     "body": _entry_text(entry)})
+                     **({"body": _entry_text(entry)} if with_text else {})})
     return rows
 
 
