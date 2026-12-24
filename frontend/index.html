@@ -189,7 +189,7 @@ footer{color:#718394;font-size:12px;margin-top:30px;border-top:1px solid #dbe6ec
 .chart .fdot{fill:var(--surface-1);stroke:var(--series-2);stroke-width:2}
 .chart .bar{fill:var(--series-1)}.chart .bar.part{fill-opacity:.55}
 .chart .base{stroke:var(--ink-muted);stroke-width:1}
-.tassets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.tassets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px}
 .tassets .card h4{font-size:15px;margin:0 0 8px}
 .tassets .card p{font-size:13.5px;line-height:1.6;color:#25384a;margin:10px 0 0}
 .tpull{display:grid;grid-template-columns:1fr auto;gap:5px 10px;align-items:center;font-size:12.5px;color:var(--ink-2)}
@@ -817,7 +817,7 @@ const EVENT_CATEGORY={inflation:"Inflation",growth:"Growth and jobs",central_ban
 const SOURCE_NAME={fred_release_calendar:"FRED release calendar",built_in_fomc_list:"Built-in Fed meeting list",
   agency_release_list:"US statistics agencies' own calendars"};
 /* ---- The big trends: three small charts, each on its own scale. Solid = real, dashed = forecast. ---- */
-const TREND_STATE={rising:"↑ Last move was up",falling:"↓ Last move was down",stronger:"↑ Rupee is stronger",weaker:"↓ Rupee is weaker",
+const TREND_STATE={rising:"↑ Last move was up",falling:"↓ Last move was down",stronger:"The rupee is stronger",weaker:"The rupee is weaker",
   inflow:"↑ Net buying",outflow:"↓ Net selling",steady:"→ Steady"};
 const TREND_SHORT={fed_rate:{rising:"US rates rising",falling:"US rates falling",steady:"US rates steady"},
   rupee:{stronger:"Rupee stronger",weaker:"Rupee weaker",steady:"Rupee steady"},
@@ -895,8 +895,10 @@ function drawTrendLine(host,t){
   real.forEach(m=>svg(s,"circle",{cx:X(m.t),cy:Y(m.value),r:4,class:"dot"}));
   const tag=(m,dx,dy,anchor)=>svg(s,"text",{x:X(m.ahead?m.t:end)+dx,y:Y(m.value)+dy,"text-anchor":anchor,class:"val"})
     .textContent=m.ahead||!fed?trendValue(t,m,m.ahead):m.low.toFixed(2)+"–"+m.high.toFixed(2)+"%";
-  tag(latest,-4,real.length>1&&real[real.length-2].value>latest.value?18:-10,"end");
-  if(ahead.length)tag(ahead[ahead.length-1],8,-10,"end");
+  /* A label goes on the side the line did not come from, so the two never cross. */
+  const came=real[Math.max(0,real.length-3)].value;
+  tag(latest,-4,came>latest.value?18:-10,"end");
+  if(ahead.length){const n=ahead.length,from=n>1?ahead[n-2].value:latest.value;tag(ahead[n-1],8,from>ahead[n-1].value?17:-10,"end")}
   trendReader(host,s,W,HT,marks,t,at);
 }
 function drawTrendBars(host,t){
@@ -964,6 +966,7 @@ function renderTrends(feed){
     trendKey(card,t);
     add(card,"p",t.reading,"means");
     if(e.trends[t.id]){const p=add(card,"p",undefined,"means");add(p,"strong","What it means: ");p.append(e.trends[t.id])}
+    if(t.if_right){const p=add(card,"p",undefined,"means");add(p,"strong","If the forecast proves right: ");p.append(t.if_right)}
     trendSources(card,t);
   });
   add(host,"h3","How each kind of asset has tended to respond","th3");

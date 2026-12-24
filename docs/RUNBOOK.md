@@ -97,3 +97,7 @@ Only the research feed and history files are intended for cross-project consumpt
 - Review 4–6 weeks of shadow runs and test hindsight/look-ahead barriers.
 - Human-review all LinkedIn/X text before posting. Nothing auto-posts.
 - **UUP's yearly payout (each December).** Yahoo can record it days late, and until then the drop looks like money leaving the dollar. If the US dollar row turns to outflow around 20 December, add the ex-date and amount to `config/payouts.yaml`. The entry is ignored once Yahoo has the payout.
+- **The big trends (`config/macro_trends.yaml`).** The Fed rate and the rupee update by themselves. Three things are typed in by hand, and the page warns readers once `check_by` has passed:
+  - *Foreign investors' monthly flows*: in the first days of each month, replace the part-month with the full figure (drop `to`), add the new month, name who reported it, and move `check_by` on a month. Do not copy from or automate NSDL's site; its terms forbid it.
+  - *RBI survey of forecasters*: about every two months, on the day of the RBI's rate decision. Update the points, `published`, `check_by`, the round and the number of forecasters. The RBI asks that links go to its home page.
+  - *Fed projections*: every March, June, September and December, on the day of the Fed's decision.

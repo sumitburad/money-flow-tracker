@@ -429,12 +429,15 @@ def _is_free_router(url, model):
     return "openrouter.ai" in str(url) and model == "openrouter/free"
 
 
-def ask_ai(messages, check, *, env, http, sleep, health, first=None):
+def ask_ai(messages, check, *, env, http, sleep, health, first=None, seconds=None, clock=time.monotonic):
     """Ask the AIs in order until one answer passes ``check``. Never raises for an AI problem.
 
-    Returns (clean answer, provider, the model that answered, the model asked) or None. ``health`` collects what was tried and why
-    it failed. ``first`` is a (provider, model) that just worked, asked before the others. When
-    everybody failed and Gemini was only busy, it is asked once more after a short wait."""
+    Returns (clean answer, provider, the model that answered, the model asked) or None. ``health``
+    collects what was tried and why it failed. ``first`` is a (provider, model) that just worked, asked before the others. When
+    everybody failed and Gemini was only busy, it is asked once more after a short wait. After ``seconds`` no
+    further AI is asked, so slow ones cannot eat the refresh's time."""
+    started = clock()
+    late = lambda: seconds is not None and clock() - started > seconds  # noqa: E731
     listed = _providers(env)
     if first:
         listed.sort(key=lambda entry: (entry[0], entry[4]) != tuple(first))
@@ -471,10 +474,13 @@ def ask_ai(messages, check, *, env, http, sleep, health, first=None):
         return clean, provider, used or model, model
 
     for entry in listed:
+        if late():
+            health["reasons"].append("stopped asking: the time set aside for this was used up")
+            return None
         found = one(entry)
         if found:
             return found
-    if busy and "gemini" not in refused:
+    if busy and "gemini" not in refused and not late():
         sleep(BUSY_WAIT_SECONDS)
         return one(busy)
     return None

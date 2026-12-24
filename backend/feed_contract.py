@@ -208,6 +208,8 @@ def validate_macro_trends(block):
             if ahead[0] < date.fromisoformat(block["as_of"]) or any(
                     not p["low"] <= p["value"] <= p["high"] for p in forecast["points"]):
                 raise ValueError(name + " forecast points must be ahead of today and inside their range")
+            if not isinstance(t.get("if_right"), str):
+                raise ValueError(name + " must say what its forecast would tend to mean")
         elif not forecast.get("reason"):
             raise ValueError(name + " must say why no forecast is shown")
     ids = {t["id"] for t in trends}
@@ -220,7 +222,8 @@ def validate_macro_trends(block):
             raise ValueError("macro trend asset has no explanation")
     if text.get("method") not in SUMMARY_METHODS or block.get("human_review_required") is not True:
         raise ValueError("macro_trends must say whether AI was used and require human review")
-    if (text["method"] == "ai_validated") != bool(text.get("provider") and text.get("model")):
+    named = [bool(text.get(k)) for k in ("provider", "model")]
+    if named != [text["method"] == "ai_validated"] * 2:
         raise ValueError("macro_trends must name the AI it used, and only when it used one")
     if not all(isinstance(x, str) and x.strip() for x in
                [text.get("headline"), text.get("story"), block.get("notice"), *text["trends"].values(), *text["watch"]]):
