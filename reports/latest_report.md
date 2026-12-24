@@ -1,20 +1,20 @@
-# Global Money-Flow Brief | 2026-12-24T05:20:50.512814+05:30
+# Global Money-Flow Brief | 2026-12-24T14:41:28.207674+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Capital flows present a mixed picture across major windows, with short-term risk-on momentum improving while monthly trends hold steady across core asset classes.
+Steady Capital Dynamics Across Windows as Real Estate Leads Inflows While Weekly Risk Tone Reading Shifts Toward Risk-On
 
-Across the day, week and month windows, money flow remains overall mixed and steady. Metals show a weakening monthly trend despite previous inflows, while Crypto demonstrates improving momentum. Real estate (REITs) maintains consistent inflow strength across all timeframes. On a weekly view, risk tone shifted to risk-on and is improving relative to the mixed monthly reading. Inflows were visible in Euro area equities proxy and Nifty Pharma ETF (PHARMABEES), whereas US inflation-protected bonds (TIPS) experienced weekly outflows.
+Across the day, week, and month windows, money flow trends remain steady. The risk tone reading for the month is mixed, while the short-term weekly reading is risk-on, reflecting an improving shift. Participation appears to be entering Global ex-US real estate (REITs) across all periods. Euro area equities proxy and Nifty Pharma ETF (PHARMABEES) saw weekly inflows, whereas India equities (US-listed ETF) showed outflows. Over the month, US growth stocks recorded inflows while US banks experienced money leaving.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: mixed over the last month and risk-on over the last week (the short-term picture is improving).
 
 ## Where money is flowing
 **Data — supportive evidence:**
-- Nifty Smallcap 250 ETF proxy: Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/SMALLADD.NS/history/)
 - US utilities: Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/XLU/history/)
 - US real estate: Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/XLRE/history/)
+- US communications: Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/XLC/history/)
 **Data — opposing evidence:**
 - No qualifying directional signal; data may be incomplete.
 
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: mixed over the last month and risk
 - US producer prices (PPI): 2027-01-14 (in 21 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/2027/home.htm.
 - US retail sales: 2027-01-15 (in 22 days). Date from a built-in list; confirm at https://www.census.gov/retail/release_schedule.html.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-24T05:20:50.512814+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-24T14:41:28.207674+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._

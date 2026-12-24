@@ -1,6 +1,6 @@
 {
  "schema": "recent-1",
- "latest_session": "2026-12-23",
+ "latest_session": "2026-12-24",
  "notice": "Built from the dashboard's own dated daily snapshots. Words and counts only. It describes what already happened and is not a signal to buy or sell.",
  "buckets": [
   {
@@ -1009,6 +1009,52 @@
   },
   {
    "session": "2026-12-23",
+   "run_day": "2026-12-23",
+   "tone": {
+    "month": "mixed",
+    "week": "mixed"
+   },
+   "buckets": {
+    "markets": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "sectors": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "size_style": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "bonds": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "currencies": {
+     "week": "not_applicable",
+     "month": "not_applicable"
+    },
+    "metals": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "energy": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "crypto": {
+     "week": "mixed",
+     "month": "outflow_led"
+    },
+    "real_estate": {
+     "week": "inflow_led",
+     "month": "inflow_led"
+    }
+   }
+  },
+  {
+   "session": "2026-12-24",
    "run_day": "2026-12-24",
    "tone": {
     "month": "mixed",
@@ -1037,7 +1083,7 @@
     },
     "metals": {
      "week": "mixed",
-     "month": "inflow_led"
+     "month": "mixed"
     },
     "energy": {
      "week": "mixed",
@@ -1045,7 +1091,7 @@
     },
     "crypto": {
      "week": "mixed",
-     "month": "outflow_led"
+     "month": "mixed"
     },
     "real_estate": {
      "week": "inflow_led",
@@ -1055,66 +1101,24 @@
   }
  ],
  "changes": {
-  "since": "2026-12-22",
-  "tone": [],
-  "groups": [
+  "since": "2026-12-23",
+  "tone": [
    {
-    "id": "size_style",
-    "name": "Size and style",
     "window": "week",
-    "from": "inflow_led",
-    "to": "mixed"
-   },
-   {
-    "id": "size_style",
-    "name": "Size and style",
-    "window": "month",
-    "from": "inflow_led",
-    "to": "mixed"
-   },
-   {
-    "id": "bonds",
-    "name": "Bonds and credit",
-    "window": "week",
-    "from": "outflow_led",
-    "to": "mixed"
-   },
-   {
-    "id": "metals",
-    "name": "Metals",
-    "window": "month",
     "from": "mixed",
-    "to": "inflow_led"
-   },
+    "to": "risk_on"
+   }
+  ],
+  "groups": [
    {
     "id": "crypto",
     "name": "Crypto",
-    "window": "week",
-    "from": "inflow_led",
-    "to": "mixed"
-   },
-   {
-    "id": "real_estate",
-    "name": "Real estate (REITs)",
-    "window": "week",
-    "from": "mixed",
-    "to": "inflow_led"
-   },
-   {
-    "id": "real_estate",
-    "name": "Real estate (REITs)",
     "window": "month",
     "from": "outflow_led",
-    "to": "inflow_led"
+    "to": "mixed"
    }
   ],
   "week_turned_inflow": [
-   {
-    "id": "global_reit",
-    "name": "Global ex-US real estate (REITs)",
-    "from": "unclear",
-    "to": "inflow"
-   },
    {
     "id": "yen_etf",
     "name": "Japanese yen (ETF proxy)",
@@ -1122,56 +1126,63 @@
     "to": "inflow"
    }
   ],
-  "week_turned_outflow": []
+  "week_turned_outflow": [
+   {
+    "id": "nifty50",
+    "name": "Nifty 50",
+    "from": "not_available",
+    "to": "outflow"
+   }
+  ]
  },
  "streaks": [
   {
    "id": "metals",
    "name": "Metals",
    "verdict": "mixed",
-   "sessions": 17
+   "sessions": 18
   },
   {
    "id": "energy",
    "name": "Energy commodities",
    "verdict": "mixed",
-   "sessions": 6
+   "sessions": 7
   },
   {
    "id": "sectors",
    "name": "Equity sectors and themes",
    "verdict": "mixed",
-   "sessions": 4
+   "sessions": 5
   },
   {
    "id": "markets",
    "name": "Country and regional markets",
    "verdict": "mixed",
-   "sessions": 2
+   "sessions": 3
   },
   {
    "id": "bonds",
    "name": "Bonds and credit",
    "verdict": "mixed",
-   "sessions": 1
+   "sessions": 2
   },
   {
    "id": "crypto",
    "name": "Crypto",
    "verdict": "mixed",
-   "sessions": 1
+   "sessions": 2
   },
   {
    "id": "real_estate",
    "name": "Real estate (REITs)",
    "verdict": "inflow_led",
-   "sessions": 1
+   "sessions": 2
   },
   {
    "id": "size_style",
    "name": "Size and style",
    "verdict": "mixed",
-   "sessions": 1
+   "sessions": 2
   }
  ],
  "persistent": {
@@ -1181,39 +1192,19 @@
    {
     "id": "pharmabees",
     "name": "Nifty Pharma ETF (PHARMABEES)",
-    "sessions": 7
+    "sessions": 8
    }
   ],
   "outflow": [
-   {
-    "id": "us_banks",
-    "name": "US banks",
-    "sessions": 8
-   },
    {
     "id": "euro_etf",
     "name": "Euro (ETF proxy)",
     "sessions": 7
    },
    {
-    "id": "us_financials",
-    "name": "US financials",
-    "sessions": 6
-   },
-   {
-    "id": "us_growth",
-    "name": "US growth stocks",
-    "sessions": 6
-   },
-   {
-    "id": "us_utilities",
-    "name": "US utilities",
-    "sessions": 6
-   },
-   {
-    "id": "us_value",
-    "name": "US value stocks",
-    "sessions": 6
+    "id": "us_banks",
+    "name": "US banks",
+    "sessions": 7
    }
   ]
  }

@@ -178,6 +178,7 @@ def test_a_clean_ai_answer_is_used_and_names_its_model(folder):
     ("headline", "Foreign investors were net sellers lately.", "contradicts the figures"),
     ("headline", "The Fed plans higher borrowing costs.", "forecast as a plan"),
     ("story", "Gold looks cheap.", "advice"),
+    ("story", "Foreign investors were net buyers of Indian shares in SCD.", "word in capitals (SCD)"),
     ("story", "word " * 111, "too long"),
 ])
 def test_figures_advice_and_predictions_are_refused(folder, field, text, why):
@@ -191,6 +192,7 @@ def test_figures_advice_and_predictions_are_refused(folder, field, text, why):
     "Its policymakers expect a higher rate next year, then a lower rate in the years after that.",
     "Forecasters expect a weaker rupee by the end of September next year.",
     "Risky assets often do better when money is cheap.",
+    "The RBI and the US Fed watch GDP, and IT exporters or NRIs feel a firmer rupee. A tug-of-war follows.",
     "Crypto has often done well in times of cheap money.",
     "Shares have often been held back by higher US rates, which make deposits more attractive.",
     "The Fed cut rates late last year, then raised rates twice this autumn and winter.",
@@ -212,10 +214,12 @@ def test_the_last_ai_text_is_kept_only_while_it_still_fits(folder):
     validate_macro_trends(block)
     assert block["explanation"] == old["explanation"] and health["kept_earlier_ai_text"]
     turned, renewed, unclean = (copy.deepcopy(old) for _ in range(3))
+    stray = copy.deepcopy(old)
+    stray["explanation"]["story"] = "Foreign investors were net buyers in SCD."
     turned["trends"][1]["direction"] = "weaker"
     renewed["trends"][1]["forecast"]["published"] = "2026-10-01"
     unclean["explanation"]["story"] = "The Fed kept rates steady."
-    for previous in (turned, renewed, unclean, None, {}, {"explanation": 3}, build(folder)[0]):
+    for previous in (turned, renewed, unclean, stray, None, {}, {"explanation": 3}, build(folder)[0]):
         assert again(previous)[0]["explanation"]["method"] == "rules_only"
     assert again(old, datetime(2027, 1, 5, tzinfo=timezone.utc))[0]["explanation"]["method"] == "rules_only"
 
