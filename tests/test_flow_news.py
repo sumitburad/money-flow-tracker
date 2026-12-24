@@ -55,6 +55,19 @@ def test_debt_combined_weekly_and_yearly_numbers_are_refused():
     assert read("2026-12-13", "Exports of shares-backed products rose to ₹4,000 crore in December") == {}
 
 
+def test_one_day_and_exchange_figures_are_refused():
+    assert read("2026-12-17", "Shares rise", "FIIs bought equities worth ₹1,984 crore on December 16, exchange data show.") == {}
+    assert read("2026-12-17", "Shares rise", "FPIs bought equities worth ₹1,984.41 crore on 16 December.") == {}
+
+
+def test_a_number_for_shares_and_debt_together_is_never_taken_for_shares():
+    assert read("2026-08-04", "FPIs invest ₹54,727 crore in equity & debt in July") == {}
+    body = "FPIs put about 44,344 crore rupees in equity and debt so far this month."
+    assert read("2026-07-19", "FPIs infuse ₹44,344 crore in stock markets this month so far", body) == {}
+    body = "FPIs invested ₹32,364 crore in equity and ₹22,363 crore in debt in July."
+    assert read("2026-08-04", "FPIs invest ₹54,727 crore in equity & debt in July", body) == {"2026-07": (32364, "final", "exact")}
+
+
 def test_the_share_total_is_told_apart_from_debt_and_from_its_own_parts():
     body = ("Foreign portfolio investors bought equities worth ₹16,743 crore and withdrew ₹5,150 crore from the debt "
             "market in December so far. Of the total inflows, ₹11,000 crore of equities came through stock exchanges.")
