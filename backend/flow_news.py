@@ -44,6 +44,9 @@ FOREIGN = re.compile(r"\bFPIs?\b|\bFIIs?\b|\bforeign (?:portfolio |institutional
 SHARES = r"equit(?:y|ies)|shares|stocks?(?! exchange)"
 OTHER = (r"debt|bonds?|capital markets?|indian markets|all segments|accessible route|retention route|general (?:limit|route|rout)"
          r"|\b(?-i:FAR|VRR)\b|primary market|stock exchanges?|exchanges|mutual fund|hybrid|IPOs?")
+_AND = r"(?:\s+markets?)?\s*(?:and|&|plus|,|/)\s*(?:the\s+)?"
+# "54,727 crore in equity and debt" is one number for both, so it is not the share total.
+BOTH = re.compile(r"\b(?:%s)%s(?:debt|bonds?)\b|\b(?:debt|bonds?)%s(?:%s)\b" % (SHARES, _AND, _AND, SHARES), re.I)
 KIND = re.compile(r"(?P<shares>%s)|(?P<other>%s)" % (SHARES, OTHER), re.I)
 IN = (r"invest(?:ed|ing|s|ments?)?|infus\w+|pump\w*|pour\w*|inject\w*|bought|buy(?:ing|s|ers?)?|bring(?:ing|s)?|brought|purchas\w+|inflows?|put in|added")
 OUT = (r"withdr\w+|pull(?:ed|ing|s)?\b(?:\s+out)?|offload\w*|sold|sell(?:ing|s|ers?)?|sell-?off|outflows?|took out|dump\w*|"
@@ -52,8 +55,9 @@ WAY = re.compile(r"\b(?:(?P<inn>%s)|(?P<out>%s))\b" % (IN, OUT), re.I)
 # Words that make a number something other than a month's net total.
 NOT_A_MONTH = re.compile(
     r"\b(?:last week|this week|(?:in|of) a (?:single )?week|week's|single[- ](?:week|session|day)|(?:for|during) the week|between|"
+    r"in (?:a|one) (?:day|session)|today|yesterday|exchange data|provisional\w*|on \d{1,2}(?:st|nd|rd|th)? %s|on %s \d{1,2}|"
     r"on (?:mon|tues|wednes|thurs|fri)day|(?:mon|tues|wednes|thurs|fri)day's|this year|so far (?:this|in the) year|"
-    r"calendar year|financial year|fiscal|fy ?\d+|cy ?\d+|cumulative|since|domestic institution\w*|DIIs?|sectors?)\b", re.I)
+    r"calendar year|financial year|fiscal|fy ?\d+|cy ?\d+|cumulative|since|domestic institution\w*|DIIs?|sectors?)\b" % (_MONTH, _MONTH), re.I)
 WHEN = re.compile(r"\b(?P<name>%s)\b(?!\s+\d{4}\b(?<!\d))|\b(?P<last>last month)\b|\b(?P<this>this month|the month so far)\b"
                   % _MONTH, re.I)
 SO_FAR = re.compile(r"\bso far\b|\btill (?:now|date)\b|\bfirst (?:\w+ )?(?:week|half|trading|few)\b|\bup to\b|\bso-far\b", re.I)
@@ -67,7 +71,7 @@ def _amount(match):
         value = value * 1000 + int(match.group("rest") or 0)
     if match.group("lakh"):
         value *= 100000
-    exact = not (match.group("about") or match.group("lakh") or "." in number
+    exact = not (match.group("about") or match.group("lakh") or ("." in number and value < 1000)
                  or (match.group("th") and not match.group("rest")))
     return round(value), exact
 
@@ -94,6 +98,19 @@ def _only_month(sentence):
     """The month named in a sentence that names just one ("... and sold bonds in December so far")."""
     named = list(WHEN.finditer(sentence))
     return named[0] if len({m.group(0).lower() for m in named}) == 1 else None
+
+
+def _joint_totals(sentences):
+    """Numbers a story gives for shares and debt together. None of them may stand for shares alone,
+    even where the same story's headline says "stock markets"."""
+    joint = set()
+    for sentence in sentences:
+        amounts = list(AMOUNT.finditer(sentence))
+        for index, match in enumerate(amounts):
+            own = sentence[match.end():amounts[index + 1].start() if index + 1 < len(amounts) else len(sentence)]
+            if BOTH.search(own) or re.search(r"\bcapital markets?\b", own, re.I):
+                joint.add(_amount(match)[0])
+    return joint
 
 
 def read_sentence(sentence, seen_day, about_shares):
@@ -139,11 +156,12 @@ def read_story(story):
     if not FOREIGN.search(title + " " + body[:600]):
         return {}
     about_shares = bool(re.search(SHARES, title + " " + body[:400], re.I)) and not re.search(OTHER, title, re.I)
-    says = {}
+    says, joint = {}, _joint_totals(_sentences(title) + _sentences(body))
     for where, text in (("title", title), ("body", body)):
         for sentence in _sentences(text):
             for month, value, exact, so_far in read_sentence(sentence, seen_day, about_shares and where == "body"):
-                says.setdefault(month, []).append((where, value, exact, so_far))
+                if abs(value) not in joint:
+                    says.setdefault(month, []).append((where, value, exact, so_far))
     result = {}
     for month, rows in says.items():
         exact = [r for r in rows if r[2]]
