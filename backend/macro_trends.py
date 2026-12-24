@@ -48,8 +48,29 @@ FIELDS = {"headline", "story", "trends", "assets", "watch"}
 HEDGE = re.compile(r"\b(tend(?:s|ed)?|often|usually|typically|historically|generally|can|may|"
                    r"in the past|has (?:sometimes|mostly)|have (?:sometimes|mostly))\b", re.I)
 # Advice words are already refused by the shared check; these are the softer ways of saying it.
-PUSH = re.compile(r"\b(opportunit\w*|attractive|cheap|undervalued|overvalued|bargain|time to|consider|"
+PUSH = re.compile(r"\b(opportunit\w*|attractive|(?<!money is )(?<!borrowing is )cheap(?! (?:money|loans|borrowing)\b)|undervalued|overvalued|bargain|time to|consider|"
                   r"avoid|hold on|book profits?|accumulate|exit|enter|stay invested|safe bet|you)\b", re.I)
+
+
+# The AI once wrote that the Fed "kept rates steady" two weeks after it raised them. So its text is
+# also read for sentences that say the opposite of what the figures show.
+_HELD = (r"\b(?:kept|held|left|holds|leaves|paused)\b[^.]{0,30}\brates?\b", r"\brates?\b[^.]{0,25}\b(?:steady|unchanged|on hold|paused)\b")
+_CUT = (r"\b(?:cut|lowered|reduced|eased)\b[^.]{0,20}\brates?\b", r"\brates?\b[^.]{0,12}\b(?:fell|have fallen|are falling|came down)\b")
+_RAISED = (r"\b(?:raised|lifted|hiked|increased)\b[^.]{0,20}\b(?:rates?|borrowing costs)\b",
+           r"\brates?\b[^.]{0,12}\b(?:rose|have risen|are rising|climbed|went up)\b")
+_FIRMER = (r"\brupee\b[^.]{0,20}\b(?:strengthened|gained|firmed|rose|climbed|grown stronger|grew stronger|become stronger)\b",)
+_SOFTER = (r"\brupee\b[^.]{0,20}\b(?:weakened|slipped|slid|fell|lost|dropped|grown weaker|grew weaker|become weaker)\b",)
+_CAME = (r"\bforeign (?:investors|funds|buyers|money)\b[^.]{0,20}\b(?:were net buyers|recorded net buying|returned|poured|came back)\b",)
+_LEFT = (r"\bforeign (?:investors|funds|sellers|money)\b[^.]{0,20}\b(?:were net sellers|recorded net selling|left|fled|pulled)\b",)
+CONTRADICTS = {("fed_rate", "rising"): _HELD + _CUT, ("fed_rate", "falling"): _HELD + _RAISED,
+               ("fed_rate", "steady"): _RAISED + _CUT, ("rupee", "stronger"): _SOFTER, ("rupee", "weaker"): _FIRMER,
+               ("rupee", "steady"): _FIRMER + _SOFTER, ("foreign_flows", "inflow"): _LEFT,
+               ("foreign_flows", "outflow"): _CAME, ("foreign_flows", "steady"): _CAME + _LEFT}
+# The same story may tell an earlier turn ("it cut rates last year, then raised them twice"), as long
+# as it also says what is true now.
+TRUE_NOW = {("fed_rate", "rising"): _RAISED, ("fed_rate", "falling"): _CUT, ("rupee", "stronger"): _FIRMER,
+            ("rupee", "weaker"): _SOFTER, ("foreign_flows", "inflow"): _CAME, ("foreign_flows", "outflow"): _LEFT}
+PROMISE = re.compile(r"\b(?:Fed|central bank|policymakers)\b[^.]{0,20}\b(?:plans?|planned|planning|intends?|promis\w+|decided)\b", re.I)
 
 
 def load_config(path=None):
@@ -142,8 +163,8 @@ def direction_of(trend, points, as_of):
     return "inflow" if last > 0 else "outflow" if last < 0 else "steady"
 
 
-def _forecast(block, trend, today, last):
-    """The published forecast, without points that are already in the past, and where it points."""
+def _forecast(block, today):
+    """The published forecast, without points that are already in the past."""
     points = []
     for p in block["points"]:
         when = _iso(p["date"], "forecast date")
@@ -156,14 +177,10 @@ def _forecast(block, trend, today, last):
     if not points:
         return {"available": False, "reason": "The last forecast we hold (%s) covers dates that have passed. "
                                               "A newer one has not been added yet." % block["source"]}
-    furthest, nearest = points[-1]["value"], points[0]["value"]
-    margin = 0.1 if trend == "fed_rate" else last * RUPEE_FLAT_PCT / 100
-    word = lambda v: "higher" if v > last + margin else "lower" if v < last - margin else "about the same"  # noqa: E731
     return {"available": True, "kind": block["kind"], "who": block["who"], "detail": block["detail"],
             "published": _iso(block["published"], "published").isoformat(),
             "newer_due": today > _iso(block["check_by"], "check_by"),
-            "source": block["source"], "url": block["url"], "points": points,
-            "next": word(nearest), "later": word(furthest)}
+            "source": block["source"], "url": block["url"], "points": points}
 
 
 def _when(point):
@@ -238,7 +255,7 @@ def build_trends(cfg, today, folder=None):
                 rows = read_series(sid, folder)
                 points, as_of = make(rows), rows[-1][0]
                 actual = {"source": source, "url": "https://fred.stlouisfed.org/series/" + sid, "kind": "official"}
-                forecast = _forecast(block["forecast"], trend, today, points[-1]["value"])
+                forecast = _forecast(block["forecast"], today)
             else:
                 points = flow_points(block["months"])
                 as_of = date.fromisoformat(points[-1]["date"])
@@ -315,7 +332,8 @@ def build_assets(cfg, trends):
 EFFECT_WORDS = {"helps": "has tended to support it", "weighs": "has tended to hold it back",
                 "none": "no clear link"}
 STATE_WORDS = {
-    "rising": "the last move was up", "falling": "the last move was down", "steady": "little changed",
+    "rising": "the Fed RAISED its rate at its most recent move", "steady": "little changed",
+    "falling": "the Fed CUT its rate at its most recent move",
     "stronger": "the rupee has become stronger against the dollar",
     "weaker": "the rupee has become weaker against the dollar",
     "inflow": "foreign investors were net buyers of Indian shares in the latest month",
@@ -329,10 +347,13 @@ def _path_words(trend):
         words = ["net buying" if v > 0 else "net selling" for v in values]
         big = max(range(len(values)), key=lambda i: abs(values[i]))
         words[big] += " (the largest of these months)"
+        pairs = list(zip(trend["points"], words))
     else:
-        words = ["start"] + ["up" if b > a else "down" if b < a else "unchanged"
-                             for a, b in zip(values, values[1:])]
-    return [{"when": p["label"], "what": w} for p, w in zip(trend["points"], words)]
+        up, down = ("Fed raised", "Fed cut") if trend["id"] == "fed_rate" else ("rupee weaker", "rupee stronger")
+        near = 0.001 * abs(values[-1])
+        pairs = [(p, up if b - a > near else down if a - b > near else "about the same")
+                 for p, a, b in zip(trend["points"][1:], values, values[1:])]
+    return [{"when": p["label"], "what": w} for p, w in pairs]
 
 
 def _soon(day, today):
@@ -356,7 +377,7 @@ def _forecast_words(trend, today):
         return names[0] if value > base + margin else names[1] if value < base - margin else names[2]
     near = [p for p in forecast["points"] if (date.fromisoformat(p["date"]) - today).days <= NEAR_DAYS]
     point = (near or forecast["points"][:1])[-1]
-    text = "%s expect %s than now %s" % (forecast["who"].replace("43 ", ""), against(point["value"], now),
+    text = "%s expect %s than now %s" % (forecast["who"], against(point["value"], now),
                                          _soon(date.fromisoformat(point["date"]), today))
     if last is not point and against(last["value"], point["value"]) != names[2]:
         text += ", then " + against(last["value"], point["value"]) + " in the years after that"
@@ -364,7 +385,7 @@ def _forecast_words(trend, today):
 
 
 def digest(trends, assets, today):
-    return {"trends": [{"id": t["id"], "name": t["title"], "state": STATE_WORDS[t["direction"]],
+    return {"trends": [{"id": t["id"], "name": t["title"], "direction": t["direction"], "state": STATE_WORDS[t["direction"]],
                         "path": _path_words(t), "forecast": _forecast_words(t, today)} for t in trends],
             "assets": [{"id": a["id"], "name": a["name"],
                         "tendencies": {t: EFFECT_WORDS[e] for t, e in a["effects"].items()},
@@ -379,6 +400,8 @@ def prompt(facts):
         "exporters' earnings. Use ONLY the JSON facts and ordinary textbook cause and effect. Say "
         "'the rupee', 'India', 'the US' and 'the Fed' plainly; never write domestic, home currency, "
         "local currency, base case or date shown. "
+        "The state of each trend is a fact: never say the opposite, and never say the Fed plans or "
+        "promises anything, because its policymakers only expect it. "
         "Every asset text says how such an asset HAS TENDED to respond and why, uses a word such as "
         "tends, often or usually, and says so when two trends pull in opposite directions. Speak of "
         "forecasts as the view of the people who made them. Rules: no digits, percentages or years in "
@@ -388,7 +411,8 @@ def prompt(facts):
         "headline (max 20 words: one full sentence with the most striking contrast in the facts, not a "
         "general remark), story (max 95 words: what happened, how the three trends push on each other, "
         "and where they disagree), trends (object with the keys of the trends given, each max 40 words: "
-        "do not repeat the direction, explain what it changes in ordinary life and markets), assets "
+        "do not repeat the direction, explain what it changes in ordinary life and markets, with a word "
+        "such as tends, often or can), assets "
         "(object with the ids of the assets given, each max 32 words), watch (array of exactly 3 "
         "strings, max 20 words each: what could change the picture and why it matters).")
     return [{"role": "system", "content": system},
@@ -399,6 +423,7 @@ def check_answer(answer, facts):
     """Accept the AI's explanation only when it has exactly the expected shape and is clean."""
     if not isinstance(answer, dict) or set(answer) != FIELDS:
         raise ValueError("missing or extra field")
+    states = [(t["id"], t["direction"]) for t in facts["trends"]]
 
     def clean(text, label, limit):
         text = _check_text(text, ["S&P 500", "Nifty 50"], label)
@@ -407,6 +432,14 @@ def check_answer(answer, facts):
         found = PUSH.search(text)
         if found:
             raise ValueError("%s sounds like advice (%s)" % (label, found.group(0).lower()))
+        if PROMISE.search(text):
+            raise ValueError(label + " presents a forecast as a plan")
+        for trend, state in states:
+            told = any(re.search(p, text, re.I) for p in TRUE_NOW.get((trend, state), ()))
+            for pattern in CONTRADICTS.get((trend, state), ()):
+                found = re.search(pattern, text, re.I)
+                if found and not (told and pattern not in _HELD):
+                    raise ValueError("%s contradicts the figures (%s)" % (label, found.group(0)))
         if _words(text) > limit:
             raise ValueError(label + " is too long")
         return text
@@ -417,7 +450,7 @@ def check_answer(answer, facts):
         if not isinstance(answer[key], dict) or set(answer[key]) != set(ids):
             raise ValueError(key + " must cover each one given")
         result[key] = {i: clean(answer[key][i], i, limit) for i in ids}
-    for i, text in result["assets"].items():
+    for i, text in [*result["trends"].items(), *result["assets"].items()]:
         if not HEDGE.search(text):
             raise ValueError(i + " is not worded as a tendency")
     watch = answer["watch"]
