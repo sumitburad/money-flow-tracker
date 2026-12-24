@@ -63,6 +63,16 @@ Three more additive blocks in the feed (`regime`, `calendar`, `market_news`). Th
 
 `scripts/sync_site.py` builds `docs/feed/v1/recent.json` (copied to `frontend/`) with `backend/recent_trend.py` from the dated feeds in `data/feed/v1/daily/`: one entry per market session (the newest run of a session wins) with the risk-tone labels and each group's week and month verdict for the last 30 sessions, the changes since the previous session, verdict streaks per group, and items with the same week signal in at least 6 of the last 10 sessions. Words, categories and counts of sessions only; unknown words are replaced with `not_enough_data`. It is a separate file, not part of the feed contract (schema `recent-1`), and building it can never stop a run. `scripts/check_published_data.py` checks that its two copies match and that it is for the same trading day as the feed (a weekend snapshot belongs to the Friday before).
 
+## The big trends (2026-12-24)
+
+`macro_trends` in `feed/v1/latest.json` (schema `macro-trends-1`) holds the last few real points of three trends, a published forecast where one exists, and how each kind of asset has tended to respond. The page draws it under "The big trends behind your money", and other readers of the feed can use the same block.
+
+- **Fed rate**: the last five settings of the target range, read from `DFF`; forecast = the Fed policymakers' own median projection.
+- **Rupees per dollar**: month-end readings from `DEXINUS`; forecast = the median of the RBI's Survey of Professional Forecasters, with its lowest and highest answer.
+- **Foreign investors in Indian shares**: monthly net totals typed in from press reports of the depository figures. NSDL's terms do not allow its site to be copied, so nothing reads it. No published consensus exists, and the page says so.
+
+Real points and forecasts are separate lists and are drawn with different marks. Directions and the helps / weighs tags are fixed rules (`backend/macro_trends.py`, `config/macro_trends.yaml`); there is no net score. The AI gets the facts in words, without figures, and its text is used only if it has no figures, advice or prediction and speaks of each asset as a tendency. Otherwise rule-written text is shown and labelled. The whole step is optional: if it fails, the refresh goes on without it.
+
 ## Reliability
 
 - Every web request goes through one shared client (`backend/net.py`): three tries with growing waits, `Retry-After` honoured, and a host is skipped for the rest of the run after two fully failed calls.

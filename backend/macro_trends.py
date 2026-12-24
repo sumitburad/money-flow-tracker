@@ -36,6 +36,7 @@ DIRECTIONS = {"fed_rate": ("rising", "falling", "steady"),
               "rupee": ("stronger", "weaker", "steady"),
               "foreign_flows": ("inflow", "outflow", "steady")}
 RUPEE_FLAT_PCT = 1.0        # a smaller change over the points shown is called steady
+AI_SECONDS = 150            # after this no further AI is asked
 FED_STEADY_DAYS = 200       # no change for this long is called steady
 MAX_ACTUAL_AGE_DAYS = {"fed_rate": 12, "rupee": 21, "foreign_flows": 50}
 NOTICE = ("Forecasts are other people's views, shown with their name and date. The notes on assets "
@@ -247,6 +248,8 @@ def build_trends(cfg, today, folder=None):
                 forecast = {"available": False, "reason": block["no_forecast"]}
             if len(points) < 2 or as_of > today:
                 raise ValueError("too few points or a date in the future")
+            if trend == "fed_rate":
+                actual["detail"] = "The Fed sets a range, and the line shows the middle of it."
             title, unit, why = TITLES[trend]
             direction = direction_of(trend, points, as_of)
             trends.append({"id": trend, "title": title, "unit": unit, "why": why, "points": points,
@@ -254,9 +257,45 @@ def build_trends(cfg, today, folder=None):
                            "stale": (today - as_of).days > MAX_ACTUAL_AGE_DAYS[trend],
                            "actual": actual, "forecast": forecast,
                            "reading": _reading(trend, direction, points, forecast)})
+            trends[-1]["if_right"] = if_right(cfg, trends[-1], today)
         except Exception as exc:
             problems.append("%s: %s" % (trend, type(exc).__name__))
     return trends, problems
+
+
+NEAR_DAYS = 380             # "the near future": the last forecast point within about a year
+AHEAD = {"fed_rate": {"higher": "rising", "lower": "falling"},
+         "rupee": {"higher": "weaker", "lower": "stronger"}}
+SHORT = {"indian_shares": "Indian shares", "us_shares": "US shares held from India", "bonds": "bonds",
+         "gold": "gold priced in rupees", "us_dollar": "the dollar", "crypto": "crypto"}
+
+
+def _join(names):
+    return names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
+
+
+def if_right(cfg, trend, today):
+    """What the published forecast would tend to mean over the next year, if it proves right."""
+    forecast = trend["forecast"]
+    if not forecast["available"]:
+        return None
+    near = [p for p in forecast["points"] if (date.fromisoformat(p["date"]) - today).days <= NEAR_DAYS]
+    point, now = (near or forecast["points"][:1])[-1], trend["points"][-1]["value"]
+    margin = 0.1 if trend["id"] == "fed_rate" else now * RUPEE_FLAT_PCT / 100
+    move = "higher" if point["value"] > now + margin else "lower" if point["value"] < now - margin else None
+    what = {("fed_rate", "higher"): "US rates would be higher", ("fed_rate", "lower"): "US rates would be lower",
+            ("rupee", "higher"): "the rupee would be weaker", ("rupee", "lower"): "the rupee would be stronger",
+            ("fed_rate", None): "US rates would be about where they are",
+            ("rupee", None): "the rupee would be about where it is"}[trend["id"], move]
+    text = "%s by %s." % (what, _when(point))
+    if move:
+        effects = {e: [SHORT[a["id"]] for a in cfg["assets"]
+                       if a[trend["id"]].get(AHEAD[trend["id"]][move]) == e] for e in EFFECTS}
+        parts = [verb + " " + _join(effects[e]) for e, verb in (("helps", "support"), ("weighs", "hold back"))
+                 if effects[e]]
+        if parts:
+            text += " In the past that has tended to " + " and to ".join(parts) + "."
+    return text
 
 
 def build_assets(cfg, trends):
@@ -296,22 +335,37 @@ def _path_words(trend):
     return [{"when": p["label"], "what": w} for p, w in zip(trend["points"], words)]
 
 
-def _forecast_words(trend):
+def _soon(day, today):
+    """A forecast date in words, because the AI's text may hold no figures."""
+    year = {0: "this year", 1: "next year"}.get(day.year - today.year, "the years after that")
+    if day.year - today.year > 1:
+        return "in " + year
+    return "by the end of " + (year if day.month == 12 else day.strftime("%B ") + year)
+
+
+def _forecast_words(trend, today):
     forecast = trend["forecast"]
     if not forecast["available"]:
-        return "no published consensus forecast"
-    what = "the rate" if trend["id"] == "fed_rate" else "the number of rupees for one dollar"
-    text = "%s see %s %s than now at the first date and %s at the last date shown" % (
-        forecast["who"], what, forecast["next"], forecast["later"])
-    text = text.replace("about the same than now", "about the same as now")
-    if trend["id"] == "rupee":
-        text += " (higher means a weaker rupee)"
-    return text
+        return "nobody publishes a consensus forecast for this"
+    now, last = trend["points"][-1]["value"], forecast["points"][-1]
+    margin = 0.1 if trend["id"] == "fed_rate" else now * RUPEE_FLAT_PCT / 100
+    names = {"fed_rate": ("a higher rate", "a lower rate", "a similar rate"),
+             "rupee": ("a weaker rupee", "a stronger rupee", "a similar rupee")}[trend["id"]]
+
+    def against(value, base):
+        return names[0] if value > base + margin else names[1] if value < base - margin else names[2]
+    near = [p for p in forecast["points"] if (date.fromisoformat(p["date"]) - today).days <= NEAR_DAYS]
+    point = (near or forecast["points"][:1])[-1]
+    text = "%s expect %s than now %s" % (forecast["who"].replace("43 ", ""), against(point["value"], now),
+                                         _soon(date.fromisoformat(point["date"]), today))
+    if last is not point and against(last["value"], point["value"]) != names[2]:
+        text += ", then " + against(last["value"], point["value"]) + " in the years after that"
+    return re.sub(r"\bsimilar (\w+) than now", r"similar \1 to now", re.sub(r"\d+ ", "", text))
 
 
-def digest(trends, assets):
+def digest(trends, assets, today):
     return {"trends": [{"id": t["id"], "name": t["title"], "state": STATE_WORDS[t["direction"]],
-                        "path": _path_words(t), "forecast": _forecast_words(t)} for t in trends],
+                        "path": _path_words(t), "forecast": _forecast_words(t, today)} for t in trends],
             "assets": [{"id": a["id"], "name": a["name"],
                         "tendencies": {t: EFFECT_WORDS[e] for t, e in a["effects"].items()},
                         "background": a["because"]} for a in assets]}
@@ -319,20 +373,24 @@ def digest(trends, assets):
 
 def prompt(facts):
     system = (
-        "You explain three big money trends to ordinary Indian investors on a public learning page. "
-        "Write warm, clear, lively English with short sentences and no jargon; explain any term you "
-        "need. Use ONLY the JSON facts. Say what has happened, what it means and how the published "
-        "forecasts see it, naming who made them (they are other people's views and can be wrong). "
-        "For each asset, explain how such an asset HAS TENDED to respond and why, using its "
-        "tendencies and background; always use a word such as tends, often or usually, and mention "
-        "it when two trends pull in opposite directions. Rules: write no digits, percentages or "
-        "years in figures; no advice, no targets, no predictions of your own; never say buy, sell, "
-        "should, must, will, you, avoid, consider, attractive or opportunity (say 'net buying' or "
-        "'net selling' for flows); name no company, fund or stock. Return ONE JSON object with "
-        "exactly these keys: headline (max 22 words), story (max 95 words: how the three trends fit "
-        "together), trends (object with the keys of the trends given, each max 42 words: what it "
-        "means), assets (object with the ids of the assets given, each max 32 words), watch (array "
-        "of at most 3 strings, max 22 words each: what could change the picture).")
+        "You explain three big money trends to ordinary Indian savers on a public learning page, like a "
+        "wise friend who makes economics click. Use lively, plain English: short sentences, active "
+        "verbs, correct grammar, everyday effects such as fuel, foreign travel, study abroad, loans or "
+        "exporters' earnings. Use ONLY the JSON facts and ordinary textbook cause and effect. Say "
+        "'the rupee', 'India', 'the US' and 'the Fed' plainly; never write domestic, home currency, "
+        "local currency, base case or date shown. "
+        "Every asset text says how such an asset HAS TENDED to respond and why, uses a word such as "
+        "tends, often or usually, and says so when two trends pull in opposite directions. Speak of "
+        "forecasts as the view of the people who made them. Rules: no digits, percentages or years in "
+        "figures; no advice, no targets, no predictions of your own; never say buy, sell, should, must, "
+        "will, you, avoid, consider, attractive or opportunity (say 'net buying' or 'net selling' for "
+        "flows); name no company, fund or stock. Return ONE JSON object with exactly these keys: "
+        "headline (max 20 words: one full sentence with the most striking contrast in the facts, not a "
+        "general remark), story (max 95 words: what happened, how the three trends push on each other, "
+        "and where they disagree), trends (object with the keys of the trends given, each max 40 words: "
+        "do not repeat the direction, explain what it changes in ordinary life and markets), assets "
+        "(object with the ids of the assets given, each max 32 words), watch (array of exactly 3 "
+        "strings, max 20 words each: what could change the picture and why it matters).")
     return [{"role": "system", "content": system},
             {"role": "user", "content": json.dumps(facts, ensure_ascii=True)}]
 
@@ -423,10 +481,14 @@ def build_macro_trends(now, *, cfg=None, folder=None, http=requests, env=None, s
         if not trends:
             return None, health
         assets = build_assets(cfg, trends)
-        facts = digest(trends, assets)
+        facts = digest(trends, assets, today)
         text, method, provider, model = rules_text(trends, assets), "rules_only", None, None
-        found = ask_ai(prompt(facts), lambda answer: check_answer(answer, facts),
-                       env=os.environ if env is None else env, http=http, sleep=sleep, health=health, first=first)
+        try:
+            found = ask_ai(prompt(facts), lambda answer: check_answer(answer, facts), seconds=AI_SECONDS,
+                           env=os.environ if env is None else env, http=http, sleep=sleep, health=health, first=first)
+        except Exception as exc:      # the charts do not depend on the AI
+            found = None
+            health["reasons"].append("AI step failed: " + type(exc).__name__)
         if found:
             text, provider, model, _asked = found
             method = "ai_validated"
