@@ -55,8 +55,8 @@ class Http:
 
 GOOD = {"headline": "US rates are up, the rupee is firmer and foreign money is back.",
         "story": "Foreign investors returned to Indian shares while the rupee gained ground.",
-        "trends": {"fed_rate": "Dollars cost more to borrow.", "rupee": "Imports tend to get cheaper.",
-                   "foreign_flows": "More money came in than left."},
+        "trends": {"fed_rate": "Dollars tend to cost more to borrow.", "rupee": "Imports tend to get cheaper.",
+                   "foreign_flows": "Such inflows tend to support large companies."},
         "assets": {a: "It has tended to react to these trends in different ways."
                    for a in ("indian_shares", "us_shares", "bonds", "gold", "us_dollar", "crypto")},
         "watch": ["The next meeting of the US central bank."]}
@@ -96,10 +96,10 @@ def test_a_rate_that_has_not_moved_for_long_is_called_steady():
 
 def test_forecasts_stay_apart_name_their_maker_and_drop_dates_that_have_passed(folder):
     cfg = mt.load_config()
-    forecast = mt._forecast(cfg["rupee"]["forecast"], "rupee", date(2027, 2, 20), 92.3)
+    forecast = mt._forecast(cfg["rupee"]["forecast"], date(2027, 2, 20))
     assert [p["label"] for p in forecast["points"]] == ["End Mar", "End Jun", "End Sep"]
     assert forecast["newer_due"] and forecast["who"] and forecast["published"] == "2026-12-04"
-    gone = mt._forecast(cfg["rupee"]["forecast"], "rupee", date(2028, 1, 1), 92.3)
+    gone = mt._forecast(cfg["rupee"]["forecast"], date(2028, 1, 1))
     assert gone["available"] is False and "passed" in gone["reason"]
     flows = by_id(build(folder)[0])["foreign_flows"]["forecast"]
     assert flows["available"] is False and "No published consensus" in flows["reason"]
@@ -171,12 +171,32 @@ def test_a_clean_ai_answer_is_used_and_names_its_model(folder):
     ("story", "This is an attractive moment for gold.", "advice"),
     ("story", "You may want more gold.", "advice"),
     ("watch", ["a"] * 4, "short list"),
+    ("story", "The Fed kept rates steady after earlier moves.", "contradicts the figures"),
+    ("story", "The Fed raised rates in autumn and has now kept rates unchanged.", "contradicts the figures"),
+    ("story", "The Fed cut its main rate.", "contradicts the figures"),
+    ("story", "The rupee weakened over these months.", "contradicts the figures"),
+    ("headline", "Foreign investors were net sellers lately.", "contradicts the figures"),
+    ("headline", "The Fed plans higher borrowing costs.", "forecast as a plan"),
+    ("story", "Gold looks cheap.", "advice"),
     ("story", "word " * 111, "too long"),
 ])
 def test_figures_advice_and_predictions_are_refused(folder, field, text, why):
     block, health = build(folder, http=Http({**GOOD, field: text}, {**GOOD, field: text}), env=KEY)
     assert block["explanation"]["method"] == "rules_only" and why in health["reasons"][0]
     validate_macro_trends(block)
+
+
+@pytest.mark.parametrize("text", [
+    "The Fed raised rates while the rupee gained ground and foreign investors were net buyers of Indian shares.",
+    "Its policymakers expect a higher rate next year, then a lower rate in the years after that.",
+    "Forecasters expect a weaker rupee by the end of September next year.",
+    "Risky assets often do better when money is cheap.",
+    "The Fed cut rates late last year, then raised rates twice this autumn and winter.",
+    "Foreign investors were net sellers in autumn, then foreign money returned in force.",
+    "A sudden turn to net selling could weaken the rupee."])
+def test_true_sentences_are_not_mistaken_for_contradictions(folder, text):
+    block, health = build(folder, http=Http({**GOOD, "story": text}), env=KEY)
+    assert health["method"] == "ai_validated", health["reasons"]
 
 
 def test_an_asset_must_be_described_as_a_tendency_and_none_may_be_missing(folder):
@@ -226,6 +246,17 @@ def test_slow_ais_cannot_use_up_the_refresh(folder):
     assert ask_ai([], refuse, env=env, http=http, sleep=None, health=health, seconds=150,
                   clock=lambda: next(ticks)) is None
     assert len(http.sent) == 1 and "time set aside" in health["reasons"][-1]
+
+
+def test_the_ai_hears_the_forecasts_in_words(folder):
+    cfg = mt.load_config()
+    trends, _ = mt.build_trends(cfg, TODAY, folder)
+    said = {t["id"]: mt._forecast_words(t, TODAY) for t in trends}
+    assert said["fed_rate"] == ("the Fed's own policymakers expect a higher rate than now by the end of next year, "
+                                "then a lower rate in the years after that")
+    assert said["rupee"] == ("forecasters asked by the Reserve Bank of India expect a weaker rupee than now "
+                             "by the end of September next year")
+    assert said["foreign_flows"] == "nobody publishes a consensus forecast for this"
 
 
 def test_indian_grouping():
