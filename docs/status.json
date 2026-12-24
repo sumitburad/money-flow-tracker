@@ -1,49 +1,81 @@
 {
-  "as_of_ist": "2026-12-24T19:48:16.237590+05:30",
+  "as_of_ist": "2026-12-25T05:15:04.773163+05:30",
   "run_slot": "primary",
-  "completed_at_utc": "2026-12-24T14:22:49.279278+00:00",
+  "completed_at_utc": "2026-12-24T23:50:39.953720+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
   "rebuilt_days": {
+    "nifty50": [
+      "2026-12-24"
+    ],
+    "niftybank": [
+      "2026-12-24"
+    ],
+    "niftyit": [
+      "2026-12-24"
+    ],
+    "nifty500": [
+      "2026-12-24"
+    ],
     "niftymid": [
       "2026-12-18",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-24"
     ],
     "niftysmall": [
       "2026-12-18",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-24"
+    ],
+    "hongkong": [
+      "2026-12-24"
+    ],
+    "japan": [
+      "2026-12-24"
+    ],
+    "indiavix": [
+      "2026-12-24"
     ],
     "niftybees": [
       "2026-12-18",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-24"
     ],
     "bankbees": [
       "2026-12-18",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-24"
     ],
     "itbees": [
       "2026-12-18",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-24"
     ],
     "psubnkbees": [
       "2026-12-18",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-24"
     ],
     "infrabees": [
       "2026-12-18",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-24"
     ],
     "goldbees": [
       "2026-12-18",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-24"
     ]
   },
   "status": "degraded",
   "items_configured": 73,
   "price_proxies_current": 73,
   "macro_series_available": 11,
-  "macro_series_current": 11,
-  "macro_series_stale": [],
+  "macro_series_current": 9,
+  "macro_series_stale": [
+    "DGS10",
+    "DGS2"
+  ],
   "macro_series_unavailable": [
     "PBOC_TOTAL_ASSETS",
     "RBI_SYSTEM_LIQUIDITY"
@@ -94,25 +126,32 @@
   "institutional_flow_status": "not_configured",
   "ai_classification": {
     "model_configured": true,
-    "model_calls": 6,
+    "model_calls": 8,
     "model_classified": 15,
     "rule_fallback": 15,
-    "rejected_model_responses": 3,
+    "rejected_model_responses": 5,
     "providers_used": [
       "gemini"
     ],
     "empty_reply_retries": 0,
     "models_seen": [
+      "gemini-3.5-flash-lite",
       "gemini-3.5-flash"
     ],
     "failure_reasons": [
-      "gemini: no answer within 75 seconds (x2)",
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+      "gemini: HTTP 429 (busy, or the daily free limit is used up): You exceeded your current quota, please check your plan and billing details. For mor... (x3)",
+      "gemini: no answer within 75 seconds (x2)"
     ],
     "model_results": [
       {
+        "model": "gemini-3.5-flash-lite",
+        "accepted": 10,
+        "rejected": 0,
+        "empty": 0
+      },
+      {
         "model": "gemini-3.5-flash",
-        "accepted": 15,
+        "accepted": 5,
         "rejected": 0,
         "empty": 0
       }
@@ -121,22 +160,28 @@
     "no_ai_is_not_model_inference": false
   },
   "flow_windows": {
-    "items_with_signal": 54,
+    "items_with_signal": 48,
     "items_in_rotation": 61,
     "items_without_volume": [
       "nifty50",
       "niftybank",
       "niftyit",
       "nifty500",
+      "niftymid",
       "hongkong",
       "japan",
+      "uk",
       "dollar",
       "usdinr",
       "eurusd",
       "usdjpy",
       "usdcny",
       "gbpusd",
-      "platinum"
+      "platinum",
+      "niftybees",
+      "bankbees",
+      "psubnkbees",
+      "infrabees"
     ]
   },
   "regime": {
@@ -152,6 +197,14 @@
   "missing": [],
   "errors": [
     {
+      "source": "macro_stale:DGS2",
+      "error": "Last observation 2026-12-22; permitted 2 weekday sessions (exchange holidays require review)"
+    },
+    {
+      "source": "macro_stale:DGS10",
+      "error": "Last observation 2026-12-22; permitted 2 weekday sessions (exchange holidays require review)"
+    },
+    {
       "source": "institutional_flows",
       "error": "Authorized NSE broker feed or final NSDL access unavailable"
     }
@@ -163,7 +216,7 @@
     "status": "ok",
     "fred": {
       "status": "ok",
-      "rows_seen": 247,
+      "rows_seen": 216,
       "unmatched_releases": [
         "cpi",
         "pce",
@@ -193,8 +246,8 @@
     "from_listed_publishers": 400,
     "kept": 36,
     "company_stories": 14,
-    "seconds": 9.4,
-    "slowest_answer_seconds": 0.2,
+    "seconds": 10.5,
+    "slowest_answer_seconds": 0.4,
     "errors": [],
     "advisories": [],
     "feeds": {
@@ -220,7 +273,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 30
+          "usable": 27
         },
         {
           "id": "cnbc_economy",
@@ -234,7 +287,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 7
+          "usable": 5
         },
         {
           "id": "wsj_markets",
@@ -248,7 +301,7 @@
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 40,
-          "usable": 30
+          "usable": 28
         },
         {
           "id": "wsj_economy",
@@ -283,7 +336,7 @@
           "publisher": "BusinessLine",
           "status": "ok",
           "items": 60,
-          "usable": 30
+          "usable": 29
         },
         {
           "id": "mint_markets",
@@ -302,8 +355,9 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 119,
-      "same_headline_again": 21
+      "older_than_limit": 126,
+      "same_headline_again": 20,
+      "unusable_headline": 1
     },
     "top_other_sites": []
   },
@@ -314,7 +368,7 @@
     ],
     "rejected_answers": 2,
     "reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "gemini: HTTP 429 (busy, or the daily free limit is used up): You exceeded your current quota, please check your plan and billing details. For mor...",
       "gemini: HTTP 429 (busy, or the daily free limit is used up): You exceeded your current quota, please check your plan and billing details. For mor..."
     ],
     "ai_configured": true,
@@ -328,14 +382,14 @@
     ],
     "model_results": [
       {
-        "model": "gemini-3.5-flash",
-        "accepted": 15,
+        "model": "gemini-3.5-flash-lite",
+        "accepted": 11,
         "rejected": 0,
         "empty": 0
       },
       {
-        "model": "gemini-3.5-flash-lite",
-        "accepted": 1,
+        "model": "gemini-3.5-flash",
+        "accepted": 5,
         "rejected": 0,
         "empty": 0
       }

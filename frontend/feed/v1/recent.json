@@ -1055,7 +1055,7 @@
   },
   {
    "session": "2026-12-24",
-   "run_day": "2026-12-24",
+   "run_day": "2026-12-25",
    "tone": {
     "month": "mixed",
     "week": "risk_on"
@@ -1120,13 +1120,20 @@
   ],
   "week_turned_inflow": [
    {
-    "id": "yen_etf",
-    "name": "Japanese yen (ETF proxy)",
-    "from": "unclear",
+    "id": "copper",
+    "name": "Copper",
+    "from": "inflow_fading",
     "to": "inflow"
    }
   ],
-  "week_turned_outflow": []
+  "week_turned_outflow": [
+   {
+    "id": "yen_etf",
+    "name": "Japanese yen (ETF proxy)",
+    "from": "unclear",
+    "to": "outflow"
+   }
+  ]
  },
  "streaks": [
   {
