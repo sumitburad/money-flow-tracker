@@ -1,49 +1,41 @@
 {
-  "as_of_ist": "2026-12-24T14:41:28.207674+05:30",
-  "run_slot": "manual",
-  "completed_at_utc": "2026-12-24T09:17:48.980946+00:00",
+  "as_of_ist": "2026-12-24T19:48:16.237590+05:30",
+  "run_slot": "primary",
+  "completed_at_utc": "2026-12-24T14:22:49.279278+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
   "rebuilt_days": {
     "niftymid": [
       "2026-12-18",
-      "2026-12-21",
-      "2026-12-23"
+      "2026-12-21"
     ],
     "niftysmall": [
       "2026-12-18",
-      "2026-12-21",
-      "2026-12-23"
+      "2026-12-21"
     ],
     "niftybees": [
       "2026-12-18",
-      "2026-12-21",
-      "2026-12-23"
+      "2026-12-21"
     ],
     "bankbees": [
       "2026-12-18",
-      "2026-12-21",
-      "2026-12-23"
+      "2026-12-21"
     ],
     "itbees": [
       "2026-12-18",
-      "2026-12-21",
-      "2026-12-23"
+      "2026-12-21"
     ],
     "psubnkbees": [
       "2026-12-18",
-      "2026-12-21",
-      "2026-12-23"
+      "2026-12-21"
     ],
     "infrabees": [
       "2026-12-18",
-      "2026-12-21",
-      "2026-12-23"
+      "2026-12-21"
     ],
     "goldbees": [
       "2026-12-18",
-      "2026-12-21",
-      "2026-12-23"
+      "2026-12-21"
     ]
   },
   "status": "degraded",
@@ -102,32 +94,25 @@
   "institutional_flow_status": "not_configured",
   "ai_classification": {
     "model_configured": true,
-    "model_calls": 7,
+    "model_calls": 6,
     "model_classified": 15,
     "rule_fallback": 15,
-    "rejected_model_responses": 4,
+    "rejected_model_responses": 3,
     "providers_used": [
       "gemini"
     ],
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-3.5-flash-lite",
       "gemini-3.5-flash"
     ],
     "failure_reasons": [
-      "gemini: no answer within 75 seconds (x3)",
+      "gemini: no answer within 75 seconds (x2)",
       "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
     ],
     "model_results": [
       {
-        "model": "gemini-3.5-flash-lite",
-        "accepted": 5,
-        "rejected": 0,
-        "empty": 0
-      },
-      {
         "model": "gemini-3.5-flash",
-        "accepted": 10,
+        "accepted": 15,
         "rejected": 0,
         "empty": 0
       }
@@ -136,9 +121,13 @@
     "no_ai_is_not_model_inference": false
   },
   "flow_windows": {
-    "items_with_signal": 52,
+    "items_with_signal": 54,
     "items_in_rotation": 61,
     "items_without_volume": [
+      "nifty50",
+      "niftybank",
+      "niftyit",
+      "nifty500",
       "hongkong",
       "japan",
       "dollar",
@@ -147,13 +136,7 @@
       "usdjpy",
       "usdcny",
       "gbpusd",
-      "platinum",
-      "niftybees",
-      "bankbees",
-      "itbees",
-      "psubnkbees",
-      "infrabees",
-      "goldbees"
+      "platinum"
     ]
   },
   "regime": {
@@ -210,8 +193,8 @@
     "from_listed_publishers": 400,
     "kept": 36,
     "company_stories": 14,
-    "seconds": 10.6,
-    "slowest_answer_seconds": 0.3,
+    "seconds": 9.4,
+    "slowest_answer_seconds": 0.2,
     "errors": [],
     "advisories": [],
     "feeds": {
@@ -257,7 +240,7 @@
           "id": "wsj_markets",
           "publisher": "The Wall Street Journal",
           "status": "ok",
-          "items": 61,
+          "items": 60,
           "usable": 30
         },
         {
@@ -320,7 +303,7 @@
     },
     "dropped": {
       "older_than_limit": 119,
-      "same_headline_again": 22
+      "same_headline_again": 21
     },
     "top_other_sites": []
   },
@@ -329,29 +312,30 @@
     "providers_tried": [
       "gemini"
     ],
-    "rejected_answers": 1,
+    "rejected_answers": 2,
     "reasons": [
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "gemini: HTTP 429 (busy, or the daily free limit is used up): You exceeded your current quota, please check your plan and billing details. For mor..."
     ],
     "ai_configured": true,
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-3.5-flash"
+      "gemini-3.5-flash-lite"
     ],
     "asked": [
       "gemini",
-      "gemini-3.5-flash"
+      "gemini-3.5-flash-lite"
     ],
     "model_results": [
       {
-        "model": "gemini-3.5-flash-lite",
-        "accepted": 5,
+        "model": "gemini-3.5-flash",
+        "accepted": 15,
         "rejected": 0,
         "empty": 0
       },
       {
-        "model": "gemini-3.5-flash",
-        "accepted": 11,
+        "model": "gemini-3.5-flash-lite",
+        "accepted": 1,
         "rejected": 0,
         "empty": 0
       }
@@ -359,24 +343,17 @@
   },
   "macro_trends": {
     "status": "ok",
-    "method": "rules_only",
+    "method": "ai_validated",
     "providers_tried": [
-      "gemini",
-      "openrouter"
+      "gemini"
     ],
-    "rejected_answers": 4,
-    "reasons": [
-      "gemini: HTTP 429 (busy, or the daily free limit is used up): You exceeded your current quota, please check your plan and billing details. For mor...",
-      "gemini: no answer within 75 seconds",
-      "gemini: watch is too long",
-      "openrouter: HTTP 404 (no model was available): Provider returned error"
-    ],
+    "rejected_answers": 0,
+    "reasons": [],
     "ai_configured": true,
     "empty_reply_retries": 0,
     "models_seen": [
       "gemini-3.5-flash-lite"
     ],
-    "problems": [],
-    "kept_earlier_ai_text": false
+    "problems": []
   }
 }
