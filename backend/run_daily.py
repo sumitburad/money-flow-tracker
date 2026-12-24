@@ -937,10 +937,18 @@ def main():
     except Exception as exc:     # the summary is a bonus: it must never stop the refresh
         health["executive_summary"] = {"method": "failed", "reasons": [type(exc).__name__]}
     try:
-        from backend.macro_trends import build_macro_trends, published_block
+        from backend import flow_news
+        from backend.macro_trends import build_macro_trends, load_config as trends_config, published_block
+        flows_config = trends_config()["foreign_flows"]
+        try:
+            months, notes, health["foreign_flows_news"] = flow_news.update(flows_config, current)
+        except Exception as exc:     # the figures already held still show
+            months, notes = list(flow_news.held_months(flows_config).values()), []
+            health["foreign_flows_news"] = {"feeds": [], "problem": type(exc).__name__}
         # The AI that just answered is asked first, so a busy one does not cost time twice.
         block, health["macro_trends"] = build_macro_trends(
-            current, first=health["executive_summary"].get("asked"), previous=published_block())
+            current, first=health["executive_summary"].get("asked"), previous=published_block(),
+            flows=(months, notes))
         if block:
             feed["macro_trends"] = block
     except Exception as exc:
