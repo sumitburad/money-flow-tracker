@@ -72,6 +72,9 @@ CONTRADICTS = {("fed_rate", "rising"): _HELD + _CUT, ("fed_rate", "falling"): _H
 # as it also says what is true now.
 TRUE_NOW = {("fed_rate", "rising"): _RAISED, ("fed_rate", "falling"): _CUT, ("rupee", "stronger"): _FIRMER,
             ("rupee", "weaker"): _SOFTER, ("foreign_flows", "inflow"): _CAME, ("foreign_flows", "outflow"): _LEFT}
+# A word in capitals that is not on this list is a slip ("net buyers of Indian shares in SCD").
+CAPITALS_OK = {"US", "USA", "UK", "EU", "UAE", "RBI", "IT", "AI", "GDP", "FII", "FIIS", "FPI", "FPIS", "ECB",
+               "OPEC", "NRI", "NRIS", "EMI", "EMIS", "INR", "USD", "SEBI", "NSE", "BSE", "TV", "OK", "S", "P", "A", "I"}
 PROMISE = re.compile(r"\b(?:Fed|central bank|policymakers)\b[^.]{0,20}\b(?:plans?|planned|planning|intends?|promis\w+|decided)\b", re.I)
 
 
@@ -434,6 +437,9 @@ def check_answer(answer, facts):
         found = PUSH.search(text)
         if found:
             raise ValueError("%s sounds like advice (%s)" % (label, found.group(0).lower()))
+        stray = [w for w in re.findall(r"\b[A-Z]{1,}s?\b", text) if w.upper() not in CAPITALS_OK]
+        if stray:
+            raise ValueError("%s has an unexplained word in capitals (%s)" % (label, stray[0]))
         if PROMISE.search(text):
             raise ValueError(label + " presents a forecast as a plan")
         for trend, state in states:
