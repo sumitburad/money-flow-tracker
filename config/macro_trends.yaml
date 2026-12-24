@@ -1,0 +1,96 @@
+version: 1
+# The "Big trends" section: the Fed's rate, the rupee and foreign investors' flows.
+#
+# The actual Fed rate and rupee come from the official history files, which update by themselves.
+# Three things here are typed in by hand, because no free source may be read automatically:
+#   - the Fed's own projections (new every March, June, September and December),
+#   - the RBI's survey of forecasters (new every two months, on the day of the RBI's rate decision),
+#   - foreign investors' monthly flows (new every month; NSDL's terms do not allow its site to be
+#     copied, so these are the monthly totals as the press reported them).
+# After "check_by" the page itself says that a newer figure should be out.
+
+fed_rate:
+  forecast:
+    kind: policymakers
+    who: "the Fed's own policymakers"
+    detail: "Middle projection of the Fed's policymakers for the end of each year. It is their view, not a promise and not a survey of economists."
+    published: 2026-12-09
+    check_by: 2027-03-19
+    source: "US Federal Reserve, projections of 9 December 2026"
+    url: "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+    points:                       # median, then the central range (without the three highest and lowest)
+      - {date: 2027-12-31, label: "End 2027", value: 4.6, low: 4.6, high: 4.9}
+      - {date: 2028-12-31, label: "End 2028", value: 4.1, low: 3.9, high: 4.6}
+      - {date: 2029-12-31, label: "End 2029", value: 3.6, low: 3.4, high: 3.9}
+
+rupee:
+  forecast:
+    kind: consensus
+    who: "43 forecasters asked by the Reserve Bank of India"
+    detail: "Middle forecast for the end of each quarter, with the lowest and highest answer."
+    published: 2026-12-04
+    check_by: 2027-02-12
+    source: "Reserve Bank of India, Survey of Professional Forecasters, 103rd round (November 2026)"
+    url: "https://www.rbi.org.in"  # the RBI asks that links go to its home page
+    points:
+      - {date: 2026-12-31, label: "End Dec", value: 93.5, low: 90.9, high: 96.3}
+      - {date: 2027-03-31, label: "End Mar", value: 94.0, low: 90.6, high: 97.0}
+      - {date: 2027-06-30, label: "End Jun", value: 95.0, low: 90.9, high: 98.5}
+      - {date: 2027-09-30, label: "End Sep", value: 95.6, low: 91.6, high: 99.0}
+
+foreign_flows:
+  check_by: 2027-01-05
+  source: "Depository figures (NSDL), as reported by the press"
+  detail: "Net purchases of Indian shares by foreign portfolio investors, in crore rupees. Shares only, not bonds. Monthly totals of confirmed trades, not the exchanges' provisional daily figure."
+  months:                         # to: the last day a part-month covers
+    - {month: 2026-08, value: 29631, reported_by: "Free Press Journal, 1 Nov 2026",
+       url: "https://www.freepressjournal.in/business/fpis-withdraw-34843-crore-from-indian-equities-in-october-turn-net-buyers-in-final-week"}
+    - {month: 2026-09, value: -35861, reported_by: "BW Businessworld, 24 Dec 2026",
+       url: "https://www.businessworld.in/article/fpis-pump-record-rs-1-56-lakh-crore-into-equities-in-nov-639744"}
+    - {month: 2026-10, value: -34843, reported_by: "BW Businessworld, 24 Dec 2026",
+       url: "https://www.businessworld.in/article/fpis-pump-record-rs-1-56-lakh-crore-into-equities-in-nov-639744"}
+    - {month: 2026-11, value: 156489, reported_by: "BW Businessworld, 24 Dec 2026",
+       url: "https://www.businessworld.in/article/fpis-pump-record-rs-1-56-lakh-crore-into-equities-in-nov-639744"}
+    - {month: 2026-12, value: 30684, to: 2026-12-18, reported_by: "News Orbiter, 20 Dec 2026",
+       url: "https://www.newsorbiter.com/fpis-infuse-30684-crore-indian-equities-december-2026-debt-outflows/"}
+  no_forecast: "No published consensus was found for foreign flows. The RBI's survey does not ask about them, news-agency polls cover the rupee and share indexes, and brokers give single opinions, so nothing is drawn here."
+
+# How each kind of asset has TENDED to respond in the past. A general pattern, never a forecast.
+# helps = has tended to support it, weighs = has tended to hold it back, none = no clear link.
+assets:
+  - id: indian_shares
+    name: "Indian shares"
+    fed_rate: {rising: weighs, falling: helps}
+    rupee: {stronger: helps, weaker: weighs}
+    foreign_flows: {inflow: helps, outflow: weighs}
+    because: "Foreign money tends to like steady US rates and a steady rupee, and its buying or selling moves large Indian companies most. Exporters such as IT firms often do the opposite, because a weaker rupee lifts what they earn in dollars."
+  - id: us_shares
+    name: "US shares (held from India)"
+    fed_rate: {rising: weighs, falling: helps}
+    rupee: {stronger: weighs, weaker: helps}
+    foreign_flows: {inflow: none, outflow: none}
+    because: "Higher US rates tend to press on share prices, growth companies most. For someone counting in rupees, a stronger rupee also tends to trim what US shares are worth."
+  - id: bonds
+    name: "Bonds"
+    fed_rate: {rising: weighs, falling: helps}
+    rupee: {stronger: helps, weaker: weighs}
+    foreign_flows: {inflow: none, outflow: none}
+    because: "When rates rise, bonds already in the market tend to lose value, and long ones lose most. New bonds then pay more. A steady rupee tends to make Indian bonds easier for foreigners to hold."
+  - id: gold
+    name: "Gold (priced in rupees)"
+    fed_rate: {rising: weighs, falling: helps}
+    rupee: {stronger: weighs, weaker: helps}
+    foreign_flows: {inflow: none, outflow: none}
+    because: "Gold pays no interest, so it has often struggled when rates rise. Its rupee price also tends to slip when the rupee firms, though worry in markets can outweigh both."
+  - id: us_dollar
+    name: "US dollar against the rupee"
+    fed_rate: {rising: helps, falling: weighs}
+    rupee: {stronger: weighs, weaker: helps}
+    foreign_flows: {inflow: weighs, outflow: helps}
+    because: "Higher US rates tend to draw money to the dollar. Foreign buying of Indian shares works the other way, because that money has to be changed into rupees."
+  - id: crypto
+    name: "Bitcoin and other crypto"
+    fed_rate: {rising: weighs, falling: helps}
+    rupee: {stronger: none, weaker: none}
+    foreign_flows: {inflow: none, outflow: none}
+    because: "Crypto has often behaved like a risky asset, doing better when money is cheap and worse when rates rise. The link is loose and has broken before."

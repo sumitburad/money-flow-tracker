@@ -1,6 +1,7 @@
 """Versioned, read-only feed contract; safe for downstream research clients."""
 import json
 from datetime import date, datetime, timezone
+from math import isfinite
 from pathlib import Path
 
 FAMILIES = ("money_flow", "price_trend", "breadth", "positioning",
@@ -167,6 +168,63 @@ def _text(record, key, where):
 def _https(value, where):
     if not isinstance(value, str) or not value.startswith("https://"):
         raise ValueError(where + " must be an https link")
+
+
+def validate_macro_trends(block):
+    """Optional top-level block: the three big trends, their forecasts and what they tend to mean."""
+    if not isinstance(block, dict) or block.get("schema") != "macro-trends-1":
+        raise ValueError("macro_trends has an unknown shape")
+    trends, assets, text = block.get("trends"), block.get("assets"), block.get("explanation")
+    if not isinstance(trends, list) or not trends or not isinstance(assets, list) or not isinstance(text, dict):
+        raise ValueError("macro_trends needs trends, assets and an explanation")
+
+    def ordered(points, label):
+        days = [date.fromisoformat(p["date"]) for p in points]
+        if days != sorted(set(days)):
+            raise ValueError(label + " points must be in date order")
+        for p in points:
+            for key in ("value", "low", "high"):
+                if key in p and (isinstance(p[key], bool) or not isinstance(p[key], (int, float))
+                                 or not isfinite(p[key])):
+                    raise ValueError(label + " has a value that is not a number")
+        return days
+
+    directions = {"fed_rate": {"rising", "falling", "steady"}, "rupee": {"stronger", "weaker", "steady"},
+                  "foreign_flows": {"inflow", "outflow", "steady"}}
+    for t in trends:
+        name = str(t.get("id"))
+        if t.get("direction") not in directions.get(name, ()):
+            raise ValueError("macro trend has an unknown id or direction")
+        days = ordered(t["points"], name)
+        if not 2 <= len(days) <= 6 or days[-1] > date.fromisoformat(block["as_of"]):
+            raise ValueError(name + " needs two to six real points, none in the future")
+        if not str(t["actual"].get("source") or "") or not str(t["actual"].get("url", "")).startswith("https://"):
+            raise ValueError(name + " must name where its figures come from")
+        forecast = t["forecast"]
+        if forecast.get("available") is True:
+            if not all(forecast.get(k) for k in ("who", "published", "source", "url", "points")):
+                raise ValueError(name + " forecast must say who made it and when")
+            ahead = ordered(forecast["points"], name + " forecast")
+            if ahead[0] < date.fromisoformat(block["as_of"]) or any(
+                    not p["low"] <= p["value"] <= p["high"] for p in forecast["points"]):
+                raise ValueError(name + " forecast points must be ahead of today and inside their range")
+        elif not forecast.get("reason"):
+            raise ValueError(name + " must say why no forecast is shown")
+    ids = {t["id"] for t in trends}
+    if len(ids) != len(trends):
+        raise ValueError("duplicate macro trend")
+    for a in assets:
+        if set(a["effects"]) != ids or not set(a["effects"].values()) <= {"helps", "weighs", "none"}:
+            raise ValueError("macro trend asset has an unknown effect")
+        if not isinstance(text["assets"].get(a["id"]), str):
+            raise ValueError("macro trend asset has no explanation")
+    if text.get("method") not in SUMMARY_METHODS or block.get("human_review_required") is not True:
+        raise ValueError("macro_trends must say whether AI was used and require human review")
+    if (text["method"] == "ai_validated") != bool(text.get("provider") and text.get("model")):
+        raise ValueError("macro_trends must name the AI it used, and only when it used one")
+    if not all(isinstance(x, str) and x.strip() for x in
+               [text.get("headline"), text.get("story"), block.get("notice"), *text["trends"].values(), *text["watch"]]):
+        raise ValueError("macro_trends needs its text")
 
 
 def validate_calendar(block):
@@ -423,6 +481,8 @@ def validate_feed(feed):
         validate_rotation(feed["rotation"])
     if "executive_summary" in feed:
         validate_executive_summary(feed["executive_summary"])
+    if "macro_trends" in feed:
+        validate_macro_trends(feed["macro_trends"])
     if "calendar" in feed:
         validate_calendar(feed["calendar"])
     if "regime" in feed:

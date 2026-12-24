@@ -16,7 +16,7 @@ gemini:
   models:                        # asked in this order; the next one only if the one before it fails (at most 3)
     - gemini-flash-latest        # always points at Google's newest "Flash" model, so a rename cannot break it
     - gemini-3.5-flash
-    - gemini-2.5-flash
+    - gemini-3.5-flash-lite      # smaller, so less often "busy" (gemini-2.5-flash was retired for this key, Dec 2026)
 
 # ---------------------------------------------------------------------------------------------
 # OpenRouter's free models (key saved in GitHub as OPENROUTER_API_KEY).
