@@ -33,6 +33,7 @@ SAME = 0.02                 # two stories within 2% tell the same total (typing 
 ROUGH = 0.2                 # a rounded figure ("over 30,000") may sit this far from the exact one
 SETTLED_DAYS = 2            # the depositories' total for a month's last trading day comes a day later
 KEEP_MONTHS = 24
+SHOWN = 5                   # months the page draws (POINTS in backend/macro_trends.py)
 SETTINGS = {"timeout_seconds": [8, 25]}
 
 MONTHS = ("january february march april may june july august september october november december").split()
@@ -242,11 +243,12 @@ def decide(stories, held):
             same = {s["url"] for s, r in exact if _alike((r["value"], reading["value"]))}
             disagree = {s["url"] for s, r in exact} - same
             clash = (len(disagree) >= len(same) or any(not _alike((v, reading["value"]), ROUGH) for v in rough)
-                     or (_final(have) and not have.get("rounded") and len(same) < 2
+                     or (_final(have) and not have.get("rounded")
+                         and len({s["outlet"] for s, r in exact if s["url"] in same}) < 2
                          and not _alike((have["value"], reading["value"]))))
             if clash:
-                notes.append("News stories do not agree on the total for %s, so %s." % (
-                    name, "the figure already here stays" if have else "none is shown"))
+                notes.append((key, "News stories do not agree on the total for %s, so %s." % (
+                    name, "the figure already here stays" if have else "none is shown")))
             elif not (_final(have) and not have.get("rounded") and _alike((have["value"], reading["value"]))):
                 months[key] = _entry(month, reading["value"], story, stories=len(same))
         elif rough and not _final(have):
@@ -260,11 +262,14 @@ def decide(stories, held):
                 rivals = [r["value"] for s, r in rows if r["exact"]
                           and _last_weekday_before(s["seen"].astimezone(IST).date()) == to]
                 if not _alike(rivals):
-                    notes.append("News stories do not agree on the total for %s so far, so the newest was not used." % name)
+                    notes.append((key, "News stories do not agree on the total for %s so far, so the newest was "
+                                       "not used." % name))
                     continue
                 if to.month == month[1] and (not have or to.isoformat() > have["to"]):
                     months[key] = _entry(month, reading["value"], story, to=to)
-    return dict(sorted(months.items())[-KEEP_MONTHS:]), notes
+    months = dict(sorted(months.items())[-KEEP_MONTHS:])
+    oldest_shown = min(list(months)[-SHOWN:], default="")
+    return months, [text for key, text in notes if key >= oldest_shown]     # no notes on bars the page has dropped
 
 
 def fetch(cfg, http=None):
@@ -293,8 +298,8 @@ def gaps(months, today):
         year, month = (int(x) for x in entry["month"].split("-"))
         if entry.get("to") and today > _month_end(year, month) + timedelta(days=9):
             to = date.fromisoformat(entry["to"])
-            notes.append("%s is only counted up to day %d: no story with its full total has been found." % (
-                date(year, month, 1).strftime("%b %Y"), to.day))
+            notes.append("%s is counted only up to %d %s, because no story with its full total has been found." % (
+                date(year, month, 1).strftime("%b %Y"), to.day, to.strftime("%b")))
     have = [int(e["month"][:4]) * 12 + int(e["month"][5:]) - 1 for e in months]
     for missing in sorted(set(range(have[0], have[-1])) - set(have)) if have else []:
         notes.append("No total has been found for %s, so it is left out." % (
