@@ -48,13 +48,13 @@ FIELDS = {"headline", "story", "trends", "assets", "watch"}
 HEDGE = re.compile(r"\b(tend(?:s|ed)?|often|usually|typically|historically|generally|can|may|"
                    r"in the past|has (?:sometimes|mostly)|have (?:sometimes|mostly))\b", re.I)
 # Advice words are already refused by the shared check; these are the softer ways of saying it.
-PUSH = re.compile(r"\b(opportunit\w*|attractive|(?<!money is )(?<!borrowing is )cheap(?! (?:money|loans|borrowing)\b)|undervalued|overvalued|bargain|time to|consider|"
+PUSH = re.compile(r"\b(opportunit\w*|(?<!more )(?<!less )attractive|(?<!money is )(?<!borrowing is )cheap(?! (?:money|loans|borrowing)\b)|undervalued|overvalued|bargain|time to|consider|"
                   r"avoid|hold on|book profits?|accumulate|exit|enter|stay invested|safe bet|you)\b", re.I)
 
 
 # The AI once wrote that the Fed "kept rates steady" two weeks after it raised them. So its text is
 # also read for sentences that say the opposite of what the figures show.
-_HELD = (r"\b(?:kept|held|left|holds|leaves|paused)\b[^.]{0,30}\brates?\b", r"\brates?\b[^.]{0,25}\b(?:steady|unchanged|on hold|paused)\b")
+_HELD = (r"\b(?:kept|held(?! back| down)|left|holds(?! back| down)|leaves|paused)\b[^.]{0,30}\brates?\b", r"\brates?\b[^.]{0,25}\b(?:steady|unchanged|on hold|paused)\b")
 _CUT = (r"\b(?:cut|lowered|reduced|eased)\b[^.]{0,20}\brates?\b", r"\brates?\b[^.]{0,12}\b(?:fell|have fallen|are falling|came down)\b")
 _RAISED = (r"\b(?:raised|lifted|hiked|increased)\b[^.]{0,20}\b(?:rates?|borrowing costs)\b",
            r"\brates?\b[^.]{0,12}\b(?:rose|have risen|are rising|climbed|went up)\b")
@@ -450,7 +450,8 @@ def check_answer(answer, facts):
         if not isinstance(answer[key], dict) or set(answer[key]) != set(ids):
             raise ValueError(key + " must cover each one given")
         result[key] = {i: clean(answer[key][i], i, limit) for i in ids}
-    for i, text in [*result["trends"].items(), *result["assets"].items()]:
+    # The rupee's text may state plain arithmetic: a firmer rupee does make foreign travel cheaper.
+    for i, text in [*((k, v) for k, v in result["trends"].items() if k != "rupee"), *result["assets"].items()]:
         if not HEDGE.search(text):
             raise ValueError(i + " is not worded as a tendency")
     watch = answer["watch"]
@@ -517,7 +518,7 @@ def build_macro_trends(now, *, cfg=None, folder=None, http=requests, env=None, s
         facts = digest(trends, assets, today)
         text, method, provider, model = rules_text(trends, assets), "rules_only", None, None
         try:
-            found = ask_ai(prompt(facts), lambda answer: check_answer(answer, facts), seconds=AI_SECONDS,
+            found = ask_ai(prompt(facts), lambda answer: check_answer(answer, facts), seconds=AI_SECONDS, coach=True,
                            env=os.environ if env is None else env, http=http, sleep=sleep, health=health, first=first)
         except Exception as exc:      # the charts do not depend on the AI
             found = None

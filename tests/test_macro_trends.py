@@ -191,12 +191,20 @@ def test_figures_advice_and_predictions_are_refused(folder, field, text, why):
     "Its policymakers expect a higher rate next year, then a lower rate in the years after that.",
     "Forecasters expect a weaker rupee by the end of September next year.",
     "Risky assets often do better when money is cheap.",
+    "Shares have often been held back by higher US rates, which make deposits more attractive.",
     "The Fed cut rates late last year, then raised rates twice this autumn and winter.",
     "Foreign investors were net sellers in autumn, then foreign money returned in force.",
     "A sudden turn to net selling could weaken the rupee."])
 def test_true_sentences_are_not_mistaken_for_contradictions(folder, text):
     block, health = build(folder, http=Http({**GOOD, "story": text}), env=KEY)
     assert health["method"] == "ai_validated", health["reasons"]
+
+
+def test_the_next_ai_is_told_why_the_last_answer_was_refused(folder):
+    http = Http({**GOOD, "story": "The Fed cut its main rate."}, GOOD)
+    block, _ = build(folder, http=http, env={"GROQ_API_KEY": "gsk_test_secret_value_1234", **KEY})
+    assert block["explanation"]["method"] == "ai_validated"
+    assert len(http.sent[0]["messages"]) == 2 and "contradicts the figures" in http.sent[1]["messages"][2]["content"]
 
 
 def test_an_asset_must_be_described_as_a_tendency_and_none_may_be_missing(folder):
