@@ -11,21 +11,22 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "4c1818c2b31f7462",
-      "event_type": "central_bank",
+      "event_type": "regulation",
       "region": [
         "US"
       ],
       "affected": [
-        "US banks"
+        "US banks",
+        "US financials"
       ],
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "The central bank maintains capital requirements for large banks at current levels.",
+      "one_line_reason": "Federal Reserve maintains additional bank capital requirements until final rule revisions take effect.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-3.5-flash-lite",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -47,16 +48,17 @@
         "US"
       ],
       "affected": [
-        "US banks"
+        "US banks",
+        "US financials"
       ],
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "The central bank proposes updates to regulatory thresholds.",
+      "one_line_reason": "Federal Reserve proposes updating banking regulation fixed dollar thresholds to reflect economic changes.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-3.5-flash-lite",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -78,16 +80,17 @@
         "US"
       ],
       "affected": [
-        "US banks"
+        "US banks",
+        "US financials"
       ],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Enforcement action issued against a former bank employee.",
+      "one_line_reason": "Federal Reserve issues an enforcement action regarding a former bank employee.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-3.5-flash-lite",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -109,16 +112,17 @@
         "US"
       ],
       "affected": [
-        "US banks"
+        "US banks",
+        "US financials"
       ],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Termination of an enforcement action for specific banking entities.",
+      "one_line_reason": "Federal Reserve terminates an enforcement action involving regional banking entities.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-3.5-flash-lite",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -140,16 +144,17 @@
         "US"
       ],
       "affected": [
-        "US banks"
+        "US banks",
+        "US financials"
       ],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Enforcement actions issued against former employees of multiple banks.",
+      "one_line_reason": "Federal Reserve issues enforcement actions against former employees of multiple banks.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-3.5-flash-lite",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -178,10 +183,10 @@
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Agencies issue final rules updating regulatory capital framework for banks.",
+      "one_line_reason": "Federal banking agencies finalized rules to modernize regulatory capital frameworks for US banks.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-3.5-flash-lite",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -202,15 +207,19 @@
       "region": [
         "US"
       ],
-      "affected": [],
+      "affected": [
+        "S&P 500",
+        "US dollar index",
+        "US long Treasury proxy"
+      ],
       "direction": "unclear",
-      "horizon": "intraday",
+      "horizon": "days",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve releases standard FOMC statement.",
+      "one_line_reason": "The Federal Reserve released its official FOMC policy statement.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-3.5-flash-lite",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -231,15 +240,19 @@
       "region": [
         "US"
       ],
-      "affected": [],
+      "affected": [
+        "S&P 500",
+        "US dollar index",
+        "US long Treasury proxy"
+      ],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "weeks",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve releases economic projections from meeting.",
+      "one_line_reason": "The Federal Reserve released official economic projections from the December policy meeting.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-3.5-flash-lite",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -261,16 +274,17 @@
         "US"
       ],
       "affected": [
-        "US banks"
+        "US banks",
+        "US financials"
       ],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve approves a specific bank application.",
+      "one_line_reason": "The Federal Reserve approved an application submitted by First Bancorp.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-3.5-flash-lite",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -292,16 +306,17 @@
         "US"
       ],
       "affected": [
-        "US banks"
+        "US banks",
+        "US financials"
       ],
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve finalizes rule allowing intermediaries for instant payments service.",
+      "one_line_reason": "The Federal Reserve finalized a rule permitting intermediaries for instant payments transfers.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-3.5-flash-lite",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -324,10 +339,10 @@
       ],
       "affected": [],
       "direction": "unclear",
-      "horizon": "weeks",
+      "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Agencies announced updated dollar thresholds for mortgage loan appraisal exemptions.",
+      "one_line_reason": "Federal agencies announced dollar threshold adjustments for mortgage appraisal exemptions.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -353,10 +368,10 @@
       ],
       "affected": [],
       "direction": "unclear",
-      "horizon": "weeks",
+      "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Regulatory agencies announced annual dollar threshold adjustments for lending rules.",
+      "one_line_reason": "Federal agencies announced annual dollar threshold adjustments for truth in lending rules.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -382,10 +397,10 @@
       ],
       "affected": [],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "weeks",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve released minutes from discount rate meetings.",
+      "one_line_reason": "The Federal Reserve released minutes covering discount rate meetings.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -411,10 +426,10 @@
       ],
       "affected": [],
       "direction": "unclear",
-      "horizon": "intraday",
+      "horizon": "days",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve announced student competition winners with no market impact.",
+      "one_line_reason": "The Federal Reserve announced the winners of an academic competition.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",
@@ -445,7 +460,7 @@
       "horizon": "weeks",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve published survey results on bank reserve balance management.",
+      "one_line_reason": "The Federal Reserve published survey results on bank reserve balance strategies.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-3.5-flash",

@@ -1,20 +1,20 @@
-# Global Money-Flow Brief | 2026-12-25T05:15:04.773163+05:30
+# Global Money-Flow Brief | 2026-12-25T19:44:59.575323+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Money flows show mixed patterns across day, week, and month periods as real estate and metals experience varied participation.
+Money flow dashboards show mixed conditions across asset classes with regional variations
 
-The monthly risk tone registers as mixed, shifting to risk-on over the week. Across the day, week, and month windows, flow patterns remain mixed overall. Metals show day inflows and month participation, while real estate leads weekly and monthly flows. US growth stocks gain monthly inflows, whereas US banks see monthly outflows. Currencies show mixed movements with the US dollar gaining over the month.
+Across windows, money flow shows mixed conditions in regional markets and sectors, while real estate shows inflows over longer windows and crypto leads the latest daily session. The risk tone is mixed overall, shifting from a risk-on posture on the monthly window to a mixed stance with a weakening trend over the weekly window.
 
 ## Risk tone
-Risk tone, from a checklist of market groups: mixed over the last month and risk-on over the last week (the short-term picture is improving).
+Risk tone, from a checklist of market groups: risk-on over the last month and mixed over the last week (the short-term picture is weakening).
 
 ## Where money is flowing
 **Data — supportive evidence:**
+- UK equities: Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/%5EFTSE/history/)
 - US utilities: Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/XLU/history/)
 - US real estate: Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/XLRE/history/)
-- US communications: Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/XLC/history/)
 **Data — opposing evidence:**
 - No qualifying directional signal; data may be incomplete.
 
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: mixed over the last month and risk
 - US producer prices (PPI): 2027-01-14 (in 20 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/2027/home.htm.
 - US retail sales: 2027-01-15 (in 21 days). Date from a built-in list; confirm at https://www.census.gov/retail/release_schedule.html.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-25T05:15:04.773163+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-25T19:44:59.575323+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._

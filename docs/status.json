@@ -1,70 +1,41 @@
 {
-  "as_of_ist": "2026-12-25T05:15:04.773163+05:30",
+  "as_of_ist": "2026-12-25T19:44:59.575323+05:30",
   "run_slot": "primary",
-  "completed_at_utc": "2026-12-24T23:50:39.953720+00:00",
+  "completed_at_utc": "2026-12-25T14:19:43.473807+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
   "rebuilt_days": {
-    "nifty50": [
-      "2026-12-24"
-    ],
-    "niftybank": [
-      "2026-12-24"
-    ],
-    "niftyit": [
-      "2026-12-24"
-    ],
-    "nifty500": [
-      "2026-12-24"
-    ],
     "niftymid": [
       "2026-12-18",
-      "2026-12-21",
-      "2026-12-24"
+      "2026-12-21"
     ],
     "niftysmall": [
       "2026-12-18",
-      "2026-12-21",
-      "2026-12-24"
-    ],
-    "hongkong": [
-      "2026-12-24"
-    ],
-    "japan": [
-      "2026-12-24"
-    ],
-    "indiavix": [
-      "2026-12-24"
+      "2026-12-21"
     ],
     "niftybees": [
       "2026-12-18",
-      "2026-12-21",
-      "2026-12-24"
+      "2026-12-21"
     ],
     "bankbees": [
       "2026-12-18",
-      "2026-12-21",
-      "2026-12-24"
+      "2026-12-21"
     ],
     "itbees": [
       "2026-12-18",
-      "2026-12-21",
-      "2026-12-24"
+      "2026-12-21"
     ],
     "psubnkbees": [
       "2026-12-18",
-      "2026-12-21",
-      "2026-12-24"
+      "2026-12-21"
     ],
     "infrabees": [
       "2026-12-18",
-      "2026-12-21",
-      "2026-12-24"
+      "2026-12-21"
     ],
     "goldbees": [
       "2026-12-18",
-      "2026-12-21",
-      "2026-12-24"
+      "2026-12-21"
     ]
   },
   "status": "degraded",
@@ -126,32 +97,25 @@
   "institutional_flow_status": "not_configured",
   "ai_classification": {
     "model_configured": true,
-    "model_calls": 8,
+    "model_calls": 6,
     "model_classified": 15,
     "rule_fallback": 15,
-    "rejected_model_responses": 5,
+    "rejected_model_responses": 3,
     "providers_used": [
       "gemini"
     ],
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-3.5-flash-lite",
       "gemini-3.5-flash"
     ],
     "failure_reasons": [
-      "gemini: HTTP 429 (busy, or the daily free limit is used up): You exceeded your current quota, please check your plan and billing details. For mor... (x3)",
-      "gemini: no answer within 75 seconds (x2)"
+      "gemini: no answer within 75 seconds (x2)",
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
     ],
     "model_results": [
       {
-        "model": "gemini-3.5-flash-lite",
-        "accepted": 10,
-        "rejected": 0,
-        "empty": 0
-      },
-      {
         "model": "gemini-3.5-flash",
-        "accepted": 5,
+        "accepted": 15,
         "rejected": 0,
         "empty": 0
       }
@@ -160,34 +124,23 @@
     "no_ai_is_not_model_inference": false
   },
   "flow_windows": {
-    "items_with_signal": 48,
+    "items_with_signal": 59,
     "items_in_rotation": 61,
     "items_without_volume": [
-      "nifty50",
-      "niftybank",
-      "niftyit",
-      "nifty500",
-      "niftymid",
-      "hongkong",
       "japan",
-      "uk",
       "dollar",
       "usdinr",
       "eurusd",
       "usdjpy",
       "usdcny",
       "gbpusd",
-      "platinum",
-      "niftybees",
-      "bankbees",
-      "psubnkbees",
-      "infrabees"
+      "platinum"
     ]
   },
   "regime": {
     "status": "ok",
-    "label": "mixed",
-    "short_term_label": "risk_on",
+    "label": "risk_on",
+    "short_term_label": "mixed",
     "checks_with_data": {
       "week": 8,
       "month": 8
@@ -246,8 +199,8 @@
     "from_listed_publishers": 400,
     "kept": 36,
     "company_stories": 14,
-    "seconds": 10.5,
-    "slowest_answer_seconds": 0.4,
+    "seconds": 9.6,
+    "slowest_answer_seconds": 0.3,
     "errors": [],
     "advisories": [],
     "feeds": {
@@ -259,7 +212,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 6
+          "usable": 4
         },
         {
           "id": "cnbc_earnings",
@@ -273,14 +226,14 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 27
+          "usable": 26
         },
         {
           "id": "cnbc_economy",
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 4
+          "usable": 3
         },
         {
           "id": "cnbc_energy",
@@ -301,7 +254,7 @@
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 40,
-          "usable": 28
+          "usable": 29
         },
         {
           "id": "wsj_economy",
@@ -355,8 +308,8 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 126,
-      "same_headline_again": 20,
+      "older_than_limit": 129,
+      "same_headline_again": 21,
       "unusable_headline": 1
     },
     "top_other_sites": []
@@ -368,8 +321,8 @@
     ],
     "rejected_answers": 2,
     "reasons": [
-      "gemini: HTTP 429 (busy, or the daily free limit is used up): You exceeded your current quota, please check your plan and billing details. For mor...",
-      "gemini: HTTP 429 (busy, or the daily free limit is used up): You exceeded your current quota, please check your plan and billing details. For mor..."
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "gemini: no answer within 75 seconds"
     ],
     "ai_configured": true,
     "empty_reply_retries": 0,
@@ -382,14 +335,14 @@
     ],
     "model_results": [
       {
-        "model": "gemini-3.5-flash-lite",
-        "accepted": 11,
+        "model": "gemini-3.5-flash",
+        "accepted": 15,
         "rejected": 0,
         "empty": 0
       },
       {
-        "model": "gemini-3.5-flash",
-        "accepted": 5,
+        "model": "gemini-3.5-flash-lite",
+        "accepted": 1,
         "rejected": 0,
         "empty": 0
       }
@@ -401,12 +354,16 @@
     "providers_tried": [
       "gemini"
     ],
-    "rejected_answers": 0,
-    "reasons": [],
+    "rejected_answers": 2,
+    "reasons": [
+      "gemini: us_dollar contains advice or a prediction",
+      "gemini: no answer within 75 seconds"
+    ],
     "ai_configured": true,
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-3.5-flash-lite"
+      "gemini-3.5-flash-lite",
+      "gemini-3.5-flash"
     ],
     "problems": []
   }
