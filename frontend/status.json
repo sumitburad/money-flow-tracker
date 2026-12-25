@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2026-12-25T19:44:59.575323+05:30",
+  "as_of_ist": "2026-12-26T05:03:08.880526+05:30",
   "run_slot": "primary",
-  "completed_at_utc": "2026-12-25T14:19:43.473807+00:00",
+  "completed_at_utc": "2026-12-25T23:35:31.053811+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
   "rebuilt_days": {
@@ -12,6 +12,9 @@
     "niftysmall": [
       "2026-12-18",
       "2026-12-21"
+    ],
+    "japan": [
+      "2026-12-25"
     ],
     "niftybees": [
       "2026-12-18",
@@ -109,8 +112,7 @@
       "gemini-3.5-flash"
     ],
     "failure_reasons": [
-      "gemini: no answer within 75 seconds (x2)",
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x3)"
     ],
     "model_results": [
       {
@@ -169,7 +171,7 @@
     "status": "ok",
     "fred": {
       "status": "ok",
-      "rows_seen": 216,
+      "rows_seen": 206,
       "unmatched_releases": [
         "cpi",
         "pce",
@@ -199,7 +201,7 @@
     "from_listed_publishers": 400,
     "kept": 36,
     "company_stories": 14,
-    "seconds": 9.6,
+    "seconds": 9.0,
     "slowest_answer_seconds": 0.3,
     "errors": [],
     "advisories": [],
@@ -212,7 +214,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 4
+          "usable": 3
         },
         {
           "id": "cnbc_earnings",
@@ -226,7 +228,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 26
+          "usable": 23
         },
         {
           "id": "cnbc_economy",
@@ -240,7 +242,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 5
+          "usable": 4
         },
         {
           "id": "wsj_markets",
@@ -254,14 +256,14 @@
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 40,
-          "usable": 29
+          "usable": 26
         },
         {
           "id": "wsj_economy",
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 36,
-          "usable": 14
+          "usable": 13
         },
         {
           "id": "marketwatch_top",
@@ -282,7 +284,7 @@
           "publisher": "The Economic Times",
           "status": "ok",
           "items": 50,
-          "usable": 30
+          "usable": 27
         },
         {
           "id": "businessline",
@@ -308,8 +310,8 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 129,
-      "same_headline_again": 21,
+      "older_than_limit": 141,
+      "same_headline_again": 22,
       "unusable_headline": 1
     },
     "top_other_sites": []
@@ -319,30 +321,23 @@
     "providers_tried": [
       "gemini"
     ],
-    "rejected_answers": 2,
+    "rejected_answers": 1,
     "reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "gemini: no answer within 75 seconds"
     ],
     "ai_configured": true,
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-3.5-flash-lite"
+      "gemini-3.5-flash"
     ],
     "asked": [
       "gemini",
-      "gemini-3.5-flash-lite"
+      "gemini-3.5-flash"
     ],
     "model_results": [
       {
         "model": "gemini-3.5-flash",
-        "accepted": 15,
-        "rejected": 0,
-        "empty": 0
-      },
-      {
-        "model": "gemini-3.5-flash-lite",
-        "accepted": 1,
+        "accepted": 16,
         "rejected": 0,
         "empty": 0
       }
@@ -354,15 +349,11 @@
     "providers_tried": [
       "gemini"
     ],
-    "rejected_answers": 2,
-    "reasons": [
-      "gemini: us_dollar contains advice or a prediction",
-      "gemini: no answer within 75 seconds"
-    ],
+    "rejected_answers": 0,
+    "reasons": [],
     "ai_configured": true,
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-3.5-flash-lite",
       "gemini-3.5-flash"
     ],
     "problems": []
