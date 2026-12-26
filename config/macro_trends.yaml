@@ -2,11 +2,10 @@ version: 1
 # The "Big trends" section: the Fed's rate, the rupee and foreign investors' flows.
 #
 # The actual Fed rate and rupee come from the official history files, which update by themselves.
-# Three things here are typed in by hand, because no free source may be read automatically:
+# Foreign investors' monthly flows are picked up from news stories by backend/flow_news.py.
+# Two things here are typed in by hand:
 #   - the Fed's own projections (new every March, June, September and December),
-#   - the RBI's survey of forecasters (new every two months, on the day of the RBI's rate decision),
-#   - foreign investors' monthly flows (new every month; NSDL's terms do not allow its site to be
-#     copied, so these are the monthly totals as the press reported them).
+#   - the RBI's survey of forecasters (new every two months, on the day of the RBI's rate decision).
 # After "check_by" the page itself says that a newer figure should be out.
 
 fed_rate:
@@ -39,19 +38,35 @@ rupee:
       - {date: 2027-09-30, label: "End Sep", value: 95.6, low: 91.6, high: 99.0}
 
 foreign_flows:
-  check_by: 2027-01-05
-  source: "Depository figures (NSDL), as reported by the press"
-  detail: "Net purchases of Indian shares by foreign portfolio investors, in crore rupees. Shares only, not bonds. Monthly totals of confirmed trades, not the exchanges' provisional daily figure."
-  months:                         # to: the last day a part-month covers
-    - {month: 2026-08, value: 29631, reported_by: "Free Press Journal, 1 Nov 2026",
+  # Read at each refresh. Only the number, the outlet, the date and the link are kept, never the story.
+  # NSDL's own site is not read: its terms do not allow it.
+  #   - Akashvani News (News On AIR, the public broadcaster) reports the total about every Sunday. Its
+  #     terms allow personal, non-commercial use only: if this project ever earns money, ask first or
+  #     take it off this list.
+  #   - The other two are cross-checks. They sometimes carry the total too.
+  news:
+    quiet_days: 14                # no newer total for this long: the page says so
+    feeds:
+      - {id: akashvani, name: "Akashvani News", domain: newsonair.gov.in,
+         url: "https://www.newsonair.gov.in/?s=FPI&feed=rss2"}
+      - {id: businessline, name: "BusinessLine", domain: thehindubusinessline.com,
+         url: "https://www.thehindubusinessline.com/markets/feeder/default.rss"}
+      - {id: the_hindu, name: "The Hindu", domain: thehindu.com,
+         url: "https://www.thehindu.com/business/markets/feeder/default.rss"}
+  source: "Depository figures (NSDL), as reported in the news"
+  detail: "Net purchases of Indian shares by foreign portfolio investors, in crore rupees. Shares only, not bonds. Monthly totals of confirmed trades, not the exchanges' provisional daily figure. Picked up from news stories automatically, so follow the link to check one."
+  # Starting figures, typed in once. Newer ones are kept in data/macro/foreign_flows.json, which wins.
+  # To correct a month by hand, fix it there. "to" is the last day a part-month covers.
+  months:
+    - {month: 2026-08, value: 29631, outlet: "Free Press Journal", reported_on: 2026-11-01,
        url: "https://www.freepressjournal.in/business/fpis-withdraw-34843-crore-from-indian-equities-in-october-turn-net-buyers-in-final-week"}
-    - {month: 2026-09, value: -35861, reported_by: "BW Businessworld, 24 Dec 2026",
+    - {month: 2026-09, value: -35861, outlet: "BW Businessworld", reported_on: 2026-12-24,
        url: "https://www.businessworld.in/article/fpis-pump-record-rs-1-56-lakh-crore-into-equities-in-nov-639744"}
-    - {month: 2026-10, value: -34843, reported_by: "BW Businessworld, 24 Dec 2026",
+    - {month: 2026-10, value: -34843, outlet: "BW Businessworld", reported_on: 2026-12-24,
        url: "https://www.businessworld.in/article/fpis-pump-record-rs-1-56-lakh-crore-into-equities-in-nov-639744"}
-    - {month: 2026-11, value: 156489, reported_by: "BW Businessworld, 24 Dec 2026",
+    - {month: 2026-11, value: 156489, outlet: "BW Businessworld", reported_on: 2026-12-24,
        url: "https://www.businessworld.in/article/fpis-pump-record-rs-1-56-lakh-crore-into-equities-in-nov-639744"}
-    - {month: 2026-12, value: 30684, to: 2026-12-18, reported_by: "News Orbiter, 20 Dec 2026",
+    - {month: 2026-12, value: 30684, to: 2026-12-18, outlet: "News Orbiter", reported_on: 2026-12-20,
        url: "https://www.newsorbiter.com/fpis-infuse-30684-crore-indian-equities-december-2026-debt-outflows/"}
   no_forecast: "No published consensus was found for foreign flows. The RBI's survey does not ask about them, news-agency polls cover the rupee and share indexes, and brokers give single opinions, so nothing is drawn here."
 
