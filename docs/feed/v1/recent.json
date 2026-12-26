@@ -1104,7 +1104,7 @@
    "run_day": "2026-12-26",
    "tone": {
     "month": "risk_on",
-    "week": "mixed"
+    "week": "risk_on"
    },
    "buckets": {
     "markets": {
@@ -1136,7 +1136,7 @@
      "month": "mixed"
     },
     "crypto": {
-     "week": "mixed",
+     "week": "inflow_led",
      "month": "mixed"
     },
     "real_estate": {
@@ -1153,15 +1153,25 @@
     "window": "month",
     "from": "mixed",
     "to": "risk_on"
-   },
-   {
-    "window": "week",
-    "from": "risk_on",
-    "to": "mixed"
    }
   ],
-  "groups": [],
-  "week_turned_inflow": [],
+  "groups": [
+   {
+    "id": "crypto",
+    "name": "Crypto",
+    "window": "week",
+    "from": "mixed",
+    "to": "inflow_led"
+   }
+  ],
+  "week_turned_inflow": [
+   {
+    "id": "bitcoin",
+    "name": "Bitcoin",
+    "from": "inflow_fading",
+    "to": "inflow"
+   }
+  ],
   "week_turned_outflow": [
    {
     "id": "yen_etf",
@@ -1184,6 +1194,12 @@
    {
     "id": "niftybank",
     "name": "Nifty Bank",
+    "from": "not_available",
+    "to": "outflow"
+   },
+   {
+    "id": "infrabees",
+    "name": "Nifty Infrastructure ETF (INFRABEES)",
     "from": "not_available",
     "to": "outflow"
    }
@@ -1221,12 +1237,6 @@
    "sessions": 3
   },
   {
-   "id": "crypto",
-   "name": "Crypto",
-   "verdict": "mixed",
-   "sessions": 3
-  },
-  {
    "id": "real_estate",
    "name": "Real estate (REITs)",
    "verdict": "inflow_led",
@@ -1237,6 +1247,12 @@
    "name": "Size and style",
    "verdict": "mixed",
    "sessions": 3
+  },
+  {
+   "id": "crypto",
+   "name": "Crypto",
+   "verdict": "inflow_led",
+   "sessions": 1
   }
  ],
  "persistent": {
