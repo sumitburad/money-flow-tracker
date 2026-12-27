@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2026-12-27T04:29:31.666458+05:30",
+  "as_of_ist": "2026-12-27T19:24:08.691732+05:30",
   "run_slot": "primary",
-  "completed_at_utc": "2026-12-26T23:04:57.801643+00:00",
+  "completed_at_utc": "2026-12-27T13:59:36.886193+00:00",
   "needs_retry": false,
   "official_source_problems": 0,
   "rebuilt_days": {
@@ -106,8 +106,8 @@
     ],
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-3.5-flash",
-      "gemini-3.5-flash-lite"
+      "gemini-3.5-flash-lite",
+      "gemini-3.5-flash"
     ],
     "failure_reasons": [
       "gemini: no answer within 75 seconds (x3)",
@@ -115,14 +115,14 @@
     ],
     "model_results": [
       {
-        "model": "gemini-3.5-flash",
-        "accepted": 5,
+        "model": "gemini-3.5-flash-lite",
+        "accepted": 10,
         "rejected": 0,
         "empty": 0
       },
       {
-        "model": "gemini-3.5-flash-lite",
-        "accepted": 10,
+        "model": "gemini-3.5-flash",
+        "accepted": 5,
         "rejected": 0,
         "empty": 0
       }
@@ -204,9 +204,9 @@
     "articles_seen": 400,
     "from_listed_publishers": 399,
     "kept": 36,
-    "company_stories": 14,
-    "seconds": 10.1,
-    "slowest_answer_seconds": 0.4,
+    "company_stories": 12,
+    "seconds": 8.8,
+    "slowest_answer_seconds": 0.1,
     "errors": [],
     "advisories": [],
     "feeds": {
@@ -232,42 +232,42 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 10
+          "usable": 6
         },
         {
           "id": "cnbc_economy",
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 1
+          "usable": 0
         },
         {
           "id": "cnbc_energy",
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 2
+          "usable": 0
         },
         {
           "id": "wsj_markets",
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 60,
-          "usable": 20
+          "usable": 18
         },
         {
           "id": "wsj_technology",
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 40,
-          "usable": 21
+          "usable": 15
         },
         {
           "id": "wsj_economy",
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 36,
-          "usable": 6
+          "usable": 5
         },
         {
           "id": "marketwatch_top",
@@ -281,14 +281,14 @@
           "publisher": "The Economic Times",
           "status": "ok",
           "items": 50,
-          "usable": 29
+          "usable": 26
         },
         {
           "id": "et_stocks",
           "publisher": "The Economic Times",
           "status": "ok",
           "items": 50,
-          "usable": 23
+          "usable": 17
         },
         {
           "id": "businessline",
@@ -315,8 +315,8 @@
     },
     "dropped": {
       "not_a_listed_publisher": 1,
-      "older_than_limit": 186,
-      "same_headline_again": 25
+      "older_than_limit": 211,
+      "same_headline_again": 23
     },
     "top_other_sites": []
   },
@@ -325,30 +325,29 @@
     "providers_tried": [
       "gemini"
     ],
-    "rejected_answers": 2,
+    "rejected_answers": 1,
     "reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+      "gemini: no answer within 75 seconds"
     ],
     "ai_configured": true,
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-3.5-flash-lite"
+      "gemini-3.5-flash"
     ],
     "asked": [
       "gemini",
-      "gemini-3.5-flash-lite"
+      "gemini-3.5-flash"
     ],
     "model_results": [
       {
-        "model": "gemini-3.5-flash",
-        "accepted": 5,
+        "model": "gemini-3.5-flash-lite",
+        "accepted": 10,
         "rejected": 0,
         "empty": 0
       },
       {
-        "model": "gemini-3.5-flash-lite",
-        "accepted": 11,
+        "model": "gemini-3.5-flash",
+        "accepted": 6,
         "rejected": 0,
         "empty": 0
       }
@@ -364,7 +363,7 @@
       {
         "id": "businessline",
         "status": "ok",
-        "stories": 1
+        "stories": 3
       },
       {
         "id": "the_hindu",
@@ -372,7 +371,7 @@
         "stories": 7
       }
     ],
-    "stories": 17,
+    "stories": 19,
     "notes": [],
     "latest": "2026-12"
   },
@@ -382,11 +381,15 @@
     "providers_tried": [
       "gemini"
     ],
-    "rejected_answers": 0,
-    "reasons": [],
+    "rejected_answers": 2,
+    "reasons": [
+      "gemini: story sounds like advice (attractive)",
+      "gemini: no answer within 75 seconds"
+    ],
     "ai_configured": true,
     "empty_reply_retries": 0,
     "models_seen": [
+      "gemini-3.5-flash",
       "gemini-3.5-flash-lite"
     ],
     "problems": []
