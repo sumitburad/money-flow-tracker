@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-27T19:24:08.691732+05:30
+# Global Money-Flow Brief | 2026-12-28T04:43:48.967470+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Cross-asset money flows remain steady across multiple timeframes while metals show improving momentum and risk tone stays comfortably risk-on.
+Capital flows present a steady broader trend while showing targeted movement toward real estate and crypto alongside constructive risk sentiment.
 
-Across daily, weekly, and monthly periods, broader money flow trends remain steady, while the risk tone stays risk-on. Participation in metals is improving, led by inflows into Copper. Weekly activity shows money moving into Bitcoin and Global ex-US real estate (REITs), alongside Euro area equities proxy, while leaving Nifty Bank and Japanese yen (ETF proxy). Over the month, money flows favor US growth stocks and US dollar (ETF proxy), whereas US banks and Euro (ETF proxy) experience outflows.
+Across daily, weekly, and monthly periods, overall market direction remains mixed. Money appears to move into metals over the latest day, while weekly participation highlights strength in Crypto and Real estate (REITs). At the asset level, Global ex-US real estate (REITs) records inflows across the week and month, and Euro area equities proxy and Bitcoin show weekly gain in participation. Outflows affect Japanese yen (ETF proxy), Nifty 50, and Nifty Bank over the week. The market risk tone is risk-on across weekly and monthly observations.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: risk-on over the last month and risk-on over the last week.
@@ -33,9 +33,9 @@ Risk tone, from a checklist of market groups: risk-on over the last month and ri
 - **Treasurer:** Separate liquidity changes from asset-specific flows; review stale-series alerts.
 
 ## Watch next
-- US jobs report: 2027-01-08 (in 12 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/news_release/empSit.htm.
-- US consumer price inflation (CPI): 2027-01-13 (in 17 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/news_release/cpi.htm.
-- US producer prices (PPI): 2027-01-14 (in 18 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/2027/home.htm.
-- US retail sales: 2027-01-15 (in 19 days). Date from a built-in list; confirm at https://www.census.gov/retail/release_schedule.html.
+- US jobs report: 2027-01-08 (in 11 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/news_release/empSit.htm.
+- US consumer price inflation (CPI): 2027-01-13 (in 16 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/news_release/cpi.htm.
+- US producer prices (PPI): 2027-01-14 (in 17 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/2027/home.htm.
+- US retail sales: 2027-01-15 (in 18 days). Date from a built-in list; confirm at https://www.census.gov/retail/release_schedule.html.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-27T19:24:08.691732+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-28T04:43:48.967470+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
