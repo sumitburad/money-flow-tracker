@@ -1,6 +1,6 @@
 {
  "schema": "recent-1",
- "latest_session": "2026-12-25",
+ "latest_session": "2026-12-28",
  "notice": "Built from the dashboard's own dated daily snapshots. Words and counts only. It describes what already happened and is not a signal to buy or sell.",
  "buckets": [
   {
@@ -1101,7 +1101,7 @@
   },
   {
    "session": "2026-12-25",
-   "run_day": "2026-12-28",
+   "run_day": "2026-12-27",
    "tone": {
     "month": "risk_on",
     "week": "risk_on"
@@ -1144,15 +1144,61 @@
      "month": "inflow_led"
     }
    }
+  },
+  {
+   "session": "2026-12-28",
+   "run_day": "2026-12-28",
+   "tone": {
+    "month": "mixed",
+    "week": "risk_on"
+   },
+   "buckets": {
+    "markets": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "sectors": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "size_style": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "bonds": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "currencies": {
+     "week": "not_applicable",
+     "month": "not_applicable"
+    },
+    "metals": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "energy": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "crypto": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "real_estate": {
+     "week": "inflow_led",
+     "month": "inflow_led"
+    }
+   }
   }
  ],
  "changes": {
-  "since": "2026-12-24",
+  "since": "2026-12-25",
   "tone": [
    {
     "window": "month",
-    "from": "mixed",
-    "to": "risk_on"
+    "from": "risk_on",
+    "to": "mixed"
    }
   ],
   "groups": [
@@ -1160,40 +1206,28 @@
     "id": "crypto",
     "name": "Crypto",
     "window": "week",
-    "from": "mixed",
-    "to": "inflow_led"
+    "from": "inflow_led",
+    "to": "mixed"
    }
   ],
   "week_turned_inflow": [
    {
-    "id": "bitcoin",
-    "name": "Bitcoin",
-    "from": "inflow_fading",
+    "id": "pound_etf",
+    "name": "British pound (ETF proxy)",
+    "from": "unclear",
     "to": "inflow"
    }
   ],
   "week_turned_outflow": [
    {
-    "id": "yen_etf",
-    "name": "Japanese yen (ETF proxy)",
-    "from": "inflow",
-    "to": "outflow"
-   },
-   {
-    "id": "nifty50",
-    "name": "Nifty 50",
+    "id": "niftybees",
+    "name": "Nifty 50 ETF (NIFTYBEES)",
     "from": "not_available",
     "to": "outflow"
    },
    {
-    "id": "nifty500",
-    "name": "Nifty 500",
-    "from": "not_available",
-    "to": "outflow"
-   },
-   {
-    "id": "niftybank",
-    "name": "Nifty Bank",
+    "id": "niftymid",
+    "name": "Nifty Midcap 150 ETF proxy",
     "from": "not_available",
     "to": "outflow"
    }
@@ -1204,48 +1238,48 @@
    "id": "metals",
    "name": "Metals",
    "verdict": "mixed",
-   "sessions": 19
+   "sessions": 20
   },
   {
    "id": "energy",
    "name": "Energy commodities",
    "verdict": "mixed",
-   "sessions": 8
+   "sessions": 9
   },
   {
    "id": "sectors",
    "name": "Equity sectors and themes",
    "verdict": "mixed",
-   "sessions": 6
+   "sessions": 7
   },
   {
    "id": "markets",
    "name": "Country and regional markets",
    "verdict": "mixed",
-   "sessions": 4
+   "sessions": 5
   },
   {
    "id": "bonds",
    "name": "Bonds and credit",
    "verdict": "mixed",
-   "sessions": 3
+   "sessions": 4
   },
   {
    "id": "real_estate",
    "name": "Real estate (REITs)",
    "verdict": "inflow_led",
-   "sessions": 3
+   "sessions": 4
   },
   {
    "id": "size_style",
    "name": "Size and style",
    "verdict": "mixed",
-   "sessions": 3
+   "sessions": 4
   },
   {
    "id": "crypto",
    "name": "Crypto",
-   "verdict": "inflow_led",
+   "verdict": "mixed",
    "sessions": 1
   }
  ],
@@ -1259,17 +1293,6 @@
     "sessions": 6
    }
   ],
-  "outflow": [
-   {
-    "id": "euro_etf",
-    "name": "Euro (ETF proxy)",
-    "sessions": 6
-   },
-   {
-    "id": "us_banks",
-    "name": "US banks",
-    "sessions": 6
-   }
-  ]
+  "outflow": []
  }
 }
