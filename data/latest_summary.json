@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-28T17:11:53.073614+00:00",
+  "generated_at": "2026-12-28T23:30:15.360072+00:00",
   "assets": [
     {
       "id": "sp500",
@@ -16,11 +16,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "price": "flat",
+          "volume": "flat",
+          "signal": "unclear"
         },
         "week": {
           "price": "up",
@@ -29,13 +29,13 @@
         },
         "month": {
           "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "volume": "flat",
+          "signal": "unclear"
         },
-        "trend": "steady"
+        "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:13:59.381105+00:00",
+      "collected_at_utc": "2026-12-28T23:31:29.016636+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Moderate",
@@ -72,7 +72,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -97,16 +97,16 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
           "price": "flat",
           "volume": "down",
           "signal": "unclear"
         },
         "week": {
-          "price": "up",
+          "price": "flat",
           "volume": "down",
-          "signal": "inflow_fading"
+          "signal": "unclear"
         },
         "month": {
           "price": "up",
@@ -116,7 +116,7 @@
         "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:13:59.617341+00:00",
+      "collected_at_utc": "2026-12-28T23:31:29.212826+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Moderate",
@@ -153,7 +153,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -197,7 +197,7 @@
         "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-28T17:13:59.864096+00:00",
+      "collected_at_utc": "2026-12-28T23:31:29.384056+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -228,7 +228,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -272,7 +272,7 @@
         "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-28T17:14:00.134258+00:00",
+      "collected_at_utc": "2026-12-28T23:31:29.546055+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -303,7 +303,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -347,7 +347,7 @@
         "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-28T17:14:00.596748+00:00",
+      "collected_at_utc": "2026-12-28T23:31:29.713614+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -378,7 +378,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -405,7 +405,7 @@
         "status": "ok",
         "as_of": "2026-12-28",
         "day": {
-          "price": "up",
+          "price": "flat",
           "volume": "not_available",
           "signal": "not_available"
         },
@@ -415,14 +415,14 @@
           "signal": "not_available"
         },
         "month": {
-          "price": "flat",
+          "price": "down",
           "volume": "not_available",
           "signal": "not_available"
         },
         "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-28T17:14:00.905940+00:00",
+      "collected_at_utc": "2026-12-28T23:31:29.932982+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -453,7 +453,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -497,7 +497,7 @@
         "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:01.278360+00:00",
+      "collected_at_utc": "2026-12-28T23:31:30.111487+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -528,7 +528,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -572,7 +572,7 @@
         "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:01.609939+00:00",
+      "collected_at_utc": "2026-12-28T23:31:30.270513+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -605,7 +605,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -630,11 +630,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "price": "down",
+          "volume": "up",
+          "signal": "outflow"
         },
         "week": {
           "price": "up",
@@ -642,14 +642,14 @@
           "signal": "inflow_fading"
         },
         "month": {
-          "price": "up",
+          "price": "flat",
           "volume": "down",
-          "signal": "inflow_fading"
+          "signal": "unclear"
         },
-        "trend": "steady"
+        "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:01.938574+00:00",
+      "collected_at_utc": "2026-12-28T23:31:30.481755+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -662,7 +662,7 @@
           "method": "volume_participation_proxy"
         },
         "price_trend": {
-          "state": "opposing",
+          "state": "neutral",
           "evidence": "Close and 50/200-session trend confirmation",
           "source": "https://finance.yahoo.com/quote/FXI/history/",
           "observed_at": "2026-12-28",
@@ -682,7 +682,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -726,7 +726,7 @@
         "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-28T17:14:02.282732+00:00",
+      "collected_at_utc": "2026-12-28T23:31:30.668868+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -757,7 +757,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -782,26 +782,26 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
+          "price": "down",
+          "volume": "up",
+          "signal": "outflow"
+        },
+        "week": {
           "price": "up",
           "volume": "down",
           "signal": "inflow_fading"
         },
-        "week": {
-          "price": "up",
-          "volume": "up",
-          "signal": "inflow"
-        },
         "month": {
-          "price": "up",
-          "volume": "flat",
+          "price": "flat",
+          "volume": "up",
           "signal": "unclear"
         },
         "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:02.651045+00:00",
+      "collected_at_utc": "2026-12-28T23:31:30.890870+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -834,7 +834,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -878,7 +878,7 @@
         "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-28T17:14:02.949081+00:00",
+      "collected_at_utc": "2026-12-28T23:31:31.049798+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -909,7 +909,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -931,46 +931,26 @@
       "proxy_is_not_direct_flow": true,
       "observation_date": "2026-12-24",
       "price_source": "https://finance.yahoo.com/quote/%5EFTSE/history/",
-      "freshness": "current",
+      "freshness": "stale",
       "flow_windows": {
-        "status": "ok",
-        "as_of": "2026-12-24",
-        "day": {
-          "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
-        },
-        "week": {
-          "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
-        },
-        "month": {
-          "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
-        },
-        "trend": "steady"
+        "status": "not_available",
+        "reason": "Price history stale; last session 2026-12-24"
       },
-      "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:03.211465+00:00",
-      "label": "Bullish",
-      "tag": "Strengthening",
-      "agreement": "Moderate",
+      "volume_observed": false,
+      "collected_at_utc": "2026-12-28T23:31:31.272268+00:00",
+      "label": "Neutral/Mixed",
+      "tag": "Steady",
+      "agreement": "Weak",
       "families": {
         "money_flow": {
-          "state": "supportive",
-          "evidence": "Up-session versus down-session volume over 20 observations; NOT net institutional flow",
-          "source": "https://finance.yahoo.com/quote/%5EFTSE/history/",
-          "observed_at": "2026-12-24",
-          "method": "volume_participation_proxy"
+          "state": "not_available",
+          "evidence": "Price/volume proxy stale; last session 2026-12-24",
+          "source": null
         },
         "price_trend": {
-          "state": "supportive",
-          "evidence": "Close and 50/200-session trend confirmation",
-          "source": "https://finance.yahoo.com/quote/%5EFTSE/history/",
-          "observed_at": "2026-12-24",
-          "method": "price_trend"
+          "state": "not_available",
+          "evidence": "Price proxy stale; last session 2026-12-24",
+          "source": null
         },
         "breadth": {
           "state": "not_available",
@@ -986,7 +966,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -995,7 +975,7 @@
           "source": null
         }
       },
-      "reason": "Data: Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation. Reading: Bullish under documented rules."
+      "reason": "Data: Price/volume proxy stale; last session 2026-12-24; Price proxy stale; last session 2026-12-24. Reading: Neutral/Mixed under documented rules."
     },
     {
       "id": "em",
@@ -1011,11 +991,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "flat",
-          "volume": "down",
-          "signal": "unclear"
+          "price": "down",
+          "volume": "up",
+          "signal": "outflow"
         },
         "week": {
           "price": "flat",
@@ -1023,14 +1003,14 @@
           "signal": "unclear"
         },
         "month": {
-          "price": "up",
+          "price": "flat",
           "volume": "down",
-          "signal": "inflow_fading"
+          "signal": "unclear"
         },
         "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:03.493510+00:00",
+      "collected_at_utc": "2026-12-28T23:31:31.491508+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -1063,7 +1043,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -1088,26 +1068,26 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "price": "flat",
+          "volume": "up",
+          "signal": "unclear"
         },
         "week": {
-          "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
-        },
-        "month": {
           "price": "flat",
           "volume": "down",
           "signal": "unclear"
         },
+        "month": {
+          "price": "down",
+          "volume": "down",
+          "signal": "outflow_fading"
+        },
         "trend": "improving"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:03.868822+00:00",
+      "collected_at_utc": "2026-12-28T23:31:31.725019+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -1140,7 +1120,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -1165,16 +1145,16 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "price": "flat",
+          "volume": "up",
+          "signal": "unclear"
         },
         "week": {
-          "price": "up",
+          "price": "flat",
           "volume": "down",
-          "signal": "inflow_fading"
+          "signal": "unclear"
         },
         "month": {
           "price": "up",
@@ -1184,7 +1164,7 @@
         "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:04.176642+00:00",
+      "collected_at_utc": "2026-12-28T23:31:31.941667+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -1217,7 +1197,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -1242,11 +1222,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "price": "flat",
+          "volume": "up",
+          "signal": "unclear"
         },
         "week": {
           "price": "up",
@@ -1258,10 +1238,10 @@
           "volume": "up",
           "signal": "unclear"
         },
-        "trend": "improving"
+        "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:04.508524+00:00",
+      "collected_at_utc": "2026-12-28T23:31:32.173949+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -1294,7 +1274,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -1319,10 +1299,10 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
           "price": "flat",
-          "volume": "down",
+          "volume": "up",
           "signal": "unclear"
         },
         "week": {
@@ -1338,7 +1318,7 @@
         "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:04.862139+00:00",
+      "collected_at_utc": "2026-12-28T23:31:32.384966+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -1371,7 +1351,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -1396,10 +1376,10 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
           "price": "flat",
-          "volume": "down",
+          "volume": "up",
           "signal": "unclear"
         },
         "week": {
@@ -1415,7 +1395,7 @@
         "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:05.192146+00:00",
+      "collected_at_utc": "2026-12-28T23:31:32.596932+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -1448,7 +1428,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -1473,11 +1453,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "price": "flat",
+          "volume": "up",
+          "signal": "unclear"
         },
         "week": {
           "price": "up",
@@ -1485,14 +1465,14 @@
           "signal": "inflow_fading"
         },
         "month": {
-          "price": "flat",
+          "price": "down",
           "volume": "down",
-          "signal": "unclear"
+          "signal": "outflow_fading"
         },
-        "trend": "improving"
+        "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:05.528976+00:00",
+      "collected_at_utc": "2026-12-28T23:31:32.809768+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -1525,7 +1505,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -1550,11 +1530,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "price": "flat",
+          "volume": "up",
+          "signal": "unclear"
         },
         "week": {
           "price": "up",
@@ -1566,10 +1546,10 @@
           "volume": "up",
           "signal": "outflow"
         },
-        "trend": "improving"
+        "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:05.898653+00:00",
+      "collected_at_utc": "2026-12-28T23:31:33.010437+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -1602,7 +1582,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -1627,11 +1607,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "price": "flat",
+          "volume": "up",
+          "signal": "unclear"
         },
         "week": {
           "price": "up",
@@ -1643,16 +1623,16 @@
           "volume": "down",
           "signal": "unclear"
         },
-        "trend": "improving"
+        "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:06.226336+00:00",
+      "collected_at_utc": "2026-12-28T23:31:33.296165+00:00",
       "label": "Neutral/Mixed",
-      "tag": "Steady",
+      "tag": "Weakening",
       "agreement": "Weak",
       "families": {
         "money_flow": {
-          "state": "neutral",
+          "state": "opposing",
           "evidence": "Up-session versus down-session volume over 20 observations; NOT net institutional flow",
           "source": "https://finance.yahoo.com/quote/XLV/history/",
           "observed_at": "2026-12-28",
@@ -1679,7 +1659,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -1704,11 +1684,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "price": "flat",
+          "volume": "up",
+          "signal": "unclear"
         },
         "week": {
           "price": "up",
@@ -1716,14 +1696,14 @@
           "signal": "inflow_fading"
         },
         "month": {
-          "price": "up",
+          "price": "flat",
           "volume": "down",
-          "signal": "inflow_fading"
+          "signal": "unclear"
         },
-        "trend": "steady"
+        "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:06.533475+00:00",
+      "collected_at_utc": "2026-12-28T23:31:33.506398+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -1756,7 +1736,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -1781,11 +1761,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "price": "flat",
+          "volume": "up",
+          "signal": "unclear"
         },
         "week": {
           "price": "up",
@@ -1797,10 +1777,10 @@
           "volume": "down",
           "signal": "inflow_fading"
         },
-        "trend": "steady"
+        "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:06.901782+00:00",
+      "collected_at_utc": "2026-12-28T23:31:33.720491+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -1833,7 +1813,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -1858,11 +1838,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
           "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "volume": "up",
+          "signal": "inflow"
         },
         "week": {
           "price": "up",
@@ -1877,7 +1857,7 @@
         "trend": "improving"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:07.283353+00:00",
+      "collected_at_utc": "2026-12-28T23:31:33.946460+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -1910,7 +1890,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -1935,11 +1915,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "price": "down",
+          "volume": "up",
+          "signal": "outflow"
         },
         "week": {
           "price": "up",
@@ -1951,10 +1931,10 @@
           "volume": "down",
           "signal": "unclear"
         },
-        "trend": "improving"
+        "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:07.656578+00:00",
+      "collected_at_utc": "2026-12-28T23:31:34.187673+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -1987,7 +1967,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -2012,11 +1992,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "price": "flat",
+          "volume": "up",
+          "signal": "unclear"
         },
         "week": {
           "price": "up",
@@ -2028,10 +2008,10 @@
           "volume": "down",
           "signal": "unclear"
         },
-        "trend": "improving"
+        "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:07.995388+00:00",
+      "collected_at_utc": "2026-12-28T23:31:34.401364+00:00",
       "label": "Bullish",
       "tag": "Strengthening",
       "agreement": "Moderate",
@@ -2064,7 +2044,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -2089,11 +2069,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "price": "flat",
+          "volume": "up",
+          "signal": "unclear"
         },
         "week": {
           "price": "up",
@@ -2105,10 +2085,10 @@
           "volume": "down",
           "signal": "inflow_fading"
         },
-        "trend": "steady"
+        "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:08.359604+00:00",
+      "collected_at_utc": "2026-12-28T23:31:34.632857+00:00",
       "label": "Bullish",
       "tag": "Steady",
       "agreement": "Moderate",
@@ -2141,7 +2121,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -2166,11 +2146,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "price": "flat",
+          "volume": "up",
+          "signal": "unclear"
         },
         "week": {
           "price": "up",
@@ -2182,10 +2162,10 @@
           "volume": "down",
           "signal": "outflow_fading"
         },
-        "trend": "improving"
+        "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:08.640117+00:00",
+      "collected_at_utc": "2026-12-28T23:31:34.852087+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -2218,7 +2198,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -2243,11 +2223,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "price": "down",
+          "volume": "up",
+          "signal": "outflow"
         },
         "week": {
           "price": "up",
@@ -2259,10 +2239,10 @@
           "volume": "down",
           "signal": "inflow_fading"
         },
-        "trend": "steady"
+        "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:08.898630+00:00",
+      "collected_at_utc": "2026-12-28T23:31:35.045998+00:00",
       "label": "Bullish",
       "tag": "Strengthening",
       "agreement": "Moderate",
@@ -2295,7 +2275,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -2320,11 +2300,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "down",
-          "volume": "down",
-          "signal": "outflow_fading"
+          "price": "flat",
+          "volume": "up",
+          "signal": "unclear"
         },
         "week": {
           "price": "down",
@@ -2336,10 +2316,10 @@
           "volume": "down",
           "signal": "outflow_fading"
         },
-        "trend": "steady"
+        "trend": "improving"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:09.291489+00:00",
+      "collected_at_utc": "2026-12-28T23:31:35.256085+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -2374,7 +2354,7 @@
           "state": "neutral",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -2399,26 +2379,26 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "flat",
-          "volume": "down",
-          "signal": "unclear"
+          "price": "down",
+          "volume": "up",
+          "signal": "outflow"
         },
         "week": {
-          "price": "flat",
+          "price": "down",
           "volume": "down",
-          "signal": "unclear"
+          "signal": "outflow_fading"
         },
         "month": {
           "price": "flat",
           "volume": "down",
           "signal": "unclear"
         },
-        "trend": "steady"
+        "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:09.603781+00:00",
+      "collected_at_utc": "2026-12-28T23:31:35.464888+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -2451,7 +2431,7 @@
           "state": "neutral",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -2476,11 +2456,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "price": "down",
+          "volume": "flat",
+          "signal": "unclear"
         },
         "week": {
           "price": "up",
@@ -2492,10 +2472,10 @@
           "volume": "down",
           "signal": "inflow_fading"
         },
-        "trend": "steady"
+        "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:09.980506+00:00",
+      "collected_at_utc": "2026-12-28T23:31:35.682743+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -2528,7 +2508,7 @@
           "state": "neutral",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -2572,7 +2552,7 @@
         "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-28T17:14:10.183472+00:00",
+      "collected_at_utc": "2026-12-28T23:31:35.796937+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -2647,7 +2627,7 @@
         "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-28T17:14:10.407616+00:00",
+      "collected_at_utc": "2026-12-28T23:31:35.926653+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -2720,7 +2700,7 @@
         "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-28T17:14:10.636549+00:00",
+      "collected_at_utc": "2026-12-28T23:31:36.067866+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -2793,7 +2773,7 @@
         "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-28T17:14:10.814885+00:00",
+      "collected_at_utc": "2026-12-28T23:31:36.174757+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -2866,7 +2846,7 @@
         "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-28T17:14:10.964556+00:00",
+      "collected_at_utc": "2026-12-28T23:31:36.285167+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -2939,7 +2919,7 @@
         "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-28T17:14:11.138424+00:00",
+      "collected_at_utc": "2026-12-28T23:31:36.413198+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -2993,11 +2973,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "up",
-          "volume": "flat",
-          "signal": "unclear"
+          "price": "down",
+          "volume": "down",
+          "signal": "outflow_fading"
         },
         "week": {
           "price": "down",
@@ -3005,14 +2985,14 @@
           "signal": "outflow_fading"
         },
         "month": {
-          "price": "up",
+          "price": "flat",
           "volume": "down",
-          "signal": "inflow_fading"
+          "signal": "unclear"
         },
-        "trend": "mixed"
+        "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:11.305990+00:00",
+      "collected_at_utc": "2026-12-28T23:31:36.521348+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -3068,26 +3048,26 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "up",
-          "volume": "flat",
+          "price": "flat",
+          "volume": "up",
           "signal": "unclear"
         },
         "week": {
-          "price": "down",
+          "price": "flat",
           "volume": "down",
-          "signal": "outflow_fading"
+          "signal": "unclear"
         },
         "month": {
-          "price": "up",
+          "price": "flat",
           "volume": "down",
-          "signal": "inflow_fading"
+          "signal": "unclear"
         },
-        "trend": "mixed"
+        "trend": "steady"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:11.555679+00:00",
+      "collected_at_utc": "2026-12-28T23:31:36.678249+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -3143,32 +3123,32 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "up",
-          "volume": "flat",
-          "signal": "unclear"
-        },
-        "week": {
           "price": "flat",
           "volume": "down",
           "signal": "unclear"
         },
-        "month": {
+        "week": {
           "price": "up",
           "volume": "down",
           "signal": "inflow_fading"
         },
-        "trend": "weakening"
+        "month": {
+          "price": "flat",
+          "volume": "down",
+          "signal": "unclear"
+        },
+        "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:11.778097+00:00",
+      "collected_at_utc": "2026-12-28T23:31:36.799249+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
       "families": {
         "money_flow": {
-          "state": "supportive",
+          "state": "neutral",
           "evidence": "Up-session versus down-session volume over 20 observations; NOT net institutional flow",
           "source": "https://finance.yahoo.com/quote/HG%3DF/history/",
           "observed_at": "2026-12-28",
@@ -3218,9 +3198,9 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "up",
+          "price": "flat",
           "volume": "not_available",
           "signal": "not_available"
         },
@@ -3237,7 +3217,7 @@
         "trend": "not_available"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-28T17:14:11.994163+00:00",
+      "collected_at_utc": "2026-12-28T23:31:36.917642+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -3291,32 +3271,32 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "flat",
-          "volume": "flat",
-          "signal": "unclear"
+          "price": "down",
+          "volume": "down",
+          "signal": "outflow_fading"
         },
         "week": {
-          "price": "flat",
-          "volume": "flat",
-          "signal": "unclear"
+          "price": "down",
+          "volume": "down",
+          "signal": "outflow_fading"
         },
         "month": {
           "price": "down",
           "volume": "down",
           "signal": "outflow_fading"
         },
-        "trend": "improving"
+        "trend": "steady"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:12.219312+00:00",
+      "collected_at_utc": "2026-12-28T23:31:37.034533+00:00",
       "label": "Neutral/Mixed",
-      "tag": "Weakening",
+      "tag": "Steady",
       "agreement": "Weak",
       "families": {
         "money_flow": {
-          "state": "neutral",
+          "state": "supportive",
           "evidence": "Up-session versus down-session volume over 20 observations; NOT net institutional flow",
           "source": "https://finance.yahoo.com/quote/BZ%3DF/history/",
           "observed_at": "2026-12-28",
@@ -3366,15 +3346,15 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "flat",
-          "volume": "flat",
-          "signal": "unclear"
+          "price": "down",
+          "volume": "down",
+          "signal": "outflow_fading"
         },
         "week": {
           "price": "flat",
-          "volume": "down",
+          "volume": "up",
           "signal": "unclear"
         },
         "month": {
@@ -3382,10 +3362,10 @@
           "volume": "down",
           "signal": "outflow_fading"
         },
-        "trend": "improving"
+        "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:12.445469+00:00",
+      "collected_at_utc": "2026-12-28T23:31:37.157456+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -3441,11 +3421,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
           "price": "down",
-          "volume": "flat",
-          "signal": "unclear"
+          "volume": "down",
+          "signal": "outflow_fading"
         },
         "week": {
           "price": "down",
@@ -3453,14 +3433,14 @@
           "signal": "outflow_fading"
         },
         "month": {
-          "price": "up",
-          "volume": "flat",
-          "signal": "unclear"
+          "price": "down",
+          "volume": "down",
+          "signal": "outflow_fading"
         },
-        "trend": "mixed"
+        "trend": "steady"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:12.699383+00:00",
+      "collected_at_utc": "2026-12-28T23:31:37.293687+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -3535,7 +3515,7 @@
         "trend": "steady"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:12.922989+00:00",
+      "collected_at_utc": "2026-12-28T23:31:37.418542+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -3568,7 +3548,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -3612,13 +3592,13 @@
         "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:13.118305+00:00",
+      "collected_at_utc": "2026-12-28T23:31:37.540280+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
       "families": {
         "money_flow": {
-          "state": "neutral",
+          "state": "supportive",
           "evidence": "Up-session versus down-session volume over 20 observations; NOT net institutional flow",
           "source": "https://finance.yahoo.com/quote/ETH-USD/history/",
           "observed_at": "2026-12-28",
@@ -3645,7 +3625,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -3673,7 +3653,7 @@
         "reason": "Risk gauge, not an investable money-flow candidate"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-28T17:14:13.466967+00:00",
+      "collected_at_utc": "2026-12-28T23:31:37.696858+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -3730,7 +3710,7 @@
         "reason": "Risk gauge, not an investable money-flow candidate"
       },
       "volume_observed": false,
-      "collected_at_utc": "2026-12-28T17:14:13.792017+00:00",
+      "collected_at_utc": "2026-12-28T23:31:37.864402+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -3784,10 +3764,10 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
           "price": "flat",
-          "volume": "down",
+          "volume": "up",
           "signal": "unclear"
         },
         "week": {
@@ -3803,7 +3783,7 @@
         "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:14.089890+00:00",
+      "collected_at_utc": "2026-12-28T23:31:38.082554+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -3836,7 +3816,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -3861,11 +3841,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "flat",
-          "volume": "down",
-          "signal": "unclear"
+          "price": "down",
+          "volume": "up",
+          "signal": "outflow"
         },
         "week": {
           "price": "flat",
@@ -3873,14 +3853,14 @@
           "signal": "unclear"
         },
         "month": {
-          "price": "up",
+          "price": "flat",
           "volume": "down",
-          "signal": "inflow_fading"
+          "signal": "unclear"
         },
         "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:14.413516+00:00",
+      "collected_at_utc": "2026-12-28T23:31:38.296817+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -3913,7 +3893,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -3938,26 +3918,26 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
           "price": "flat",
-          "volume": "down",
+          "volume": "up",
           "signal": "unclear"
         },
         "week": {
-          "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
-        },
-        "month": {
           "price": "flat",
           "volume": "down",
           "signal": "unclear"
         },
-        "trend": "mixed"
+        "month": {
+          "price": "down",
+          "volume": "down",
+          "signal": "outflow_fading"
+        },
+        "trend": "improving"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:14.730296+00:00",
+      "collected_at_utc": "2026-12-28T23:31:38.517128+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -3990,7 +3970,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -4015,11 +3995,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
           "price": "down",
-          "volume": "down",
-          "signal": "outflow_fading"
+          "volume": "up",
+          "signal": "outflow"
         },
         "week": {
           "price": "down",
@@ -4031,10 +4011,10 @@
           "volume": "down",
           "signal": "outflow_fading"
         },
-        "trend": "steady"
+        "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:15.001793+00:00",
+      "collected_at_utc": "2026-12-28T23:31:38.705460+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -4067,7 +4047,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -4092,26 +4072,26 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "price": "down",
+          "volume": "up",
+          "signal": "outflow"
         },
         "week": {
-          "price": "up",
+          "price": "flat",
           "volume": "down",
-          "signal": "inflow_fading"
+          "signal": "unclear"
         },
         "month": {
           "price": "up",
           "volume": "down",
           "signal": "inflow_fading"
         },
-        "trend": "steady"
+        "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:15.295166+00:00",
+      "collected_at_utc": "2026-12-28T23:31:38.887785+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -4144,7 +4124,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -4169,11 +4149,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "price": "down",
+          "volume": "up",
+          "signal": "outflow"
         },
         "week": {
           "price": "up",
@@ -4188,7 +4168,7 @@
         "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:15.614224+00:00",
+      "collected_at_utc": "2026-12-28T23:31:39.094303+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -4221,7 +4201,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -4246,10 +4226,10 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "up",
-          "volume": "flat",
+          "price": "flat",
+          "volume": "up",
           "signal": "unclear"
         },
         "week": {
@@ -4265,7 +4245,7 @@
         "trend": "steady"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:16.075100+00:00",
+      "collected_at_utc": "2026-12-28T23:31:39.296570+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -4298,7 +4278,7 @@
           "state": "neutral",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -4323,15 +4303,15 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "down",
-          "volume": "down",
-          "signal": "outflow_fading"
+          "price": "up",
+          "volume": "up",
+          "signal": "inflow"
         },
         "week": {
-          "price": "down",
-          "volume": "flat",
+          "price": "flat",
+          "volume": "up",
           "signal": "unclear"
         },
         "month": {
@@ -4339,10 +4319,10 @@
           "volume": "down",
           "signal": "outflow_fading"
         },
-        "trend": "mixed"
+        "trend": "improving"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:16.355682+00:00",
+      "collected_at_utc": "2026-12-28T23:31:39.522338+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -4375,7 +4355,7 @@
           "state": "neutral",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -4400,26 +4380,26 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
           "price": "flat",
-          "volume": "down",
+          "volume": "up",
           "signal": "unclear"
         },
         "week": {
-          "price": "up",
+          "price": "flat",
           "volume": "down",
-          "signal": "inflow_fading"
+          "signal": "unclear"
         },
         "month": {
           "price": "flat",
           "volume": "down",
           "signal": "unclear"
         },
-        "trend": "mixed"
+        "trend": "steady"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:16.715887+00:00",
+      "collected_at_utc": "2026-12-28T23:31:39.729800+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -4452,7 +4432,7 @@
           "state": "neutral",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -4477,11 +4457,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "down",
-          "volume": "down",
-          "signal": "outflow_fading"
+          "price": "up",
+          "volume": "up",
+          "signal": "inflow"
         },
         "week": {
           "price": "flat",
@@ -4493,10 +4473,10 @@
           "volume": "up",
           "signal": "inflow"
         },
-        "trend": "weakening"
+        "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:17.106782+00:00",
+      "collected_at_utc": "2026-12-28T23:31:39.937526+00:00",
       "label": "Neutral/Mixed",
       "tag": "Steady",
       "agreement": "Weak",
@@ -4552,11 +4532,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "up",
-          "volume": "flat",
-          "signal": "unclear"
+          "price": "down",
+          "volume": "up",
+          "signal": "outflow"
         },
         "week": {
           "price": "flat",
@@ -4568,16 +4548,16 @@
           "volume": "up",
           "signal": "outflow"
         },
-        "trend": "improving"
+        "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:17.459130+00:00",
+      "collected_at_utc": "2026-12-28T23:31:40.145847+00:00",
       "label": "Neutral/Mixed",
-      "tag": "Strengthening",
+      "tag": "Steady",
       "agreement": "Weak",
       "families": {
         "money_flow": {
-          "state": "neutral",
+          "state": "opposing",
           "evidence": "Up-session versus down-session volume over 20 observations; NOT net institutional flow",
           "source": "https://finance.yahoo.com/quote/FXE/history/",
           "observed_at": "2026-12-28",
@@ -4635,18 +4615,18 @@
         },
         "week": {
           "price": "down",
-          "volume": "down",
-          "signal": "outflow_fading"
+          "volume": "flat",
+          "signal": "unclear"
         },
         "month": {
           "price": "down",
           "volume": "down",
           "signal": "outflow_fading"
         },
-        "trend": "weakening"
+        "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:17.769277+00:00",
+      "collected_at_utc": "2026-12-28T23:31:40.332035+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -4704,14 +4684,14 @@
         "status": "ok",
         "as_of": "2026-12-28",
         "day": {
-          "price": "flat",
-          "volume": "down",
-          "signal": "unclear"
+          "price": "down",
+          "volume": "up",
+          "signal": "outflow"
         },
         "week": {
-          "price": "up",
+          "price": "flat",
           "volume": "up",
-          "signal": "inflow"
+          "signal": "unclear"
         },
         "month": {
           "price": "down",
@@ -4721,7 +4701,7 @@
         "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:18.119589+00:00",
+      "collected_at_utc": "2026-12-28T23:31:40.530287+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -4777,11 +4757,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "flat",
-          "volume": "down",
-          "signal": "unclear"
+          "price": "down",
+          "volume": "up",
+          "signal": "outflow"
         },
         "week": {
           "price": "down",
@@ -4793,10 +4773,10 @@
           "volume": "down",
           "signal": "unclear"
         },
-        "trend": "mixed"
+        "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:18.454664+00:00",
+      "collected_at_utc": "2026-12-28T23:31:40.703358+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",
@@ -4852,11 +4832,11 @@
       "freshness": "current",
       "flow_windows": {
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "day": {
-          "price": "up",
-          "volume": "down",
-          "signal": "inflow_fading"
+          "price": "down",
+          "volume": "up",
+          "signal": "outflow"
         },
         "week": {
           "price": "down",
@@ -4864,20 +4844,20 @@
           "signal": "outflow_fading"
         },
         "month": {
-          "price": "flat",
+          "price": "down",
           "volume": "down",
-          "signal": "unclear"
+          "signal": "outflow_fading"
         },
-        "trend": "mixed"
+        "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:18.768789+00:00",
+      "collected_at_utc": "2026-12-28T23:31:40.876169+00:00",
       "label": "Neutral/Mixed",
-      "tag": "Strengthening",
+      "tag": "Steady",
       "agreement": "Weak",
       "families": {
         "money_flow": {
-          "state": "supportive",
+          "state": "neutral",
           "evidence": "Up-session versus down-session volume over 20 observations; NOT net institutional flow",
           "source": "https://finance.yahoo.com/quote/SLV/history/",
           "observed_at": "2026-12-28",
@@ -4946,7 +4926,7 @@
         "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:19.078254+00:00",
+      "collected_at_utc": "2026-12-28T23:31:41.054111+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -4979,7 +4959,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -5023,7 +5003,7 @@
         "trend": "improving"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:19.368203+00:00",
+      "collected_at_utc": "2026-12-28T23:31:41.219089+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -5056,7 +5036,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -5100,7 +5080,7 @@
         "trend": "improving"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:19.688401+00:00",
+      "collected_at_utc": "2026-12-28T23:31:41.378701+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -5133,7 +5113,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -5177,7 +5157,7 @@
         "trend": "mixed"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:19.947453+00:00",
+      "collected_at_utc": "2026-12-28T23:31:41.590174+00:00",
       "label": "Bullish",
       "tag": "Steady",
       "agreement": "Moderate",
@@ -5210,7 +5190,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -5254,7 +5234,7 @@
         "trend": "improving"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:20.227090+00:00",
+      "collected_at_utc": "2026-12-28T23:31:41.752556+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -5287,7 +5267,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -5331,7 +5311,7 @@
         "trend": "improving"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:20.552007+00:00",
+      "collected_at_utc": "2026-12-28T23:31:41.925420+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -5364,7 +5344,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -5408,7 +5388,7 @@
         "trend": "improving"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:20.838206+00:00",
+      "collected_at_utc": "2026-12-28T23:31:42.107969+00:00",
       "label": "Neutral/Mixed",
       "tag": "Weakening",
       "agreement": "Weak",
@@ -5441,7 +5421,7 @@
           "state": "supportive",
           "evidence": "Fed assets expanded over four observations; contextual hypothesis, not proven asset flow",
           "source": "https://fred.stlouisfed.org/series/WALCL",
-          "observed_at": "2026-12-16",
+          "observed_at": "2026-12-23",
           "method": "official_macro_context"
         },
         "news": {
@@ -5485,7 +5465,7 @@
         "trend": "weakening"
       },
       "volume_observed": true,
-      "collected_at_utc": "2026-12-28T17:14:21.135329+00:00",
+      "collected_at_utc": "2026-12-28T23:31:42.279549+00:00",
       "label": "Neutral/Mixed",
       "tag": "Strengthening",
       "agreement": "Weak",

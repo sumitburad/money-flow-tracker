@@ -1,20 +1,20 @@
-# Global Money-Flow Brief | 2026-12-28T22:41:53.073614+05:30
+# Global Money-Flow Brief | 2026-12-29T05:00:15.360072+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Mixed Money Flows Across Regional Markets and Sectors Amid Steady Market Trends
+Money flows show mixed broad trends across the month and week, while daily volume proxies reveal weakening participation across regional markets, metals, and size and style categories alongside steady overall risk tone.
 
-The risk tone is mixed overall, shifting to risk-on across the short-term week reading. Across the daily, weekly, and monthly periods, asset classes show varied participation. Real estate REITs display consistent inflows across the week and month windows, while US banks experience monthly outflows. Growth stocks show monthly inflows, whereas regional markets and sectors show mixed verdicts overall.
+Across the monthly and weekly horizons, broad money flow remains mixed with a steady trend, and the risk tone is mixed across both windows. On a daily basis, flow participation is weakening in Country and regional markets, Metals, and Size and style, all showing outflow-led sessions. Real estate displays inflow leadership across the month and week via Global ex-US real estate, yet slipped to daily outflows. US growth stocks logged monthly inflows, while US banks experienced monthly outflows, alongside weekly outflows from Nifty Midcap and Nifty fifty ETF proxies.
 
 ## Risk tone
-Risk tone, from a checklist of market groups: mixed over the last month and risk-on over the last week (the short-term picture is improving).
+Risk tone, from a checklist of market groups: mixed over the last month and mixed over the last week.
 
 ## Where money is flowing
 **Data — supportive evidence:**
-- UK equities: Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/%5EFTSE/history/)
 - US utilities: Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/XLU/history/)
 - US real estate: Bullish (Steady); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/XLRE/history/)
+- US communications: Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/XLC/history/)
 **Data — opposing evidence:**
 - No qualifying directional signal; data may be incomplete.
 
@@ -33,9 +33,9 @@ Risk tone, from a checklist of market groups: mixed over the last month and risk
 - **Treasurer:** Separate liquidity changes from asset-specific flows; review stale-series alerts.
 
 ## Watch next
-- US jobs report: 2027-01-08 (in 11 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/news_release/empSit.htm.
-- US consumer price inflation (CPI): 2027-01-13 (in 16 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/news_release/cpi.htm.
-- US producer prices (PPI): 2027-01-14 (in 17 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/2027/home.htm.
-- US retail sales: 2027-01-15 (in 18 days). Date from a built-in list; confirm at https://www.census.gov/retail/release_schedule.html.
+- US jobs report: 2027-01-08 (in 10 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/news_release/empSit.htm.
+- US consumer price inflation (CPI): 2027-01-13 (in 15 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/news_release/cpi.htm.
+- US producer prices (PPI): 2027-01-14 (in 16 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/2027/home.htm.
+- US retail sales: 2027-01-15 (in 17 days). Date from a built-in list; confirm at https://www.census.gov/retail/release_schedule.html.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-28T22:41:53.073614+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-29T05:00:15.360072+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
