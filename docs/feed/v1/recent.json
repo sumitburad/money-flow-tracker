@@ -1239,7 +1239,7 @@
   },
   {
    "session": "2026-12-30",
-   "run_day": "2026-12-30",
+   "run_day": "2026-12-31",
    "tone": {
     "month": "mixed",
     "week": "mixed"
@@ -1270,15 +1270,15 @@
      "month": "mixed"
     },
     "energy": {
-     "week": "mixed",
-     "month": "mixed"
+     "week": "not_enough_data",
+     "month": "not_enough_data"
     },
     "crypto": {
      "week": "mixed",
      "month": "mixed"
     },
     "real_estate": {
-     "week": "inflow_led",
+     "week": "mixed",
      "month": "inflow_led"
     }
    }
@@ -1287,7 +1287,29 @@
  "changes": {
   "since": "2026-12-29",
   "tone": [],
-  "groups": [],
+  "groups": [
+   {
+    "id": "energy",
+    "name": "Energy commodities",
+    "window": "week",
+    "from": "mixed",
+    "to": "not_enough_data"
+   },
+   {
+    "id": "energy",
+    "name": "Energy commodities",
+    "window": "month",
+    "from": "mixed",
+    "to": "not_enough_data"
+   },
+   {
+    "id": "real_estate",
+    "name": "Real estate (REITs)",
+    "window": "week",
+    "from": "inflow_led",
+    "to": "mixed"
+   }
+  ],
   "week_turned_inflow": [],
   "week_turned_outflow": [
    {
@@ -1304,12 +1326,6 @@
    "name": "Metals",
    "verdict": "mixed",
    "sessions": 22
-  },
-  {
-   "id": "energy",
-   "name": "Energy commodities",
-   "verdict": "mixed",
-   "sessions": 11
   },
   {
    "id": "sectors",
@@ -1330,12 +1346,6 @@
    "sessions": 6
   },
   {
-   "id": "real_estate",
-   "name": "Real estate (REITs)",
-   "verdict": "inflow_led",
-   "sessions": 6
-  },
-  {
    "id": "size_style",
    "name": "Size and style",
    "verdict": "mixed",
@@ -1346,18 +1356,18 @@
    "name": "Crypto",
    "verdict": "mixed",
    "sessions": 3
+  },
+  {
+   "id": "real_estate",
+   "name": "Real estate (REITs)",
+   "verdict": "mixed",
+   "sessions": 1
   }
  ],
  "persistent": {
   "look_back_sessions": 10,
   "at_least": 6,
-  "inflow": [
-   {
-    "id": "global_reit",
-    "name": "Global ex-US real estate (REITs)",
-    "sessions": 6
-   }
-  ],
+  "inflow": [],
   "outflow": []
  }
 }
