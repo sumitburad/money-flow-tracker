@@ -1285,7 +1285,7 @@
   },
   {
    "session": "2026-12-31",
-   "run_day": "2026-12-31",
+   "run_day": "2027-01-01",
    "tone": {
     "month": "mixed",
     "week": "mixed"
@@ -1300,7 +1300,7 @@
      "month": "mixed"
     },
     "size_style": {
-     "week": "outflow_led",
+     "week": "mixed",
      "month": "mixed"
     },
     "bonds": {
@@ -1316,8 +1316,8 @@
      "month": "mixed"
     },
     "energy": {
-     "week": "mixed",
-     "month": "mixed"
+     "week": "not_enough_data",
+     "month": "not_enough_data"
     },
     "crypto": {
      "week": "mixed",
@@ -1325,7 +1325,7 @@
     },
     "real_estate": {
      "week": "mixed",
-     "month": "inflow_led"
+     "month": "mixed"
     }
    }
   }
@@ -1335,11 +1335,18 @@
   "tone": [],
   "groups": [
    {
-    "id": "size_style",
-    "name": "Size and style",
+    "id": "energy",
+    "name": "Energy commodities",
     "window": "week",
     "from": "mixed",
-    "to": "outflow_led"
+    "to": "not_enough_data"
+   },
+   {
+    "id": "energy",
+    "name": "Energy commodities",
+    "window": "month",
+    "from": "mixed",
+    "to": "not_enough_data"
    },
    {
     "id": "real_estate",
@@ -1347,10 +1354,23 @@
     "window": "week",
     "from": "inflow_led",
     "to": "mixed"
+   },
+   {
+    "id": "real_estate",
+    "name": "Real estate (REITs)",
+    "window": "month",
+    "from": "inflow_led",
+    "to": "mixed"
    }
   ],
   "week_turned_inflow": [],
   "week_turned_outflow": [
+   {
+    "id": "europe",
+    "name": "Euro area equities proxy",
+    "from": "inflow_fading",
+    "to": "outflow"
+   },
    {
     "id": "niftymid",
     "name": "Nifty Midcap 150 ETF proxy",
@@ -1358,15 +1378,9 @@
     "to": "outflow"
    },
    {
-    "id": "niftysmall",
-    "name": "Nifty Smallcap 250 ETF proxy",
-    "from": "outflow_fading",
-    "to": "outflow"
-   },
-   {
-    "id": "silver",
-    "name": "Silver",
-    "from": "outflow_fading",
+    "id": "us_short_treasury",
+    "name": "US short-term Treasuries",
+    "from": "inflow_fading",
     "to": "outflow"
    }
   ]
@@ -1377,12 +1391,6 @@
    "name": "Metals",
    "verdict": "mixed",
    "sessions": 23
-  },
-  {
-   "id": "energy",
-   "name": "Energy commodities",
-   "verdict": "mixed",
-   "sessions": 12
   },
   {
    "id": "sectors",
@@ -1403,6 +1411,12 @@
    "sessions": 7
   },
   {
+   "id": "size_style",
+   "name": "Size and style",
+   "verdict": "mixed",
+   "sessions": 7
+  },
+  {
    "id": "crypto",
    "name": "Crypto",
    "verdict": "mixed",
@@ -1412,12 +1426,6 @@
    "id": "real_estate",
    "name": "Real estate (REITs)",
    "verdict": "mixed",
-   "sessions": 1
-  },
-  {
-   "id": "size_style",
-   "name": "Size and style",
-   "verdict": "outflow_led",
    "sessions": 1
   }
  ],
