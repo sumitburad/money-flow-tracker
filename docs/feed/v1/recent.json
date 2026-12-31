@@ -1,6 +1,6 @@
 {
  "schema": "recent-1",
- "latest_session": "2026-12-30",
+ "latest_session": "2026-12-31",
  "notice": "Built from the dashboard's own dated daily snapshots. Words and counts only. It describes what already happened and is not a signal to buy or sell.",
  "buckets": [
   {
@@ -1239,7 +1239,7 @@
   },
   {
    "session": "2026-12-30",
-   "run_day": "2026-12-31",
+   "run_day": "2026-12-30",
    "tone": {
     "month": "mixed",
     "week": "mixed"
@@ -1270,8 +1270,54 @@
      "month": "mixed"
     },
     "energy": {
-     "week": "not_enough_data",
-     "month": "not_enough_data"
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "crypto": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "real_estate": {
+     "week": "inflow_led",
+     "month": "inflow_led"
+    }
+   }
+  },
+  {
+   "session": "2026-12-31",
+   "run_day": "2026-12-31",
+   "tone": {
+    "month": "mixed",
+    "week": "mixed"
+   },
+   "buckets": {
+    "markets": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "sectors": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "size_style": {
+     "week": "outflow_led",
+     "month": "mixed"
+    },
+    "bonds": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "currencies": {
+     "week": "not_applicable",
+     "month": "not_applicable"
+    },
+    "metals": {
+     "week": "mixed",
+     "month": "mixed"
+    },
+    "energy": {
+     "week": "mixed",
+     "month": "mixed"
     },
     "crypto": {
      "week": "mixed",
@@ -1285,22 +1331,15 @@
   }
  ],
  "changes": {
-  "since": "2026-12-29",
+  "since": "2026-12-30",
   "tone": [],
   "groups": [
    {
-    "id": "energy",
-    "name": "Energy commodities",
+    "id": "size_style",
+    "name": "Size and style",
     "window": "week",
     "from": "mixed",
-    "to": "not_enough_data"
-   },
-   {
-    "id": "energy",
-    "name": "Energy commodities",
-    "window": "month",
-    "from": "mixed",
-    "to": "not_enough_data"
+    "to": "outflow_led"
    },
    {
     "id": "real_estate",
@@ -1313,9 +1352,21 @@
   "week_turned_inflow": [],
   "week_turned_outflow": [
    {
-    "id": "pound_etf",
-    "name": "British pound (ETF proxy)",
+    "id": "niftymid",
+    "name": "Nifty Midcap 150 ETF proxy",
     "from": "unclear",
+    "to": "outflow"
+   },
+   {
+    "id": "niftysmall",
+    "name": "Nifty Smallcap 250 ETF proxy",
+    "from": "outflow_fading",
+    "to": "outflow"
+   },
+   {
+    "id": "silver",
+    "name": "Silver",
+    "from": "outflow_fading",
     "to": "outflow"
    }
   ]
@@ -1325,49 +1376,61 @@
    "id": "metals",
    "name": "Metals",
    "verdict": "mixed",
-   "sessions": 22
+   "sessions": 23
+  },
+  {
+   "id": "energy",
+   "name": "Energy commodities",
+   "verdict": "mixed",
+   "sessions": 12
   },
   {
    "id": "sectors",
    "name": "Equity sectors and themes",
    "verdict": "mixed",
-   "sessions": 9
+   "sessions": 10
   },
   {
    "id": "markets",
    "name": "Country and regional markets",
    "verdict": "mixed",
-   "sessions": 7
+   "sessions": 8
   },
   {
    "id": "bonds",
    "name": "Bonds and credit",
    "verdict": "mixed",
-   "sessions": 6
-  },
-  {
-   "id": "size_style",
-   "name": "Size and style",
-   "verdict": "mixed",
-   "sessions": 6
+   "sessions": 7
   },
   {
    "id": "crypto",
    "name": "Crypto",
    "verdict": "mixed",
-   "sessions": 3
+   "sessions": 4
   },
   {
    "id": "real_estate",
    "name": "Real estate (REITs)",
    "verdict": "mixed",
    "sessions": 1
+  },
+  {
+   "id": "size_style",
+   "name": "Size and style",
+   "verdict": "outflow_led",
+   "sessions": 1
   }
  ],
  "persistent": {
   "look_back_sessions": 10,
   "at_least": 6,
-  "inflow": [],
+  "inflow": [
+   {
+    "id": "global_reit",
+    "name": "Global ex-US real estate (REITs)",
+    "sessions": 6
+   }
+  ],
   "outflow": []
  }
 }

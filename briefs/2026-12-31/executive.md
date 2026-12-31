@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2026-12-31T04:38:18.817750+05:30
+# Global Money-Flow Brief | 2026-12-31T20:22:09.489513+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
-## Executive summary (rule-based, no AI used)
-Money flow across the tracked markets is mixed over the month, mixed over the week and outflow-led on the latest day; the picture is weakening.
+## Executive summary (AI-written, rule-checked)
+Mixed Capital Flows Across Asset Classes Amid Steady Near-Term Trends
 
-Over the week no asset class shows a clear lead. Over the month, money appears to be moving into Real estate (REITs). Flow is improving in none and weakening in Equity sectors and themes and Real estate (REITs). The risk-tone checklist reads mixed over both the month and the week.
+Across the daily, weekly, and monthly windows, capital movement remains mixed. Crypto shows inflow momentum on the latest day, while equity sectors and real estate experience outflows. Over the longer monthly horizon, global real estate sees positive inflows, contrasting with steady outflows in selected banking and currency segments. The risk tone across both the short and medium-term horizons is mixed, reflecting balanced participation between defensive and risk-seeking postures.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: mixed over the last month and mixed over the last week.
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: mixed over the last month and mixe
 - US producer prices (PPI): 2027-01-14 (in 14 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/2027/home.htm.
 - US retail sales: 2027-01-15 (in 15 days). Date from a built-in list; confirm at https://www.census.gov/retail/release_schedule.html.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-31T04:38:18.817750+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2026-12-31T20:22:09.489513+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
