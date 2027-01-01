@@ -1,16 +1,59 @@
 {
-  "as_of_ist": "2027-01-01T20:49:20.891841+05:30",
-  "run_slot": "primary",
-  "completed_at_utc": "2027-01-01T15:24:14.305117+00:00",
+  "as_of_ist": "2027-01-02T00:01:25.571788+05:30",
+  "run_slot": "backup",
+  "completed_at_utc": "2027-01-01T18:35:07.484807+00:00",
   "needs_retry": true,
   "official_source_problems": 1,
-  "rebuilt_days": {},
+  "rebuilt_days": {
+    "nifty50": [
+      "2027-01-01"
+    ],
+    "niftybank": [
+      "2027-01-01"
+    ],
+    "niftyit": [
+      "2027-01-01"
+    ],
+    "nifty500": [
+      "2027-01-01"
+    ],
+    "niftymid": [
+      "2027-01-01"
+    ],
+    "niftysmall": [
+      "2027-01-01"
+    ],
+    "indiavix": [
+      "2027-01-01"
+    ],
+    "niftybees": [
+      "2027-01-01"
+    ],
+    "bankbees": [
+      "2027-01-01"
+    ],
+    "itbees": [
+      "2027-01-01"
+    ],
+    "psubnkbees": [
+      "2027-01-01"
+    ],
+    "infrabees": [
+      "2027-01-01"
+    ],
+    "goldbees": [
+      "2027-01-01"
+    ]
+  },
   "status": "degraded",
   "items_configured": 73,
-  "price_proxies_current": 73,
+  "price_proxies_current": 72,
   "macro_series_available": 9,
-  "macro_series_current": 9,
-  "macro_series_stale": [],
+  "macro_series_current": 7,
+  "macro_series_stale": [
+    "DGS10",
+    "DGS2"
+  ],
   "macro_series_unavailable": [
     "PBOC_TOTAL_ASSETS",
     "RBI_SYSTEM_LIQUIDITY",
@@ -63,31 +106,32 @@
   "institutional_flow_status": "not_configured",
   "ai_classification": {
     "model_configured": true,
-    "model_calls": 5,
+    "model_calls": 7,
     "model_classified": 15,
     "rule_fallback": 15,
-    "rejected_model_responses": 2,
+    "rejected_model_responses": 4,
     "providers_used": [
       "gemini"
     ],
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-3.5-flash",
-      "gemini-flash-latest"
+      "gemini-3.5-flash-lite",
+      "gemini-3.5-flash"
     ],
     "failure_reasons": [
-      "gemini: no answer within 75 seconds (x2)"
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x3)",
+      "gemini: no answer within 75 seconds"
     ],
     "model_results": [
       {
-        "model": "gemini-3.5-flash",
-        "accepted": 10,
+        "model": "gemini-3.5-flash-lite",
+        "accepted": 5,
         "rejected": 0,
         "empty": 0
       },
       {
-        "model": "gemini-flash-latest",
-        "accepted": 5,
+        "model": "gemini-3.5-flash",
+        "accepted": 10,
         "rejected": 0,
         "empty": 0
       }
@@ -96,19 +140,26 @@
     "no_ai_is_not_model_inference": false
   },
   "flow_windows": {
-    "items_with_signal": 57,
+    "items_with_signal": 49,
     "items_in_rotation": 61,
     "items_without_volume": [
       "nifty50",
       "niftybank",
       "niftyit",
       "nifty500",
+      "niftysmall",
       "dollar",
       "usdinr",
       "eurusd",
       "usdjpy",
       "usdcny",
-      "gbpusd"
+      "gbpusd",
+      "niftybees",
+      "bankbees",
+      "itbees",
+      "psubnkbees",
+      "infrabees",
+      "goldbees"
     ]
   },
   "regime": {
@@ -121,11 +172,21 @@
     },
     "checks_total": 8
   },
-  "missing": [],
+  "missing": [
+    "japan"
+  ],
   "errors": [
     {
       "source": "us_treasury_par_curve",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rate"
+    },
+    {
+      "source": "macro_stale:DGS2",
+      "error": "Last observation 2026-12-30; permitted 2 weekday sessions (exchange holidays require review)"
+    },
+    {
+      "source": "macro_stale:DGS10",
+      "error": "Last observation 2026-12-30; permitted 2 weekday sessions (exchange holidays require review)"
     },
     {
       "source": "institutional_flows",
@@ -139,7 +200,7 @@
     "status": "ok",
     "fred": {
       "status": "ok",
-      "rows_seen": 1198,
+      "rows_seen": 1224,
       "unmatched_releases": [
         "cpi",
         "pce",
@@ -168,9 +229,9 @@
     "articles_seen": 400,
     "from_listed_publishers": 400,
     "kept": 36,
-    "company_stories": 14,
+    "company_stories": 13,
     "seconds": 9.4,
-    "slowest_answer_seconds": 0.2,
+    "slowest_answer_seconds": 0.3,
     "errors": [],
     "advisories": [],
     "feeds": {
@@ -196,7 +257,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 17
+          "usable": 16
         },
         {
           "id": "cnbc_economy",
@@ -224,7 +285,7 @@
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 40,
-          "usable": 30
+          "usable": 29
         },
         {
           "id": "wsj_economy",
@@ -278,8 +339,8 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 142,
-      "same_headline_again": 24
+      "older_than_limit": 144,
+      "same_headline_again": 22
     },
     "top_other_sites": []
   },
@@ -288,27 +349,29 @@
     "providers_tried": [
       "gemini"
     ],
-    "rejected_answers": 0,
-    "reasons": [],
+    "rejected_answers": 1,
+    "reasons": [
+      "gemini: no answer within 75 seconds"
+    ],
     "ai_configured": true,
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-flash-latest"
+      "gemini-3.5-flash"
     ],
     "asked": [
       "gemini",
-      "gemini-flash-latest"
+      "gemini-3.5-flash"
     ],
     "model_results": [
       {
-        "model": "gemini-3.5-flash",
-        "accepted": 10,
+        "model": "gemini-3.5-flash-lite",
+        "accepted": 5,
         "rejected": 0,
         "empty": 0
       },
       {
-        "model": "gemini-flash-latest",
-        "accepted": 6,
+        "model": "gemini-3.5-flash",
+        "accepted": 11,
         "rejected": 0,
         "empty": 0
       }
@@ -324,7 +387,7 @@
       {
         "id": "businessline",
         "status": "ok",
-        "stories": 4
+        "stories": 5
       },
       {
         "id": "the_hindu",
@@ -332,7 +395,7 @@
         "stories": 7
       }
     ],
-    "stories": 20,
+    "stories": 21,
     "notes": [],
     "latest": "2026-12"
   },
@@ -347,7 +410,7 @@
     "ai_configured": true,
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-flash-latest"
+      "gemini-3.5-flash"
     ],
     "problems": []
   }

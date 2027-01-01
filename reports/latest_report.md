@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2027-01-01T20:49:20.891841+05:30
+# Global Money-Flow Brief | 2027-01-02T00:01:25.571788+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Cross-asset money flows reflect a mixed tone as daily participation weakens across size and style, bonds and credit, crypto, and real estate, while metals show selective weekly inflows.
+Capital movements remain mixed across timeframes while short-term outflows hit bonds, real estate, and style categories as metals attract weekly inflows.
 
-Across the monthly, weekly, and daily windows, broad flow conditions remain mixed, with overall risk tone registering as mixed. Daily participation weakened noticeably in size and style, bonds and credit, crypto, and real estate, each posting outflow-led sessions. Over the week, metals displayed selective strength with inflows into silver and copper, alongside outflows from gold ETF in rupees. Meanwhile, weekly outflows touched Euro area equities proxy and US short-term Treasuries. Monthly flow displays persistent pressure in Euro area equities proxy, US value stocks, and US banks.
+The overall rotation view is mixed for the month and week windows, with a steady trend. Equity sectors and themes, Size and style, Bonds and credit, Crypto, and Real estate (REITs) experienced day-level outflows. Across the week, money moved into Metals, driven by inflows in Silver and Copper, while US short-term Treasuries and Euro area equities proxy faced weekly outflows. Over the month, US dollar (ETF proxy) saw inflows while Euro (ETF proxy), US banks, and US value stocks recorded outflows. The risk tone is mixed.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: mixed over the last month and mixed over the last week.
@@ -33,9 +33,9 @@ Risk tone, from a checklist of market groups: mixed over the last month and mixe
 - **Treasurer:** Separate liquidity changes from asset-specific flows; review stale-series alerts.
 
 ## Watch next
-- US jobs report: 2027-01-08 (in 7 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/news_release/empSit.htm.
-- US consumer price inflation (CPI): 2027-01-13 (in 12 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/news_release/cpi.htm.
-- US producer prices (PPI): 2027-01-14 (in 13 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/2027/home.htm.
-- US retail sales: 2027-01-15 (in 14 days). Date from a built-in list; confirm at https://www.census.gov/retail/release_schedule.html.
+- US jobs report: 2027-01-08 (in 6 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/news_release/empSit.htm.
+- US consumer price inflation (CPI): 2027-01-13 (in 11 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/news_release/cpi.htm.
+- US producer prices (PPI): 2027-01-14 (in 12 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/2027/home.htm.
+- US retail sales: 2027-01-15 (in 13 days). Date from a built-in list; confirm at https://www.census.gov/retail/release_schedule.html.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2027-01-01T20:49:20.891841+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2027-01-02T00:01:25.571788+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._

@@ -1331,7 +1331,7 @@
   },
   {
    "session": "2027-01-01",
-   "run_day": "2027-01-01",
+   "run_day": "2027-01-02",
    "tone": {
     "month": "mixed",
     "week": "mixed"
@@ -1358,7 +1358,7 @@
      "month": "not_applicable"
     },
     "metals": {
-     "week": "mixed",
+     "week": "inflow_led",
      "month": "mixed"
     },
     "energy": {
@@ -1386,6 +1386,13 @@
     "window": "week",
     "from": "outflow_led",
     "to": "mixed"
+   },
+   {
+    "id": "metals",
+    "name": "Metals",
+    "window": "week",
+    "from": "mixed",
+    "to": "inflow_led"
    },
    {
     "id": "real_estate",
@@ -1417,12 +1424,6 @@
     "to": "outflow"
    },
    {
-    "id": "goldbees",
-    "name": "Gold ETF in rupees (GOLDBEES)",
-    "from": "unclear",
-    "to": "outflow"
-   },
-   {
     "id": "us_short_treasury",
     "name": "US short-term Treasuries",
     "from": "inflow_fading",
@@ -1431,12 +1432,6 @@
   ]
  },
  "streaks": [
-  {
-   "id": "metals",
-   "name": "Metals",
-   "verdict": "mixed",
-   "sessions": 24
-  },
   {
    "id": "energy",
    "name": "Energy commodities",
@@ -1472,6 +1467,12 @@
    "name": "Real estate (REITs)",
    "verdict": "mixed",
    "sessions": 2
+  },
+  {
+   "id": "metals",
+   "name": "Metals",
+   "verdict": "inflow_led",
+   "sessions": 1
   },
   {
    "id": "size_style",
