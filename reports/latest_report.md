@@ -1,20 +1,20 @@
-# Global Money-Flow Brief | 2027-01-01T06:25:03.581053+05:30
+# Global Money-Flow Brief | 2027-01-01T20:49:20.891841+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Money-flow Dashboard Highlights Mixed Asset Trends and Central Bank Focus
+Cross-asset money flows reflect a mixed tone as daily participation weakens across size and style, bonds and credit, crypto, and real estate, while metals show selective weekly inflows.
 
-The risk tone across the period is mixed, showing a combination of defensive and risk-seeking behaviors. Over the latest day, money flows appear into metals and crypto, while leaving equity sectors, size styles, bonds, and real estate. Weekly and monthly readings remain mixed overall, with a weakening trend observed across multiple asset classes.
+Across the monthly, weekly, and daily windows, broad flow conditions remain mixed, with overall risk tone registering as mixed. Daily participation weakened noticeably in size and style, bonds and credit, crypto, and real estate, each posting outflow-led sessions. Over the week, metals displayed selective strength with inflows into silver and copper, alongside outflows from gold ETF in rupees. Meanwhile, weekly outflows touched Euro area equities proxy and US short-term Treasuries. Monthly flow displays persistent pressure in Euro area equities proxy, US value stocks, and US banks.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: mixed over the last month and mixed over the last week.
 
 ## Where money is flowing
 **Data — supportive evidence:**
+- UK equities: Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/%5EFTSE/history/)
 - US real estate: Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/XLRE/history/)
 - US communications: Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/XLC/history/)
-- Nifty Pharma ETF (PHARMABEES): Bullish (Strengthening); Up-session versus down-session volume over 20 observations; NOT net institutional flow; Close and 50/200-session trend confirmation [source](https://finance.yahoo.com/quote/PHARMABEES.NS/history/)
 **Data — opposing evidence:**
 - No qualifying directional signal; data may be incomplete.
 
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: mixed over the last month and mixe
 - US producer prices (PPI): 2027-01-14 (in 13 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/2027/home.htm.
 - US retail sales: 2027-01-15 (in 14 days). Date from a built-in list; confirm at https://www.census.gov/retail/release_schedule.html.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2027-01-01T06:25:03.581053+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2027-01-01T20:49:20.891841+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
