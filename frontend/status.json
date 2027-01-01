@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2027-01-02T00:01:25.571788+05:30",
-  "run_slot": "backup",
-  "completed_at_utc": "2027-01-01T18:35:07.484807+00:00",
+  "as_of_ist": "2027-01-02T04:22:05.460325+05:30",
+  "run_slot": "primary",
+  "completed_at_utc": "2027-01-01T22:54:35.819525+00:00",
   "needs_retry": true,
   "official_source_problems": 1,
   "rebuilt_days": {
@@ -106,25 +106,24 @@
   "institutional_flow_status": "not_configured",
   "ai_classification": {
     "model_configured": true,
-    "model_calls": 7,
+    "model_calls": 5,
     "model_classified": 15,
     "rule_fallback": 15,
-    "rejected_model_responses": 4,
+    "rejected_model_responses": 2,
     "providers_used": [
       "gemini"
     ],
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-3.5-flash-lite",
+      "gemini-flash-latest",
       "gemini-3.5-flash"
     ],
     "failure_reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x3)",
-      "gemini: no answer within 75 seconds"
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x2)"
     ],
     "model_results": [
       {
-        "model": "gemini-3.5-flash-lite",
+        "model": "gemini-flash-latest",
         "accepted": 5,
         "rejected": 0,
         "empty": 0
@@ -140,14 +139,14 @@
     "no_ai_is_not_model_inference": false
   },
   "flow_windows": {
-    "items_with_signal": 49,
+    "items_with_signal": 52,
     "items_in_rotation": 61,
     "items_without_volume": [
       "nifty50",
       "niftybank",
       "niftyit",
       "nifty500",
-      "niftysmall",
+      "niftymid",
       "dollar",
       "usdinr",
       "eurusd",
@@ -155,11 +154,8 @@
       "usdcny",
       "gbpusd",
       "niftybees",
-      "bankbees",
-      "itbees",
       "psubnkbees",
-      "infrabees",
-      "goldbees"
+      "infrabees"
     ]
   },
   "regime": {
@@ -229,9 +225,9 @@
     "articles_seen": 400,
     "from_listed_publishers": 400,
     "kept": 36,
-    "company_stories": 13,
-    "seconds": 9.4,
-    "slowest_answer_seconds": 0.3,
+    "company_stories": 11,
+    "seconds": 9.0,
+    "slowest_answer_seconds": 0.2,
     "errors": [],
     "advisories": [],
     "feeds": {
@@ -257,7 +253,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 16
+          "usable": 13
         },
         {
           "id": "cnbc_economy",
@@ -271,7 +267,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 7
+          "usable": 8
         },
         {
           "id": "wsj_markets",
@@ -339,7 +335,7 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 144,
+      "older_than_limit": 146,
       "same_headline_again": 22
     },
     "top_other_sites": []
@@ -351,7 +347,7 @@
     ],
     "rejected_answers": 1,
     "reasons": [
-      "gemini: no answer within 75 seconds"
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
     ],
     "ai_configured": true,
     "empty_reply_retries": 0,
@@ -364,7 +360,7 @@
     ],
     "model_results": [
       {
-        "model": "gemini-3.5-flash-lite",
+        "model": "gemini-flash-latest",
         "accepted": 5,
         "rejected": 0,
         "empty": 0
@@ -405,12 +401,14 @@
     "providers_tried": [
       "gemini"
     ],
-    "rejected_answers": 0,
-    "reasons": [],
+    "rejected_answers": 1,
+    "reasons": [
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    ],
     "ai_configured": true,
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-3.5-flash"
+      "gemini-flash-latest"
     ],
     "problems": []
   }

@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2027-01-02T00:01:25.571788+05:30
+# Global Money-Flow Brief | 2027-01-02T04:22:05.460325+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Capital movements remain mixed across timeframes while short-term outflows hit bonds, real estate, and style categories as metals attract weekly inflows.
+Capital flows present a mixed picture across asset classes, while overall risk tone remains balanced despite recent day-level selling pressure in select segments.
 
-The overall rotation view is mixed for the month and week windows, with a steady trend. Equity sectors and themes, Size and style, Bonds and credit, Crypto, and Real estate (REITs) experienced day-level outflows. Across the week, money moved into Metals, driven by inflows in Silver and Copper, while US short-term Treasuries and Euro area equities proxy faced weekly outflows. Over the month, US dollar (ETF proxy) saw inflows while Euro (ETF proxy), US banks, and US value stocks recorded outflows. The risk tone is mixed.
+Across the month, week, and day, overall money flow remains mixed. In metals, Silver and Copper recorded weekly inflows, whereas Gold ETF in rupees faced outflows. Euro area equities proxy saw weekly and monthly outflows, while US value stocks and US banks registered monthly outflows. Size and style, Bonds and credit, Crypto, and Real estate (REITs) experienced day-level outflows. The rotation view indicates a mixed risk tone across both monthly and weekly windows, with the overall trend remaining steady.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: mixed over the last month and mixed over the last week.
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: mixed over the last month and mixe
 - US producer prices (PPI): 2027-01-14 (in 12 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/2027/home.htm.
 - US retail sales: 2027-01-15 (in 13 days). Date from a built-in list; confirm at https://www.census.gov/retail/release_schedule.html.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2027-01-02T00:01:25.571788+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2027-01-02T04:22:05.460325+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
