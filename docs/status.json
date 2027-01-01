@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2027-01-01T04:18:50.512139+05:30",
-  "run_slot": "primary",
-  "completed_at_utc": "2026-12-31T22:51:02.025131+00:00",
+  "as_of_ist": "2027-01-01T06:25:03.581053+05:30",
+  "run_slot": "backup",
+  "completed_at_utc": "2027-01-01T00:57:30.755054+00:00",
   "needs_retry": true,
   "official_source_problems": 1,
   "rebuilt_days": {
@@ -24,6 +24,9 @@
       "2026-12-31"
     ],
     "hongkong": [
+      "2026-12-31"
+    ],
+    "uk": [
       "2026-12-31"
     ],
     "indiavix": [
@@ -106,31 +109,31 @@
   "institutional_flow_status": "not_configured",
   "ai_classification": {
     "model_configured": true,
-    "model_calls": 4,
+    "model_calls": 8,
     "model_classified": 15,
     "rule_fallback": 15,
-    "rejected_model_responses": 1,
+    "rejected_model_responses": 5,
     "providers_used": [
       "gemini"
     ],
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-flash-latest",
-      "gemini-3.5-flash"
+      "gemini-3.5-flash",
+      "gemini-3.5-flash-lite"
     ],
     "failure_reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x5)"
     ],
     "model_results": [
       {
-        "model": "gemini-flash-latest",
-        "accepted": 10,
+        "model": "gemini-3.5-flash",
+        "accepted": 5,
         "rejected": 0,
         "empty": 0
       },
       {
-        "model": "gemini-3.5-flash",
-        "accepted": 5,
+        "model": "gemini-3.5-flash-lite",
+        "accepted": 10,
         "rejected": 0,
         "empty": 0
       }
@@ -228,8 +231,8 @@
     "from_listed_publishers": 400,
     "kept": 36,
     "company_stories": 14,
-    "seconds": 9.5,
-    "slowest_answer_seconds": 0.2,
+    "seconds": 10.4,
+    "slowest_answer_seconds": 0.4,
     "errors": [],
     "advisories": [],
     "feeds": {
@@ -290,7 +293,7 @@
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 36,
-          "usable": 10
+          "usable": 11
         },
         {
           "id": "marketwatch_top",
@@ -337,7 +340,7 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 142,
+      "older_than_limit": 141,
       "same_headline_again": 23
     },
     "top_other_sites": []
@@ -347,29 +350,30 @@
     "providers_tried": [
       "gemini"
     ],
-    "rejected_answers": 1,
+    "rejected_answers": 2,
     "reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "gemini: no answer within 75 seconds"
     ],
     "ai_configured": true,
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-3.5-flash"
+      "gemini-3.5-flash-lite"
     ],
     "asked": [
       "gemini",
-      "gemini-3.5-flash"
+      "gemini-3.5-flash-lite"
     ],
     "model_results": [
       {
-        "model": "gemini-flash-latest",
-        "accepted": 10,
+        "model": "gemini-3.5-flash",
+        "accepted": 5,
         "rejected": 0,
         "empty": 0
       },
       {
-        "model": "gemini-3.5-flash",
-        "accepted": 6,
+        "model": "gemini-3.5-flash-lite",
+        "accepted": 11,
         "rejected": 0,
         "empty": 0
       }
@@ -403,11 +407,8 @@
     "providers_tried": [
       "gemini"
     ],
-    "rejected_answers": 2,
-    "reasons": [
-      "gemini: no answer within 75 seconds",
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-    ],
+    "rejected_answers": 0,
+    "reasons": [],
     "ai_configured": true,
     "empty_reply_retries": 0,
     "models_seen": [

@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2027-01-01T04:18:50.512139+05:30
+# Global Money-Flow Brief | 2027-01-01T06:25:03.581053+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Money flow weakens across asset classes as daily outflows hit equity sectors, size and style, credit, and real estate, while metals and crypto gain traction alongside mixed risk tone.
+Money-flow Dashboard Highlights Mixed Asset Trends and Central Bank Focus
 
-Daily flows show capital leaving Equity sectors and themes, Size and style, Bonds and credit, and Real estate (REITs), while moving into Metals and Crypto. Weekly and monthly windows display mixed results, with overall trends weakening. Over recent weeks, money left the Euro area equities proxy, Nifty Midcap 150 ETF proxy, and US short-term Treasuries. Monthly outflows affected US banks, US value stocks, and the Euro (ETF proxy), while the US dollar (ETF proxy) logged inflows. The overall risk tone is mixed.
+The risk tone across the period is mixed, showing a combination of defensive and risk-seeking behaviors. Over the latest day, money flows appear into metals and crypto, while leaving equity sectors, size styles, bonds, and real estate. Weekly and monthly readings remain mixed overall, with a weakening trend observed across multiple asset classes.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: mixed over the last month and mixed over the last week.
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: mixed over the last month and mixe
 - US producer prices (PPI): 2027-01-14 (in 13 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/2027/home.htm.
 - US retail sales: 2027-01-15 (in 14 days). Date from a built-in list; confirm at https://www.census.gov/retail/release_schedule.html.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2027-01-01T04:18:50.512139+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2027-01-01T06:25:03.581053+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
