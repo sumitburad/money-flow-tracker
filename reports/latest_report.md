@@ -1,11 +1,11 @@
-# Global Money-Flow Brief | 2027-01-02T19:30:00.373099+05:30
+# Global Money-Flow Brief | 2027-01-02T22:36:03.879134+05:30
 
 **Headline:** Independently confirmed flows are limited; unsupported signals remain Neutral/Mixed.
 
 ## Executive summary (AI-written, rule-checked)
-Cross-asset flows stay mixed across primary timeframes, while daily participation weakens across fixed income, real estate, and equity styles alongside selective metals inflows.
+Cross-asset volume flows reflect a mixed risk backdrop, with capital leaning out of US short-term Treasuries, US value stocks, and Euro area equities proxy over broader windows.
 
-The overall risk tone across both the month and week remains mixed. Flow trends are weakening across Size and style, Bonds and credit, and Real estate (REITs), all experiencing outflow-led daily sessions. On a weekly basis, Silver and Copper registered inflows, while Gold ETF in rupees (GOLDBEES), Euro area equities proxy, US short-term Treasuries, and Nifty Smallcap 250 ETF proxy showed outflows. Over the month, US dollar (ETF proxy) attracted inflow, contrasting with outflows from Euro (ETF proxy), US banks, and US value stocks.
+The risk tone across the market is mixed over both the weekly and monthly windows. Money movement across major groups remains balanced without a uniform directional push. Over the weekly period, metals show selective participation as Silver and Copper draw positive volume signals, whereas Gold ETF in rupees (GOLDBEES) experiences capital outflows. US short-term Treasuries and Nifty Smallcap 250 ETF proxy face recent weekly pressure, while US value stocks, US banks, and Euro area equities proxy show selling characteristics across the month.
 
 ## Risk tone
 Risk tone, from a checklist of market groups: mixed over the last month and mixed over the last week.
@@ -38,4 +38,4 @@ Risk tone, from a checklist of market groups: mixed over the last month and mixe
 - US producer prices (PPI): 2027-01-14 (in 12 days). Date from a built-in list; confirm at https://www.bls.gov/schedule/2027/home.htm.
 - US retail sales: 2027-01-15 (in 13 days). Date from a built-in list; confirm at https://www.census.gov/retail/release_schedule.html.
 
-_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2027-01-02T19:30:00.373099+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._
+_Data: [FRED](https://fred.stlouisfed.org/) and cited market-proxy sources. As of 2027-01-02T22:36:03.879134+05:30. Public research, not investment advice. Draft for human review. No trade recommendations._

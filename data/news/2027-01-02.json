@@ -15,19 +15,15 @@
       "region": [
         "US"
       ],
-      "affected": [
-        "US long Treasury proxy",
-        "S&P 500",
-        "US dollar index"
-      ],
+      "affected": [],
       "direction": "unclear",
-      "horizon": "intraday",
+      "horizon": "days",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Open Market Committee minutes detail monetary policy discussions without immediate market outcome specified.",
+      "one_line_reason": "Federal Reserve published meeting minutes detailing monetary policy discussions without immediate specified market impact.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -55,11 +51,11 @@
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "Annual asset size thresholds under Community Reinvestment Act regulations were released.",
+      "confidence": "high",
+      "one_line_reason": "Regulators released annual asset size thresholds for banking compliance under the Community Reinvestment Act.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -88,10 +84,10 @@
       "horizon": "months",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Federal Reserve maintains additional capital requirements for large banks at current levels through next year.",
+      "one_line_reason": "Federal Reserve maintains existing bank capital requirements through next year providing regulatory certainty.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -119,11 +115,11 @@
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "Proposal invites comment on updating fixed dollar thresholds across banking regulations.",
+      "confidence": "high",
+      "one_line_reason": "Federal Reserve seeks public comment on updating regulatory fixed dollar thresholds across banking rules.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -144,15 +140,17 @@
       "region": [
         "US"
       ],
-      "affected": [],
+      "affected": [
+        "US banks"
+      ],
       "direction": "unclear",
       "horizon": "days",
       "novelty": "new",
-      "confidence": "low",
-      "one_line_reason": "Enforcement action against an individual former bank employee does not affect broad financial markets.",
+      "confidence": "high",
+      "one_line_reason": "Federal Reserve issues an enforcement action targeting a former banking employee.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -174,17 +172,16 @@
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials"
+        "US banks"
       ],
       "direction": "unclear",
-      "horizon": "days",
+      "horizon": "weeks",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "Termination of enforcement action removes regulatory burden for the specified regional bank.",
+      "confidence": "high",
+      "one_line_reason": "Federal Reserve terminates an enforcement action against a banking firm.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -206,17 +203,16 @@
         "US"
       ],
       "affected": [
-        "US banks",
-        "US financials"
+        "US banks"
       ],
       "direction": "unclear",
-      "horizon": "intraday",
+      "horizon": "days",
       "novelty": "new",
-      "confidence": "low",
-      "one_line_reason": "Enforcement actions against former bank employees have negligible broader market impact.",
+      "confidence": "high",
+      "one_line_reason": "Federal Reserve announces enforcement actions targeting former bank employees.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -241,14 +237,14 @@
         "US banks",
         "US financials"
       ],
-      "direction": "unclear",
+      "direction": "mixed",
       "horizon": "months",
       "novelty": "new",
-      "confidence": "medium",
-      "one_line_reason": "Final rules modernizing capital frameworks alter compliance requirements with uncertain net sector impact.",
+      "confidence": "high",
+      "one_line_reason": "Regulators publish final rules updating bank capital framework requirements.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -275,13 +271,13 @@
         "US dollar index"
       ],
       "direction": "unclear",
-      "horizon": "intraday",
+      "horizon": "days",
       "novelty": "new",
-      "confidence": "low",
-      "one_line_reason": "FOMC statement details are unspecified so market direction remains unclear.",
+      "confidence": "high",
+      "one_line_reason": "Federal Reserve releases its latest central bank policy statement.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -298,23 +294,22 @@
     "reading": "No verified causal market reaction",
     "classification": {
       "headline_id": "80998e9245750b6a",
-      "event_type": "central_bank",
+      "event_type": "growth",
       "region": [
         "US"
       ],
       "affected": [
         "S&P 500",
-        "US long Treasury proxy",
-        "US dollar index"
+        "US long Treasury proxy"
       ],
       "direction": "unclear",
-      "horizon": "intraday",
+      "horizon": "weeks",
       "novelty": "new",
-      "confidence": "low",
-      "one_line_reason": "Release of economic projections lacks details in the headline to determine market trajectory.",
+      "confidence": "high",
+      "one_line_reason": "Federal Reserve publishes macroeconomic projections from its policy meeting.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
-      "model_name": "gemini-flash-latest",
+      "model_name": "gemini-3.5-flash",
       "human_review_required": true
     },
     "confirmation": "too_early_or_unverified"
@@ -340,10 +335,10 @@
         "US financials"
       ],
       "direction": "unclear",
-      "horizon": "weeks",
+      "horizon": "days",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Approval of the application supports bank expansion.",
+      "one_line_reason": "Approval of the application supports bank operational expansion.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-flash-latest",
@@ -372,10 +367,10 @@
         "US financials"
       ],
       "direction": "unclear",
-      "horizon": "months",
+      "horizon": "weeks",
       "novelty": "new",
       "confidence": "high",
-      "one_line_reason": "Rule allows financial institutions to utilize intermediaries for instant payment processing.",
+      "one_line_reason": "Rule allows institutions to use intermediaries for instant payment services.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-flash-latest",
@@ -408,7 +403,7 @@
       "horizon": "months",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Announced exemption thresholds reduce appraisal requirements for certain smaller mortgage loans.",
+      "one_line_reason": "Adjusted exemption thresholds for mortgage appraisal requirements have unclear market effects.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-flash-latest",
@@ -434,14 +429,13 @@
       ],
       "affected": [
         "US banks",
-        "US financials",
-        "US consumer discretionary"
+        "US financials"
       ],
       "direction": "unclear",
       "horizon": "months",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Regulatory updates to dollar thresholds set standard consumer lending rules.",
+      "one_line_reason": "Annual dollar threshold adjustments for consumer lending rules have unclear market impact.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-flash-latest",
@@ -468,13 +462,13 @@
       "affected": [
         "US long Treasury proxy",
         "US short-term Treasuries",
-        "US banks"
+        "US dollar index"
       ],
       "direction": "unclear",
       "horizon": "intraday",
       "novelty": "new",
       "confidence": "medium",
-      "one_line_reason": "Discount rate meeting minutes offer central bank policy details without clear market direction.",
+      "one_line_reason": "Release of discount rate meeting minutes without forward guidance provides unclear directional impact.",
       "classifier": "validated_model_json",
       "model_provider": "gemini",
       "model_name": "gemini-flash-latest",
