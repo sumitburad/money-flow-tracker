@@ -1,13 +1,10 @@
 {
-  "as_of_ist": "2027-01-02T06:25:03.058581+05:30",
-  "run_slot": "backup",
-  "completed_at_utc": "2027-01-02T00:59:39.521913+00:00",
+  "as_of_ist": "2027-01-02T19:30:00.373099+05:30",
+  "run_slot": "primary",
+  "completed_at_utc": "2027-01-02T14:02:56.448958+00:00",
   "needs_retry": true,
   "official_source_problems": 1,
   "rebuilt_days": {
-    "nifty50": [
-      "2027-01-01"
-    ],
     "niftybank": [
       "2027-01-01"
     ],
@@ -17,31 +14,7 @@
     "nifty500": [
       "2027-01-01"
     ],
-    "niftymid": [
-      "2027-01-01"
-    ],
-    "niftysmall": [
-      "2027-01-01"
-    ],
     "indiavix": [
-      "2027-01-01"
-    ],
-    "niftybees": [
-      "2027-01-01"
-    ],
-    "bankbees": [
-      "2027-01-01"
-    ],
-    "itbees": [
-      "2027-01-01"
-    ],
-    "psubnkbees": [
-      "2027-01-01"
-    ],
-    "infrabees": [
-      "2027-01-01"
-    ],
-    "goldbees": [
       "2027-01-01"
     ]
   },
@@ -106,31 +79,22 @@
   "institutional_flow_status": "not_configured",
   "ai_classification": {
     "model_configured": true,
-    "model_calls": 5,
+    "model_calls": 3,
     "model_classified": 15,
     "rule_fallback": 15,
-    "rejected_model_responses": 2,
+    "rejected_model_responses": 0,
     "providers_used": [
       "gemini"
     ],
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-3.5-flash",
       "gemini-flash-latest"
     ],
-    "failure_reasons": [
-      "gemini: no answer within 75 seconds (x2)"
-    ],
+    "failure_reasons": [],
     "model_results": [
       {
-        "model": "gemini-3.5-flash",
-        "accepted": 10,
-        "rejected": 0,
-        "empty": 0
-      },
-      {
         "model": "gemini-flash-latest",
-        "accepted": 5,
+        "accepted": 15,
         "rejected": 0,
         "empty": 0
       }
@@ -139,23 +103,18 @@
     "no_ai_is_not_model_inference": false
   },
   "flow_windows": {
-    "items_with_signal": 52,
+    "items_with_signal": 57,
     "items_in_rotation": 61,
     "items_without_volume": [
-      "nifty50",
       "niftybank",
       "niftyit",
       "nifty500",
-      "niftymid",
       "dollar",
       "usdinr",
       "eurusd",
       "usdjpy",
       "usdcny",
-      "gbpusd",
-      "niftybees",
-      "psubnkbees",
-      "infrabees"
+      "gbpusd"
     ]
   },
   "regime": {
@@ -225,8 +184,8 @@
     "articles_seen": 400,
     "from_listed_publishers": 400,
     "kept": 36,
-    "company_stories": 12,
-    "seconds": 9.2,
+    "company_stories": 8,
+    "seconds": 9.4,
     "slowest_answer_seconds": 0.2,
     "errors": [],
     "advisories": [],
@@ -253,7 +212,7 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 13
+          "usable": 10
         },
         {
           "id": "cnbc_economy",
@@ -267,14 +226,14 @@
           "publisher": "CNBC",
           "status": "ok",
           "items": 30,
-          "usable": 8
+          "usable": 9
         },
         {
           "id": "wsj_markets",
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 60,
-          "usable": 30
+          "usable": 27
         },
         {
           "id": "wsj_technology",
@@ -288,7 +247,7 @@
           "publisher": "The Wall Street Journal",
           "status": "ok",
           "items": 36,
-          "usable": 10
+          "usable": 8
         },
         {
           "id": "marketwatch_top",
@@ -335,8 +294,8 @@
       ]
     },
     "dropped": {
-      "older_than_limit": 146,
-      "same_headline_again": 22
+      "older_than_limit": 153,
+      "same_headline_again": 25
     },
     "top_other_sites": []
   },
@@ -345,36 +304,21 @@
     "providers_tried": [
       "gemini"
     ],
-    "rejected_answers": 2,
-    "reasons": [
-      "gemini: no answer within 75 seconds",
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-    ],
+    "rejected_answers": 0,
+    "reasons": [],
     "ai_configured": true,
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-3.5-flash-lite"
+      "gemini-flash-latest"
     ],
     "asked": [
       "gemini",
-      "gemini-3.5-flash-lite"
+      "gemini-flash-latest"
     ],
     "model_results": [
       {
-        "model": "gemini-3.5-flash",
-        "accepted": 10,
-        "rejected": 0,
-        "empty": 0
-      },
-      {
         "model": "gemini-flash-latest",
-        "accepted": 5,
-        "rejected": 0,
-        "empty": 0
-      },
-      {
-        "model": "gemini-3.5-flash-lite",
-        "accepted": 1,
+        "accepted": 16,
         "rejected": 0,
         "empty": 0
       }
@@ -384,8 +328,9 @@
     "feeds": [
       {
         "id": "akashvani",
-        "status": "ok",
-        "stories": 9
+        "status": "failed",
+        "stories": 0,
+        "error": "could not connect (2 tries)"
       },
       {
         "id": "businessline",
@@ -398,7 +343,7 @@
         "stories": 7
       }
     ],
-    "stories": 21,
+    "stories": 12,
     "notes": [],
     "latest": "2026-12"
   },
@@ -408,16 +353,12 @@
     "providers_tried": [
       "gemini"
     ],
-    "rejected_answers": 2,
-    "reasons": [
-      "gemini: foreign_flows is not worded as a tendency",
-      "gemini: no answer within 75 seconds"
-    ],
+    "rejected_answers": 0,
+    "reasons": [],
     "ai_configured": true,
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-3.5-flash-lite",
-      "gemini-3.5-flash"
+      "gemini-flash-latest"
     ],
     "problems": []
   }
