@@ -1,7 +1,7 @@
 {
-  "as_of_ist": "2027-01-02T04:22:05.460325+05:30",
-  "run_slot": "primary",
-  "completed_at_utc": "2027-01-01T22:54:35.819525+00:00",
+  "as_of_ist": "2027-01-02T06:25:03.058581+05:30",
+  "run_slot": "backup",
+  "completed_at_utc": "2027-01-02T00:59:39.521913+00:00",
   "needs_retry": true,
   "official_source_problems": 1,
   "rebuilt_days": {
@@ -115,22 +115,22 @@
     ],
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-flash-latest",
-      "gemini-3.5-flash"
+      "gemini-3.5-flash",
+      "gemini-flash-latest"
     ],
     "failure_reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (x2)"
+      "gemini: no answer within 75 seconds (x2)"
     ],
     "model_results": [
       {
-        "model": "gemini-flash-latest",
-        "accepted": 5,
+        "model": "gemini-3.5-flash",
+        "accepted": 10,
         "rejected": 0,
         "empty": 0
       },
       {
-        "model": "gemini-3.5-flash",
-        "accepted": 10,
+        "model": "gemini-flash-latest",
+        "accepted": 5,
         "rejected": 0,
         "empty": 0
       }
@@ -225,8 +225,8 @@
     "articles_seen": 400,
     "from_listed_publishers": 400,
     "kept": 36,
-    "company_stories": 11,
-    "seconds": 9.0,
+    "company_stories": 12,
+    "seconds": 9.2,
     "slowest_answer_seconds": 0.2,
     "errors": [],
     "advisories": [],
@@ -345,20 +345,27 @@
     "providers_tried": [
       "gemini"
     ],
-    "rejected_answers": 1,
+    "rejected_answers": 2,
     "reasons": [
+      "gemini: no answer within 75 seconds",
       "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
     ],
     "ai_configured": true,
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-3.5-flash"
+      "gemini-3.5-flash-lite"
     ],
     "asked": [
       "gemini",
-      "gemini-3.5-flash"
+      "gemini-3.5-flash-lite"
     ],
     "model_results": [
+      {
+        "model": "gemini-3.5-flash",
+        "accepted": 10,
+        "rejected": 0,
+        "empty": 0
+      },
       {
         "model": "gemini-flash-latest",
         "accepted": 5,
@@ -366,8 +373,8 @@
         "empty": 0
       },
       {
-        "model": "gemini-3.5-flash",
-        "accepted": 11,
+        "model": "gemini-3.5-flash-lite",
+        "accepted": 1,
         "rejected": 0,
         "empty": 0
       }
@@ -401,14 +408,16 @@
     "providers_tried": [
       "gemini"
     ],
-    "rejected_answers": 1,
+    "rejected_answers": 2,
     "reasons": [
-      "gemini: HTTP 503 (provider error): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+      "gemini: foreign_flows is not worded as a tendency",
+      "gemini: no answer within 75 seconds"
     ],
     "ai_configured": true,
     "empty_reply_retries": 0,
     "models_seen": [
-      "gemini-flash-latest"
+      "gemini-3.5-flash-lite",
+      "gemini-3.5-flash"
     ],
     "problems": []
   }
